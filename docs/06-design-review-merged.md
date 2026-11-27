@@ -22,10 +22,10 @@ Samsung, ~1 year old, **HDMI input only**. Video target ≤ **4K60 8-bit** → 4
 |---|---|
 | PD / Alt Mode controller | TPS65988DH (VQFN-56 7×7). Each port UFP_D, DP Alt Mode, **pin assignment C only** (multi-function preferred = 0). Config from TPS65988X-CONFIG, stored in SPI flash. |
 | PD config storage | SPI flash W25X20CL (2 Mbit; TI minimum 64 kB) + programming pads. |
-| Orientation mux | TMUXHS4446 ×2 (sink mapping table), controlled by the TPS65988 (I2C3 master or GPIO). |
+| Orientation mux | TMUXHS4446 ×2 (sink mapping table), CONF0/CONF1 driven by TPS65988 GPIO12–15 (MCU GPIO20–23 via DNP 0 Ω as fallback). |
 | DP 2:1 mux | HD3SS215: lanes + AUX + HPD; SEL from MCU. |
 | HPD | Monitor HPD → MCU (pulldown + clamp) → TPS65988 GPIO3/GPIO4 (HPD inputs in sink mode) → Status/Attention VDMs to the active Mac; inactive Mac sees HPD low. |
-| DP receptacle | DP_PWR 3.3 V (fused ~0.5 A — also powers active DP→HDMI cables), CONFIG1/2, AUX AC caps + bias resistors, main-link AC caps per spec. |
+| DP receptacle | DP_PWR 3.3 V via SY6280 switch U9, ILIM 0.62 A (also powers active DP→HDMI cables), CONFIG1/2, AUX AC caps + bias resistors, 0 Ω main-link links (AC-cap footprints if needed). |
 | USB 2.0 | Each Mac's D+/D− → TS3USB221A (OE + SEL from MCU) → USB2512B hub (reset from MCU) → 2× USB-A. |
 | USB-A power | Current-limited load switches on each USB-A VBUS. |
 | Power | Own USB-C 5 V input (5.1 kΩ Rd per CC, read CC to confirm 3 A). Budget ~7–8 W. Mac VBUS isolated: TPS65988 sink-only, no power path to the 5 V rail, no back-feed between Macs. |
