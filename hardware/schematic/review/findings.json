@@ -1,0 +1,104 @@
+[
+ {
+  "id": 1,
+  "sev": "major",
+  "finding": "CC lines had no capacitance; PD needs 200-600 pF per CC including the TPD8S300.",
+  "resolution": "Fixed: 220 pF on MACA/MACB CC1/CC2 at U1."
+ },
+ {
+  "id": 2,
+  "sev": "major",
+  "finding": "DP_PWR fed through a PPTC; voltage drop at 0.5 A could take DP_PWR below 2.97 V, and the rail was always on.",
+  "resolution": "Fixed: U9 SY6280 switch, ILIM 0.62 A (11k), EN from GPIO24 with 100k pull-down."
+ },
+ {
+  "id": 3,
+  "sev": "major",
+  "finding": "TPS65988 config must mark the PP_HV sink paths unused and never use the _Internal boot mode.",
+  "resolution": "Moved to firmware/config requirements (docs/03)."
+ },
+ {
+  "id": 4,
+  "sev": "major",
+  "finding": "UFP_D AUX bias was backwards (AUX_P must be pulled up, AUX_N down).",
+  "resolution": "Fixed: AUX_P 1M to 3V3, AUX_N 1M to GND on both ports."
+ },
+ {
+  "id": 5,
+  "sev": "minor",
+  "finding": "No footprints between the HD3SS215 C side and the DP connector to add AC caps if bring-up needs them.",
+  "resolution": "Fixed: 8x 0R links DP_ML* -> DPJ_ML* next to J4."
+ },
+ {
+  "id": 6,
+  "sev": "major",
+  "finding": "Dx_SEL / AUX_SEL are 3-level inputs; 100k pulls are too weak.",
+  "resolution": "Fixed: 10k pull-downs (Dx_SEL = A, AUX_SEL = AUX only)."
+ },
+ {
+  "id": 7,
+  "sev": "minor",
+  "finding": "PP_CABLE tied to GND; TI guidance for a UFP without VCONN is to float it.",
+  "resolution": "Fixed: PP1/PP2_CABLE NC, 'Not Used' in config; checked by ref_connections."
+ },
+ {
+  "id": 8,
+  "sev": "minor",
+  "finding": "SY6280 EN pins for the USB-A ports could float during MCU reset.",
+  "resolution": "Fixed: 100k pull-downs on KBD/MOUSE_PWR_EN."
+ },
+ {
+  "id": 9,
+  "sev": "minor",
+  "finding": "USB2512B CRFILT/PLLFILT at 1 uF; datasheet asks <= 0.1 uF.",
+  "resolution": "Fixed: 100 nF."
+ },
+ {
+  "id": 10,
+  "sev": "minor",
+  "finding": "VIN_3V3 / LDO_3V3 10 uF loses too much to DC bias.",
+  "resolution": "Fixed: 22 uF 0805."
+ },
+ {
+  "id": 11,
+  "sev": "question",
+  "finding": "USB-A bulk: Microchip hub checklist asks 150 uF per downstream port.",
+  "resolution": "Owner question qs5."
+ },
+ {
+  "id": 12,
+  "sev": "nit",
+  "finding": "Datasheet literature numbers wrong in comments.",
+  "resolution": "Fixed: SLVSDB5 (TPS65988), SLAS971E (HD3SS215)."
+ },
+ {
+  "id": 13,
+  "sev": "nit",
+  "finding": "Floorplan bus text out of date (I2C3, U9, 0R links).",
+  "resolution": "Fixed in floorplan buses."
+ },
+ {
+  "id": 14,
+  "sev": "minor",
+  "finding": "Hub config straps at 10k; Microchip checklist uses 100k.",
+  "resolution": "Fixed: 100k."
+ },
+ {
+  "id": 15,
+  "sev": "minor",
+  "finding": "W25X05CL (512 kbit) is tight for the TPS65988 image.",
+  "resolution": "Fixed: W25X20CL 2 Mbit; firmware caps the link at HBR2."
+ },
+ {
+  "id": 16,
+  "sev": "nit",
+  "finding": "Firmware notes: disable RP2040 default pull-down on GPIO17 (HPD sense), etc.",
+  "resolution": "Added to docs/03."
+ },
+ {
+  "id": 17,
+  "sev": "nit",
+  "finding": "6 SKiDL ERC warnings.",
+  "resolution": "Reviewed: all are missing-tag warnings on helper parts; no errors."
+ }
+]

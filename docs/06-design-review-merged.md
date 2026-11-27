@@ -21,7 +21,7 @@ Samsung, ~1 year old, **HDMI input only**. Video target ≤ **4K60 8-bit** → 4
 | Area | Decision |
 |---|---|
 | PD / Alt Mode controller | TPS65988DH (VQFN-56 7×7). Each port UFP_D, DP Alt Mode, **pin assignment C only** (multi-function preferred = 0). Config from TPS65988X-CONFIG, stored in SPI flash. |
-| PD config storage | SPI flash ≥64 kB (W25X05CL-class) + programming pads. |
+| PD config storage | SPI flash W25X20CL (2 Mbit; TI minimum 64 kB) + programming pads. |
 | Orientation mux | TMUXHS4446 ×2 (sink mapping table), controlled by the TPS65988 (I2C3 master or GPIO). |
 | DP 2:1 mux | HD3SS215: lanes + AUX + HPD; SEL from MCU. |
 | HPD | Monitor HPD → MCU (pulldown + clamp) → TPS65988 GPIO3/GPIO4 (HPD inputs in sink mode) → Status/Attention VDMs to the active Mac; inactive Mac sees HPD low. |
@@ -68,7 +68,7 @@ At no time do both Macs drive a shared high-speed or sideband line.
 | Function | Part | Qty | JLC/LCSC |
 |---|---|---|---|
 | PD / Alt Mode (dual) | TPS65988DH | 1 | C2156209 |
-| PD config flash | W25X05CL-class SPI ≥64 kB | 1 | |
+| PD config flash | W25X20CL SPI 2 Mbit | 1 | |
 | Orientation crosspoint | TMUXHS4446 | 2 | C35471229 |
 | DP 2:1 mux (+AUX/HPD) | HD3SS215IRTQR (industrial, same footprint; F1 Q1) | 1 | C2674393 |
 | USB 2.0 2:1 switch | TS3USB221A | 1 | C128396 |
@@ -79,3 +79,10 @@ At no time do both Macs drive a shared high-speed or sideband line.
 | USB-A load switch | current-limited, ~0.5–1 A | 2 | |
 | Power | 5 V USB-C sink, 3.3 V buck, LDOs as needed | — | |
 | External | active DP→HDMI 2.0 adapter cable (4K60) | 1 | off-the-shelf |
+
+## Schematic S1 round 1 changes (2026-11-27, independent verifier)
+- 220 pF on all four CC lines at the TPS65988.
+- DP_PWR from a SY6280 switch (U9, ILIM 0.62 A, EN = RP2040 GPIO24, 100k pull-down) instead of a PPTC.
+- UFP_D AUX bias: AUX_P 1M pull-up, AUX_N 1M pull-down. HD3SS215 Dx_SEL/AUX_SEL 10k pull-downs.
+- PP1/PP2_CABLE left floating (no VCONN as UFP). 0R links between HD3SS215 C side and J4 for optional AC caps.
+- Hub straps 100k, CRFILT/PLLFILT 100 nF, VIN_3V3/LDO_3V3 22 µF 0805, USB-A EN pull-downs.

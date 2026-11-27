@@ -377,7 +377,7 @@
    "group": "pd",
    "sides": {
     "W": "VBUS1/2 sense, VIN_3V3, LDOs",
-    "S": "port 1 CC1/CC2, I2C3 (mux ctrl), I2C1",
+    "S": "port 1 CC1/CC2, GPIO12-15 (mux CONF), I2C1",
     "E": "I2C2, HPD1/HPD2, SPI flash, LDO_1V8",
     "N": "port 2 CC1/CC2, HRESET"
    },
@@ -443,8 +443,8 @@
   {
    "ref": "U9",
    "name": "DP_PWR switch",
-   "role": "3.3 V to DP_PWR (pin 20), fused ~0.5 A",
-   "pkg": "SOT-23-5 + 1206 fuse",
+   "role": "SY6280 3.3 V to DP_PWR (pin 20), ILIM 0.62 A, EN = GPIO24",
+   "pkg": "SOT-23-5",
    "lcsc": "check",
    "w": 4.0,
    "d": 3.0,
@@ -1013,7 +1013,7 @@
    "hint": "crosses DP A lanes on another layer"
   },
   {
-   "name": "I2C3 TPS65988 -> TMUX A/B",
+   "name": "GPIO TPS65988 -> TMUX A/B CONF",
    "group": "ctrl",
    "pts": [
     [
@@ -1041,7 +1041,7 @@
      54.0
     ]
    ],
-   "desc": "TPS65988 I2C3 master sets orientation/mode on both TMUXHS4446",
+   "desc": "TPS65988 GPIO12-15 drive CONF0/CONF1 (orientation, DP mode) on both TMUXHS4446; MCU fallback via DNP 0R; 0R lane links DP_ML->DPJ_ML at J4",
    "lines": 2,
    "hint": ""
   },

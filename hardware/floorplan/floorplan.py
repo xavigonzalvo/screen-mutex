@@ -75,7 +75,7 @@ for port, x0, grp in (("A", 38, "portA"), ("B", 58, "portB")):
 
 part("U1", "TPS65988DH", "dual-port PD / DP Alt Mode controller (UFP_D, pin C only)", "VQFN-56 7x7 (RSH)", "C2156209",
      7.0, 7.0, 48, 52.0, rot=-90, h=1.0, group="pd",
-     sides={"W": "VBUS1/2 sense, VIN_3V3, LDOs", "S": "port 1 CC1/CC2, I2C3 (mux ctrl), I2C1",
+     sides={"W": "VBUS1/2 sense, VIN_3V3, LDOs", "S": "port 1 CC1/CC2, GPIO12-15 (mux CONF), I2C1",
             "E": "I2C2, HPD1/HPD2, SPI flash, LDO_1V8", "N": "port 2 CC1/CC2, HRESET"},
      note="rot -90: port 1 CC faces Mac A (west), port 2 CC faces Mac B (east), VBUS sense faces the connectors (north), I2C/SPI/HPD face the MCU (south)")
 part("U2", "W25X05CL", "TPS65988 config flash (>=64 kB)", "USON-8 2x3", "check", 3.0, 2.0, 48, 45.6, h=0.6, group="pd")
@@ -86,7 +86,7 @@ part("U8", "HD3SS215I", "DP 2:1 mux: lanes + AUX + HPD (A = Mac A, B = Mac B, C 
      note="rot 180: port B faces Mac B mux (west), port A faces south (Mac A lanes arrive from below), port C faces east toward the DP connector, AUX/HPD faces north")
 part("R1", "AUX caps + bias", "DP AUX AC caps, 100k bias, HPD divider/clamp", "0402 group", "Basic", 5.0, 3.0, 78, 54.5,
      h=0.6, group="video")
-part("U9", "DP_PWR switch", "3.3 V to DP_PWR (pin 20), fused ~0.5 A", "SOT-23-5 + 1206 fuse", "check", 4.0, 3.0, 89.5, 54.5,
+part("U9", "DP_PWR switch", "SY6280 3.3 V to DP_PWR (pin 20), ILIM 0.62 A, EN = GPIO24", "SOT-23-5", "check", 4.0, 3.0, 89.5, 54.5,
      h=1.2, group="video")
 
 part("U10", "TS3USB221A", "USB 2.0 2:1 switch (Mac A / Mac B to hub)", "UQFN-10 1.5x2 (RSE)", "C128396",
@@ -144,8 +144,8 @@ bus("VBUS sense A/B", "cc", [(40.5, 63.6), (46.0, 57.5), (48.0, 55.5), (50.0, 57
     "Mac VBUS -> TPS65988 VBUS1/VBUS2 sense only (sink-only, no power path to the board)", 2)
 # control
 bus("I2C1 MCU <-> TPS65988", "ctrl", [(27.5, 35.5), (40.0, 41.0), (46.0, 48.5)], "I2C + IRQ, MCU is master", 3, "crosses DP A lanes on another layer")
-bus("I2C3 TPS65988 -> TMUX A/B", "ctrl", [(45.5, 48.5), (41.5, 50.5), (41.0, 52.0), (44.0, 56.5), (55.0, 56.5), (55.0, 54.0)],
-    "TPS65988 I2C3 master sets orientation/mode on both TMUXHS4446", 2)
+bus("GPIO TPS65988 -> TMUX A/B CONF", "ctrl", [(45.5, 48.5), (41.5, 50.5), (41.0, 52.0), (44.0, 56.5), (55.0, 56.5), (55.0, 54.0)],
+    "TPS65988 GPIO12-15 drive CONF0/CONF1 (orientation, DP mode) on both TMUXHS4446; MCU fallback via DNP 0R; 0R lane links DP_ML->DPJ_ML at J4", 2)
 bus("SPI flash", "ctrl", [(48.0, 48.5), (48.0, 46.6)], "TPS65988 SPI -> W25X05CL", 4)
 bus("HPD", "ctrl", [(78.0, 54.5), (60.0, 41.0), (50.5, 48.5)], "monitor HPD -> conditioning -> MCU and TPS65988 HPD1/HPD2", 1)
 bus("HPD to MCU", "ctrl", [(60.0, 41.0), (27.5, 33.0)], "HPD sense into RP2040", 1)
