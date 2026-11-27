@@ -24,7 +24,7 @@ BOARD_W, BOARD_D = 100.0, 70.0
 HOLES = [(4, 4), (96, 4), (4, 66), (96, 66)]
 KEEPOUT_D = 7.0
 COURTYARD = 0.5          # margin added around every body for the overlap check
-VENTS = (30, 22, 70, 48)  # lid vent area x0, y0, x1, y1 (from the case model)
+VENTS = None  # lid vent area x0, y0, x1, y1: read from the case model (VENT) below
 
 # ------------------------------------------------------------------ parts
 # ref, name, role, package, LCSC, (w, d) body at rot 0 [x, y extent], (x, y) centre, rot, height mm,
@@ -80,8 +80,8 @@ part("U1", "TPS65988DH", "dual-port PD / DP Alt Mode controller (UFP_D, pin C on
      note="rot -90: port 1 CC faces Mac A (west), port 2 CC faces Mac B (east), VBUS sense faces the connectors (north), I2C/SPI/HPD face the MCU (south)")
 part("U2", "W25X05CL", "TPS65988 config flash (>=64 kB)", "USON-8 2x3", "check", 3.0, 2.0, 48, 45.6, h=0.6, group="pd")
 
-part("U8", "HD3SS215", "DP 2:1 mux: lanes + AUX + HPD (A = Mac A, B = Mac B, C = to DP out)", "VQFN-56 8x8 (RTQ)",
-     "C2150869 (low stock) / HD3SS215IRTQR C2674393", 8.0, 8.0, 68.5, 43.5, rot=180, h=1.0, group="video",
+part("U8", "HD3SS215I", "DP 2:1 mux: lanes + AUX + HPD (A = Mac A, B = Mac B, C = to DP out)", "VQFN-56 8x8 (RTQ), industrial",
+     "C2674393 (HD3SS215IRTQR, F1 Q1)", 8.0, 8.0, 68.5, 43.5, rot=180, h=1.0, group="video",
      sides={"W": "port C (common) -> DP out", "S": "AUX/DDC/HPD", "E": "port B", "N": "port A"},
      note="rot 180: port B faces Mac B mux (west), port A faces south (Mac A lanes arrive from below), port C faces east toward the DP connector, AUX/HPD faces north")
 part("R1", "AUX caps + bias", "DP AUX AC caps, 100k bias, HPD divider/clamp", "0402 group", "Basic", 5.0, 3.0, 78, 54.5,
@@ -227,6 +227,8 @@ for node in tree.body:
     if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "PARTS":
         # PARTS is a list of dict(...) literals: evaluate that one node with only `dict` available
         case_parts = eval(compile(ast.Expression(node.value), "kvm_case.py", "eval"), {"__builtins__": {}, "dict": dict})
+    if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "VENT":
+        VENTS = ast.literal_eval(node.value)
 NAME_MAP = {"LED A": "D1", "Button A": "SW1", "LED B": "D2", "Button B": "SW2", "USB-A kbd": "J5",
             "USB-A mouse": "J6", "USB-C power/service": "J1", "USB-C Mac A": "J2", "USB-C Mac B": "J3", "DisplayPort": "J4"}
 byref = {p["ref"]: p for p in P}
@@ -239,6 +241,11 @@ for cp in case_parts:
         ok = ok and abs(fp["w"] - cp["body"][0]) < 1e-6 and abs(fp["h"] - cp["body"][2]) < 1e-6 and abs(cp["overhang"] - OV) < 1e-6
         det += f", body w {fp['w']}/{cp['body'][0]}, h {fp['h']}/{cp['body'][2]}, overhang {OV}/{cp['overhang']}"
     check(f"{ref} matches case model ({cp['name']})", ok, det)
+# warm parts must sit under the lid vents (F1 Q8)
+for ref in ("U1", "U8"):
+    x0, y0, x1, y1 = bbox(byref[ref])
+    ok = x0 >= VENTS[0] and x1 <= VENTS[2] and y0 >= VENTS[1] and y1 <= VENTS[3]
+    check(f"{ref} under the lid vents {VENTS}", ok, f"bbox x {x0:.1f}..{x1:.1f}, y {y0:.1f}..{y1:.1f}")
 # holes
 for hx, hy in HOLES:
     check(f"hole ({hx},{hy}) matches case (inset 4.0)", (hx in (4, 96)) and (hy in (4, 66)), "")

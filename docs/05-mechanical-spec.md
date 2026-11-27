@@ -17,7 +17,7 @@ Origin = PCB front-left corner on the PCB top surface. X along front edge, Y tow
   - Interior parts ≤5.0 mm: buck inductor, polymer/ceramic bulk caps (no tall electrolytics), crystals, fuse.
   - Bring-up headers (external Pico, debug) are **footprint only / not populated** on boards that go into the case; SWD and SPI-flash programming use pads (Tag-Connect or pogo), not pin headers.
   - Nothing within the Ø7 mm keep-outs around the 4 holes, top or bottom (bosses and posts land there).
-- Keep the PD controller, muxes and redriver-class parts away from the front edge parts so the case vents (lid centre, x 30–70, y 22–48) sit over the warm area.
+- Keep the PD controller, muxes and redriver-class parts away from the front edge parts so the case vents (x 30–74, y 30–56) sit over the warm area (TPS65988, HD3SS215; floorplan checks this).
 - Edge connectors placed so their face overhangs the PCB edge by **1.0 mm**.
 - Outline DXF for KiCad: `mechanical/case/out/kvm_pcb_outline.dxf`.
 
@@ -50,7 +50,7 @@ Origin = PCB front-left corner on the PCB top surface. X along front edge, Y tow
 | Split line | 1.2 mm above PCB top |
 | Connector cutouts (sized for plug overmolds) | USB-C 13.0×7.0 stadium; USB-A 16.0×8.5; DP 21.5×9.5 |
 | Connector face recess | 1.5 mm behind outer surface |
-| Vent slots | 5× 1.5 × 26 mm in lid centre |
+| Vent slots | 5× 1.5 × 26 mm over x 30–74, y 30–56 (over TPS65988 + HD3SS215; floorplan F1 Q8) |
 | Labels | debossed 0.4 mm on lid: A, B, KBD, MOUSE, PWR, MAC A, MAC B, DP |
 
 ## Buttons

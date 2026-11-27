@@ -6,10 +6,11 @@ Date: 2026-11-27. **Current source of truth for electronics and the development 
 | Decision | Choice | Why |
 |---|---|---|
 | Video output | DisplayPort receptacle on the box + user-supplied **active DP→HDMI 2.0 (4K60) cable** to the monitor | Monitor is HDMI-only; avoids an on-board DP→HDMI converter with vendor firmware |
-| Video mux | **HD3SS215** (passive, switches lanes + AUX + HPD) | ≤4K60 target; LCSC-friendly; TDP20MB421 + TMUX1574 dropped |
+| Video mux | **HD3SS215IRTQR** (industrial grade; passive, switches lanes + AUX + HPD) | ≤4K60 target; LCSC-friendly; TDP20MB421 + TMUX1574 dropped |
 | PD controller | **TI TPS65988DH**, one dual-port chip, soldered by JLC | VQFN, TI config GUI, LCSC stock (C2156209). NRND accepted → buy all prototype quantity up front |
 | Single-port alternative (2× Infineon CYPD5137 CCG5C) | **Not used in rev A**; rev B fallback | Active part, but needs SDK firmware build, no CCG5C kit, not at LCSC (MOQ 100–200 at distributors) |
 | Separate front-end test board / plug-in PD module | **Not used** | A test board is ~¼ of the final board; JLC respins are cheap → rev A full board is the test vehicle |
+| Floorplan F1 r1 (Q1, Q2, Q4, Q8) | HD3SS215IRTQR; TPS65988 between the Mac ports (rot −90) with the Mac A DP lanes on an inner stripline where low-speed nets cross; USB-C 24-pin and DP receptacles top-mount SMT with THT shell legs; lid vents moved to x 30–74, y 30–56 | Owner answers 2026-11-27, see hardware/floorplan/review-log.md |
 
 Note: the TPS65988 already gives each Mac an independent port (own CC negotiation, orientation, DP Alt Mode state). A dual-port chip does not couple the two Macs.
 
@@ -69,7 +70,7 @@ At no time do both Macs drive a shared high-speed or sideband line.
 | PD / Alt Mode (dual) | TPS65988DH | 1 | C2156209 |
 | PD config flash | W25X05CL-class SPI ≥64 kB | 1 | |
 | Orientation crosspoint | TMUXHS4446 | 2 | C35471229 |
-| DP 2:1 mux (+AUX/HPD) | HD3SS215 | 1 | check stock |
+| DP 2:1 mux (+AUX/HPD) | HD3SS215IRTQR (industrial, same footprint; F1 Q1) | 1 | C2674393 |
 | USB 2.0 2:1 switch | TS3USB221A | 1 | C128396 |
 | USB 2.0 hub | USB2512B | 1 | C626658 |
 | MCU | RP2040 + QSPI flash | 1 | C2040 |

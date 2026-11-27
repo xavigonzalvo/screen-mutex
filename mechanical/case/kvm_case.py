@@ -141,10 +141,11 @@ for c in cutters:
     base = base.cut(c)
     lid = lid.cut(c)
 
-# vent slots in lid over the centre (redriver / PD controller area)
+# vent slots in lid over the warm area (TPS65988 + HD3SS215), floorplan F1 Q8: y 30-56
+VENT = (30, 30, 74, 56)   # x0, y0, x1, y1 (PCB coordinates); hardware/floorplan reads this
 for i in range(5):
-    vx = 30 + i * 10
-    lid = lid.cut(rbox(vx - 0.75, vx + 0.75, 22, 48, z_ceil - 0.5, z_top + 1, 0.7))
+    vx = VENT[0] + i * (VENT[2] - VENT[0]) / 4
+    lid = lid.cut(rbox(vx - 0.75, vx + 0.75, VENT[1], VENT[3], z_ceil - 0.5, z_top + 1, 0.7))
 
 # debossed labels on lid top
 LABELS = [("A", 18, 5), ("B", 40, 5), ("KBD", 64, 5), ("MOUSE", 84, 5),

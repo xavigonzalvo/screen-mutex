@@ -6,22 +6,22 @@ HERE = Path(__file__).resolve().parent
 data = json.loads((HERE / "out/data.json").read_text())
 
 QUESTIONS = [
-    ("q1", "HD3SS215 stock",
-     "LCSC C2150869 (HD3SS215RTQR, commercial) showed very low stock; JLC lists the industrial HD3SS215IRTQR (C2674393, Extended), same footprint. Proposal: use the I-variant, or consign a few RTQR."),
-    ("q2", "TPS65988 between the Mac ports, rotated -90",
-     "Port 1 CC faces Mac A, port 2 CC faces Mac B, VBUS sense faces the connectors, I2C/SPI/HPD face the MCU. Its I2C and the two USB 2.0 pairs cross the Mac A DP lanes; proposal: lanes on an inner stripline layer there, the low-speed nets cross on top."),
-    ("q3", "Mac A lanes run ~45 mm, Mac B ~15 mm",
+    ("q1", "HD3SS215 stock", "decided r1",
+     "Use the industrial HD3SS215IRTQR (JLC C2674393, Extended), same 8x8 footprint. LCSC showed almost no stock of the commercial RTQR."),
+    ("q2", "TPS65988 between the Mac ports, rotated -90", "decided r1",
+     "Kept. Its I2C and both USB 2.0 pairs cross the Mac A DP lanes; the lanes run on an inner stripline layer there and the low-speed nets cross on top."),
+    ("q3", "Mac A lanes run ~45 mm, Mac B ~15 mm", "open",
      "HD3SS215 sits next to Mac B and the DP connector. Each Mac's path is independent, so only intra-pair and lane-to-lane matching within a path matter. OK?"),
-    ("q4", "Connector parts still to pick",
-     "24-pin USB-C (Mac A/B) and the DP receptacle: proposal top-mount SMT with through-hole shell legs, so the case CONFIRM values can be locked. Mid-mount would lower the height but needs board cut-outs."),
-    ("q5", "MCU front-left",
-     "RP2040 + flash + crystal near the buttons/LEDs; its USB runs ~30 mm up the west edge to J1 (12 Mbps, fine)."),
-    ("q6", "5 V to the USB-A switches",
-     "5 V enters at J1 (rear-left) and must reach SY6280 x2 at the front-right: proposal a 5 V pour on an inner layer, ~1 A."),
-    ("q7", "6-layer stackup use (proposal)",
-     "L1 parts + short high-speed, L2 GND, L3 signal (DP A long run, crossings), L4 3V3 / 5 V pours, L5 GND, L6 low-speed + test pads. To be fixed with JLC06161H-3313 impedances."),
-    ("q8", "Case vents vs warm parts",
-     "Vents are x 30-70, y 22-48; TPS65988 sits at y 48.5-55.5, just north of them. Proposal: move the vent slots to y 30-56 in the case model (one parameter)."),
+    ("q4", "Connector parts", "decided r1",
+     "24-pin USB-C (Mac A/B) and the DP receptacle: top-mount SMT with through-hole shell legs. Next: pick the exact LCSC parts and lock the case CONFIRM values."),
+    ("q5", "MCU front-left", "open",
+     "RP2040 + flash + crystal near the buttons/LEDs; its USB runs ~30 mm up the west edge to J1 (12 Mbps, fine). OK?"),
+    ("q6", "5 V to the USB-A switches", "open",
+     "5 V enters at J1 (rear-left) and must reach SY6280 x2 at the front-right: proposal a 5 V pour on an inner layer, ~1 A. OK?"),
+    ("q7", "6-layer stackup use (proposal)", "open",
+     "L1 parts + short high-speed, L2 GND, L3 signal (DP A long run, crossings), L4 3V3 / 5 V pours, L5 GND, L6 low-speed + test pads. To be fixed with JLC06161H-3313 impedances. OK?"),
+    ("q8", "Case vents vs warm parts", "decided r1",
+     "Lid vents moved to x 30-74, y 30-56 in the case model, so TPS65988 and HD3SS215 sit under them (new check). Case fit checks still 68/68."),
 ]
 
 payload = json.dumps(dict(data, questions=QUESTIONS))
@@ -60,7 +60,7 @@ svg#b{width:100%;height:auto;display:block}
 .mono{font-family:"IBM Plex Mono",monospace}
 .pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:500;background:light-dark(#e3f1e8,#1d3a2a);color:light-dark(#11553a,#8fdcb0)}
 .q{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;padding:12px 0;border-top:1px solid var(--line)}
-.q b{display:block}.q .id{font-weight:600;color:var(--mut)}
+.q b{display:block}.pill.open{background:light-dark(#fdecd2,#3b2a12);color:light-dark(#7a4a06,#f2c27a)}.q .id{font-weight:600;color:var(--mut)}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{color:var(--mut);font-weight:500}td.n{text-align:right;white-space:nowrap}
 tr.sel{background:light-dark(#fff6cf,#3a3416)}
@@ -77,7 +77,7 @@ details summary{cursor:pointer;min-height:36px;display:flex;align-items:center}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <div class="band">
-<h1>Floorplan rev A, first pass: 38 key parts and 26 main buses</h1>
+<h1>Floorplan rev A, round 2: 38 key parts and 26 main buses</h1>
 <p class="lead">Board 100 × 70 mm seen from the top, rear edge (cables) up, front edge (buttons) down. Parts are at their real package sizes; buses are bundles, not routed tracks. Click a part to see its role and the buses it touches. Comment on any part label, question or table row with claude.ai comments; I read them and iterate. <span class="pill">CHECKS</span></p>
 <div class="grid">
  <div class="boardwrap"><svg id="b" role="img" aria-label="Top view of the KVM board floorplan"></svg></div>
@@ -87,7 +87,7 @@ details summary{cursor:pointer;min-height:36px;display:flex;align-items:center}
  </div>
 </div>
 </div>
-<div class="band"><h2>Questions for you</h2><div id="qs"></div></div>
+<div class="band"><h2>Questions: 4 decided, 4 open</h2><div id="qs"></div></div>
 <div class="band"><h2>Parts</h2><div class="scroll"><table class="stack" id="pt"><thead><tr><th>Ref</th><th>Part</th><th>Package</th><th>LCSC</th><th>X</th><th>Y</th><th>Rot</th><th>Role</th></tr></thead><tbody></tbody></table></div></div>
 <div class="band"><h2>Buses</h2><div class="scroll"><table class="stack" id="bt"><thead><tr><th>Bus</th><th>Family</th><th>Description</th><th>Layer note</th></tr></thead><tbody></tbody></table></div></div>
 <div class="band"><h2>Checks</h2><p class="lead" id="ckl"></p><details><summary>Show every check</summary><div class="scroll"><table id="ct"><tbody></tbody></table></div></details>
@@ -131,14 +131,14 @@ svg.addEventListener('click',e=>{const t=e.target.closest('.part');if(t)sel(t.da
 svg.addEventListener('keydown',e=>{const t=e.target.closest('.part');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sel(t.dataset.r)}});
 document.getElementById('leg').innerHTML=Object.entries(D.groups).map(([k,n])=>`<label><input type="checkbox" checked data-g="${k}"><span class="sw" style="background:${D.colors[k]}"></span>${esc(n)}</label>`).join('');
 document.getElementById('leg').addEventListener('change',e=>{const k=e.target.dataset.g;document.querySelectorAll(`.bus[data-g="${k}"]`).forEach(b=>b.style.display=e.target.checked?'':'none')});
-document.getElementById('qs').innerHTML=D.questions.map(([id,t,x])=>`<div class="q" id="${id}"><span class="id">${id.toUpperCase()}</span><div><b>${esc(t)}</b>${esc(x)}</div></div>`).join('');
+document.getElementById('qs').innerHTML=D.questions.map(([id,t,st,x])=>`<div class="q" id="${id}"><span class="id">${id.toUpperCase()}</span><div><b>${esc(t)} <span class="pill ${st==='open'?'open':''}">${esc(st)}</span></b>${esc(x)}</div></div>`).join('');
 const pt=document.querySelector('#pt tbody');
 pt.innerHTML=D.parts.map(p=>`<tr data-r="${esc(p.ref)}" id="part-${esc(p.ref)}"><td class="mono">${esc(p.ref)}</td><td>${esc(p.name)}</td><td>${esc(p.pkg)}</td><td class="mono">${esc(p.lcsc)}</td><td class="n">${p.x.toFixed(1)}</td><td class="n">${p.y.toFixed(1)}</td><td class="n">${p.rot}</td><td>${esc(p.role)}</td></tr>`).join('');
 pt.addEventListener('click',e=>{const tr=e.target.closest('tr');if(tr)sel(tr.dataset.r)});
 document.querySelector('#bt tbody').innerHTML=D.buses.map(b=>`<tr id="bus-${b.i}"><td>${esc(b.name)}</td><td><span class="sw" style="display:inline-block;background:${D.colors[b.group]}"></span> ${esc(D.groups[b.group])}</td><td>${esc(b.desc)}</td><td>${esc(b.hint||'')}</td></tr>`).join('');
 document.getElementById('ckl').textContent=`${D.checks.passed} passed, ${D.checks.failed} failed: every part on the board or at its edge, 1 mm courtyard gaps, mounting-hole keep-outs, height limits (5.7 mm edge parts, 5.0 mm others) and edge parts identical to the case model.`;
 document.querySelector('#ct tbody').innerHTML=D.checks.lines.map(r=>`<tr><td class="mono">${esc(r[0])}</td><td>${esc(r[1])}</td><td class="mono">${esc(r[2])}</td></tr>`).join('');
-document.querySelector('.pill').textContent=`${D.checks.passed}/${D.checks.passed+D.checks.failed} checks pass`;
+document.querySelector('.lead .pill').textContent=`${D.checks.passed}/${D.checks.passed+D.checks.failed} checks pass`;
 }
 </script>
 </body></html>"""

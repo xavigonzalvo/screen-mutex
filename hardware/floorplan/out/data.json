@@ -24,9 +24,9 @@
  "keepout": 7.0,
  "vents": [
   30,
-  22,
-  70,
-  48
+  30,
+  74,
+  56
  ],
  "parts": [
   {
@@ -403,10 +403,10 @@
   },
   {
    "ref": "U8",
-   "name": "HD3SS215",
+   "name": "HD3SS215I",
    "role": "DP 2:1 mux: lanes + AUX + HPD (A = Mac A, B = Mac B, C = to DP out)",
-   "pkg": "VQFN-56 8x8 (RTQ)",
-   "lcsc": "C2150869 (low stock) / HD3SS215IRTQR C2674393",
+   "pkg": "VQFN-56 8x8 (RTQ), industrial",
+   "lcsc": "C2674393 (HD3SS215IRTQR, F1 Q1)",
    "w": 8.0,
    "d": 8.0,
    "x": 68.5,
@@ -1388,7 +1388,7 @@
   "pwr": "Power"
  },
  "checks": {
-  "passed": 93,
+  "passed": 95,
   "failed": 0,
   "lines": [
    [
@@ -1835,6 +1835,16 @@
     "PASS",
     "J4 matches case model (DisplayPort)",
     "floorplan x=80 case x=80, body w 19.0/19.0, h 5.6/5.6, overhang 1.0/1.0"
+   ],
+   [
+    "PASS",
+    "U1 under the lid vents (30, 30, 74, 56)",
+    "bbox x 44.5..51.5, y 48.5..55.5"
+   ],
+   [
+    "PASS",
+    "U8 under the lid vents (30, 30, 74, 56)",
+    "bbox x 64.5..72.5, y 39.5..47.5"
    ],
    [
     "PASS",

@@ -1,4 +1,4 @@
-floorplan checks: 93 PASS, 0 FAIL
+floorplan checks: 95 PASS, 0 FAIL
 PASS  J1 on board / at its edge  bbox x 9.53..18.47, y 63.65..71.00
 PASS  J2 on board / at its edge  bbox x 33.53..42.47, y 63.65..71.00
 PASS  J3 on board / at its edge  bbox x 53.53..62.47, y 63.65..71.00
@@ -88,6 +88,8 @@ PASS  J1 matches case model (USB-C power/service)  floorplan x=14 case x=14, bod
 PASS  J2 matches case model (USB-C Mac A)  floorplan x=38 case x=38, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0
 PASS  J3 matches case model (USB-C Mac B)  floorplan x=58 case x=58, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0
 PASS  J4 matches case model (DisplayPort)  floorplan x=80 case x=80, body w 19.0/19.0, h 5.6/5.6, overhang 1.0/1.0
+PASS  U1 under the lid vents (30, 30, 74, 56)  bbox x 44.5..51.5, y 48.5..55.5
+PASS  U8 under the lid vents (30, 30, 74, 56)  bbox x 64.5..72.5, y 39.5..47.5
 PASS  hole (4,4) matches case (inset 4.0)  
 PASS  hole (96,4) matches case (inset 4.0)  
 PASS  hole (4,66) matches case (inset 4.0)  
