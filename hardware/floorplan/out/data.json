@@ -1,0 +1,1861 @@
+{
+ "board": [
+  100.0,
+  70.0
+ ],
+ "holes": [
+  [
+   4,
+   4
+  ],
+  [
+   96,
+   4
+  ],
+  [
+   4,
+   66
+  ],
+  [
+   96,
+   66
+  ]
+ ],
+ "keepout": 7.0,
+ "vents": [
+  30,
+  22,
+  70,
+  48
+ ],
+ "parts": [
+  {
+   "ref": "J1",
+   "name": "USB-C power + service",
+   "role": "5 V in, RP2040 USB (firmware/console)",
+   "pkg": "USB-C 16-pin TYPE-C-31-M-12",
+   "lcsc": "C165948",
+   "w": 8.94,
+   "d": 7.35,
+   "x": 14,
+   "y": 67.325,
+   "rot": 0,
+   "h": 3.26,
+   "group": "power",
+   "sides": {
+    "N": "plug"
+   },
+   "edge": "rear",
+   "note": ""
+  },
+  {
+   "ref": "J2",
+   "name": "USB-C Mac A",
+   "role": "DP Alt Mode pin C + USB 2.0 from Mac A",
+   "pkg": "USB-C 24-pin receptacle (part TBD)",
+   "lcsc": "TBD",
+   "w": 8.94,
+   "d": 7.35,
+   "x": 38,
+   "y": 67.325,
+   "rot": 0,
+   "h": 3.26,
+   "group": "portA",
+   "sides": {
+    "N": "plug"
+   },
+   "edge": "rear",
+   "note": ""
+  },
+  {
+   "ref": "J3",
+   "name": "USB-C Mac B",
+   "role": "DP Alt Mode pin C + USB 2.0 from Mac B",
+   "pkg": "USB-C 24-pin receptacle (part TBD)",
+   "lcsc": "TBD",
+   "w": 8.94,
+   "d": 7.35,
+   "x": 58,
+   "y": 67.325,
+   "rot": 0,
+   "h": 3.26,
+   "group": "portB",
+   "sides": {
+    "N": "plug"
+   },
+   "edge": "rear",
+   "note": ""
+  },
+  {
+   "ref": "J4",
+   "name": "DisplayPort out",
+   "role": "to monitor via active DP->HDMI cable",
+   "pkg": "DP receptacle right-angle (part TBD)",
+   "lcsc": "TBD",
+   "w": 19.0,
+   "d": 13.0,
+   "x": 80,
+   "y": 64.5,
+   "rot": 0,
+   "h": 5.6,
+   "group": "video",
+   "sides": {
+    "N": "plug",
+    "S": "pins"
+   },
+   "edge": "rear",
+   "note": ""
+  },
+  {
+   "ref": "J5",
+   "name": "USB-A keyboard",
+   "role": "hub downstream 1",
+   "pkg": "USB-A AF 90 WJDG right-angle THT",
+   "lcsc": "C456018",
+   "w": 13.1,
+   "d": 14.0,
+   "x": 64,
+   "y": 6.0,
+   "rot": 0,
+   "h": 5.7,
+   "group": "usb",
+   "sides": {
+    "S": "plug"
+   },
+   "edge": "front",
+   "note": ""
+  },
+  {
+   "ref": "J6",
+   "name": "USB-A mouse",
+   "role": "hub downstream 2",
+   "pkg": "USB-A AF 90 WJDG right-angle THT",
+   "lcsc": "C456018",
+   "w": 13.1,
+   "d": 14.0,
+   "x": 84,
+   "y": 6.0,
+   "rot": 0,
+   "h": 5.7,
+   "group": "usb",
+   "sides": {
+    "S": "plug"
+   },
+   "edge": "front",
+   "note": ""
+  },
+  {
+   "ref": "SW1",
+   "name": "Button A",
+   "role": "select Mac A",
+   "pkg": "right-angle tactile 6x3.5 (part TBD)",
+   "lcsc": "TBD",
+   "w": 6.0,
+   "d": 3.5,
+   "x": 22,
+   "y": 1.75,
+   "rot": 0,
+   "h": 3.5,
+   "group": "ui",
+   "sides": {},
+   "edge": "front",
+   "note": ""
+  },
+  {
+   "ref": "SW2",
+   "name": "Button B",
+   "role": "select Mac B",
+   "pkg": "right-angle tactile 6x3.5 (part TBD)",
+   "lcsc": "TBD",
+   "w": 6.0,
+   "d": 3.5,
+   "x": 44,
+   "y": 1.75,
+   "rot": 0,
+   "h": 3.5,
+   "group": "ui",
+   "sides": {},
+   "edge": "front",
+   "note": ""
+  },
+  {
+   "ref": "D1",
+   "name": "LED A",
+   "role": "lit = Mac A active",
+   "pkg": "side-view LED (part TBD)",
+   "lcsc": "TBD",
+   "w": 2.0,
+   "d": 1.0,
+   "x": 14,
+   "y": 0.5,
+   "rot": 0,
+   "h": 0.8,
+   "group": "ui",
+   "sides": {},
+   "edge": "front",
+   "note": ""
+  },
+  {
+   "ref": "D2",
+   "name": "LED B",
+   "role": "lit = Mac B active",
+   "pkg": "side-view LED (part TBD)",
+   "lcsc": "TBD",
+   "w": 2.0,
+   "d": 1.0,
+   "x": 36,
+   "y": 0.5,
+   "rot": 0,
+   "h": 0.8,
+   "group": "ui",
+   "sides": {},
+   "edge": "front",
+   "note": ""
+  },
+  {
+   "ref": "U4",
+   "name": "TPD8S300 port A",
+   "role": "CC/SBU 24 V OVP + ESD (CC, SBU, D+/D- both rows), Mac A",
+   "pkg": "WQFN-20 3x3 (RUK)",
+   "lcsc": "check",
+   "w": 3.0,
+   "d": 3.0,
+   "x": 38,
+   "y": 59.5,
+   "rot": 0,
+   "h": 0.8,
+   "group": "portA",
+   "sides": {
+    "N": "connector",
+    "S": "system"
+   },
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U6",
+   "name": "TMUXHS4446 port A",
+   "role": "USB-C orientation crosspoint, sink table, 4-lane DP, Mac A",
+   "pkg": "WQFN-40 6x3 (RET)",
+   "lcsc": "C35471229",
+   "w": 6.0,
+   "d": 3.0,
+   "x": 38,
+   "y": 53.0,
+   "rot": 0,
+   "h": 0.8,
+   "group": "portA",
+   "sides": {
+    "N": "connector side: CTX/CRX 1,2 + SBU",
+    "S": "system side: DP0-3",
+    "E": "AUX, ctrl"
+   },
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "D3",
+   "name": "ESD lanes A1",
+   "role": "TPD4E05U06, SS pins row 1, Mac A",
+   "pkg": "USON-10 2.5x1.0",
+   "lcsc": "check",
+   "w": 2.5,
+   "d": 1.0,
+   "x": 34.4,
+   "y": 61.3,
+   "rot": 90,
+   "h": 0.6,
+   "group": "portA",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "D4",
+   "name": "ESD lanes A2",
+   "role": "TPD4E05U06, SS pins row 2, Mac A",
+   "pkg": "USON-10 2.5x1.0",
+   "lcsc": "check",
+   "w": 2.5,
+   "d": 1.0,
+   "x": 41.6,
+   "y": 61.3,
+   "rot": 90,
+   "h": 0.6,
+   "group": "portA",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U5",
+   "name": "TPD8S300 port B",
+   "role": "CC/SBU 24 V OVP + ESD (CC, SBU, D+/D- both rows), Mac B",
+   "pkg": "WQFN-20 3x3 (RUK)",
+   "lcsc": "check",
+   "w": 3.0,
+   "d": 3.0,
+   "x": 58,
+   "y": 59.5,
+   "rot": 0,
+   "h": 0.8,
+   "group": "portB",
+   "sides": {
+    "N": "connector",
+    "S": "system"
+   },
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U7",
+   "name": "TMUXHS4446 port B",
+   "role": "USB-C orientation crosspoint, sink table, 4-lane DP, Mac B",
+   "pkg": "WQFN-40 6x3 (RET)",
+   "lcsc": "C35471229",
+   "w": 6.0,
+   "d": 3.0,
+   "x": 58,
+   "y": 53.0,
+   "rot": 0,
+   "h": 0.8,
+   "group": "portB",
+   "sides": {
+    "N": "connector side: CTX/CRX 1,2 + SBU",
+    "S": "system side: DP0-3",
+    "E": "AUX, ctrl"
+   },
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "D5",
+   "name": "ESD lanes B1",
+   "role": "TPD4E05U06, SS pins row 1, Mac B",
+   "pkg": "USON-10 2.5x1.0",
+   "lcsc": "check",
+   "w": 2.5,
+   "d": 1.0,
+   "x": 54.4,
+   "y": 61.3,
+   "rot": 90,
+   "h": 0.6,
+   "group": "portB",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "D6",
+   "name": "ESD lanes B2",
+   "role": "TPD4E05U06, SS pins row 2, Mac B",
+   "pkg": "USON-10 2.5x1.0",
+   "lcsc": "check",
+   "w": 2.5,
+   "d": 1.0,
+   "x": 61.6,
+   "y": 61.3,
+   "rot": 90,
+   "h": 0.6,
+   "group": "portB",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U1",
+   "name": "TPS65988DH",
+   "role": "dual-port PD / DP Alt Mode controller (UFP_D, pin C only)",
+   "pkg": "VQFN-56 7x7 (RSH)",
+   "lcsc": "C2156209",
+   "w": 7.0,
+   "d": 7.0,
+   "x": 48,
+   "y": 52.0,
+   "rot": -90,
+   "h": 1.0,
+   "group": "pd",
+   "sides": {
+    "W": "VBUS1/2 sense, VIN_3V3, LDOs",
+    "S": "port 1 CC1/CC2, I2C3 (mux ctrl), I2C1",
+    "E": "I2C2, HPD1/HPD2, SPI flash, LDO_1V8",
+    "N": "port 2 CC1/CC2, HRESET"
+   },
+   "edge": null,
+   "note": "rot -90: port 1 CC faces Mac A (west), port 2 CC faces Mac B (east), VBUS sense faces the connectors (north), I2C/SPI/HPD face the MCU (south)"
+  },
+  {
+   "ref": "U2",
+   "name": "W25X05CL",
+   "role": "TPS65988 config flash (>=64 kB)",
+   "pkg": "USON-8 2x3",
+   "lcsc": "check",
+   "w": 3.0,
+   "d": 2.0,
+   "x": 48,
+   "y": 45.6,
+   "rot": 0,
+   "h": 0.6,
+   "group": "pd",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U8",
+   "name": "HD3SS215",
+   "role": "DP 2:1 mux: lanes + AUX + HPD (A = Mac A, B = Mac B, C = to DP out)",
+   "pkg": "VQFN-56 8x8 (RTQ)",
+   "lcsc": "C2150869 (low stock) / HD3SS215IRTQR C2674393",
+   "w": 8.0,
+   "d": 8.0,
+   "x": 68.5,
+   "y": 43.5,
+   "rot": 180,
+   "h": 1.0,
+   "group": "video",
+   "sides": {
+    "W": "port C (common) -> DP out",
+    "S": "AUX/DDC/HPD",
+    "E": "port B",
+    "N": "port A"
+   },
+   "edge": null,
+   "note": "rot 180: port B faces Mac B mux (west), port A faces south (Mac A lanes arrive from below), port C faces east toward the DP connector, AUX/HPD faces north"
+  },
+  {
+   "ref": "R1",
+   "name": "AUX caps + bias",
+   "role": "DP AUX AC caps, 100k bias, HPD divider/clamp",
+   "pkg": "0402 group",
+   "lcsc": "Basic",
+   "w": 5.0,
+   "d": 3.0,
+   "x": 78,
+   "y": 54.5,
+   "rot": 0,
+   "h": 0.6,
+   "group": "video",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U9",
+   "name": "DP_PWR switch",
+   "role": "3.3 V to DP_PWR (pin 20), fused ~0.5 A",
+   "pkg": "SOT-23-5 + 1206 fuse",
+   "lcsc": "check",
+   "w": 4.0,
+   "d": 3.0,
+   "x": 89.5,
+   "y": 54.5,
+   "rot": 0,
+   "h": 1.2,
+   "group": "video",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U10",
+   "name": "TS3USB221A",
+   "role": "USB 2.0 2:1 switch (Mac A / Mac B to hub)",
+   "pkg": "UQFN-10 1.5x2 (RSE)",
+   "lcsc": "C128396",
+   "w": 1.5,
+   "d": 2.0,
+   "x": 50.0,
+   "y": 30.0,
+   "rot": 0,
+   "h": 0.6,
+   "group": "usb",
+   "sides": {
+    "N": "1D/2D from Macs",
+    "S": "to hub"
+   },
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U11",
+   "name": "USB2512B",
+   "role": "USB 2.0 hub, 2 downstream ports",
+   "pkg": "QFN-36 6x6",
+   "lcsc": "C626658",
+   "w": 6.0,
+   "d": 6.0,
+   "x": 64.0,
+   "y": 26.0,
+   "rot": 0,
+   "h": 0.9,
+   "group": "usb",
+   "sides": {
+    "W": "upstream",
+    "S": "downstream"
+   },
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "Y2",
+   "name": "24 MHz",
+   "role": "hub crystal",
+   "pkg": "3225",
+   "lcsc": "check",
+   "w": 3.2,
+   "d": 2.5,
+   "x": 71.0,
+   "y": 27.0,
+   "rot": 0,
+   "h": 0.8,
+   "group": "usb",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U12",
+   "name": "SY6280 KBD",
+   "role": "USB-A VBUS current limit",
+   "pkg": "SOT-23-5",
+   "lcsc": "C55136",
+   "w": 3.0,
+   "d": 3.0,
+   "x": 55.0,
+   "y": 17.0,
+   "rot": 0,
+   "h": 1.2,
+   "group": "usb",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U13",
+   "name": "SY6280 MOUSE",
+   "role": "USB-A VBUS current limit",
+   "pkg": "SOT-23-5",
+   "lcsc": "C55136",
+   "w": 3.0,
+   "d": 3.0,
+   "x": 93.0,
+   "y": 17.0,
+   "rot": 0,
+   "h": 1.2,
+   "group": "usb",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U14",
+   "name": "RP2040",
+   "role": "MCU: buttons, LEDs, mux selects, HPD sequencing, I2C to PD, USB console",
+   "pkg": "QFN-56 7x7",
+   "lcsc": "C2040",
+   "w": 7.0,
+   "d": 7.0,
+   "x": 24.0,
+   "y": 34.0,
+   "rot": 0,
+   "h": 0.9,
+   "group": "mcu",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U15",
+   "name": "W25Q16 flash",
+   "role": "RP2040 QSPI flash",
+   "pkg": "USON-8 2x3",
+   "lcsc": "check",
+   "w": 3.0,
+   "d": 2.0,
+   "x": 24.0,
+   "y": 26.5,
+   "rot": 0,
+   "h": 0.6,
+   "group": "mcu",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "Y1",
+   "name": "12 MHz",
+   "role": "RP2040 crystal",
+   "pkg": "3225",
+   "lcsc": "check",
+   "w": 3.2,
+   "d": 2.5,
+   "x": 31.0,
+   "y": 29.5,
+   "rot": 0,
+   "h": 0.8,
+   "group": "mcu",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "TP1",
+   "name": "SWD pads",
+   "role": "Tag-Connect TC2030 / pogo, no header",
+   "pkg": "pads 8x4",
+   "lcsc": "-",
+   "w": 8.0,
+   "d": 4.0,
+   "x": 13.0,
+   "y": 40.0,
+   "rot": 0,
+   "h": 0.0,
+   "group": "mcu",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "TP2",
+   "name": "Pico header (DNP)",
+   "role": "external Pico for bring-up, footprint only",
+   "pkg": "1x8 2.54 footprint",
+   "lcsc": "-",
+   "w": 20.3,
+   "d": 2.5,
+   "x": 14.0,
+   "y": 46.5,
+   "rot": 0,
+   "h": 0.0,
+   "group": "mcu",
+   "sides": {},
+   "edge": null,
+   "note": "not populated on boards that go into the case"
+  },
+  {
+   "ref": "F1",
+   "name": "PPTC",
+   "role": "input fuse 5 V",
+   "pkg": "1812",
+   "lcsc": "C883162",
+   "w": 4.5,
+   "d": 3.2,
+   "x": 8.0,
+   "y": 58.0,
+   "rot": 0,
+   "h": 1.0,
+   "group": "power",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "D9",
+   "name": "SMAJ5.0A",
+   "role": "input TVS",
+   "pkg": "SMA",
+   "lcsc": "C113952",
+   "w": 5.2,
+   "d": 2.6,
+   "x": 21.0,
+   "y": 58.0,
+   "rot": 0,
+   "h": 2.3,
+   "group": "power",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U16",
+   "name": "USBLC6-2SC6",
+   "role": "ESD on J1 D+/D- (RP2040 USB)",
+   "pkg": "SOT-23-6",
+   "lcsc": "C7519",
+   "w": 3.0,
+   "d": 3.0,
+   "x": 14.0,
+   "y": 61.0,
+   "rot": 0,
+   "h": 1.2,
+   "group": "power",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "U17",
+   "name": "TLV62569 3V3",
+   "role": "5 V -> 3.3 V buck (all logic)",
+   "pkg": "SOT-23-5",
+   "lcsc": "C141836",
+   "w": 3.0,
+   "d": 3.0,
+   "x": 25.0,
+   "y": 51.5,
+   "rot": 0,
+   "h": 1.2,
+   "group": "power",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  },
+  {
+   "ref": "L1",
+   "name": "2.2 uH",
+   "role": "buck inductor",
+   "pkg": "4x4 FHD4020S",
+   "lcsc": "C602029",
+   "w": 4.0,
+   "d": 4.0,
+   "x": 19.5,
+   "y": 51.5,
+   "rot": 0,
+   "h": 2.0,
+   "group": "power",
+   "sides": {},
+   "edge": null,
+   "note": ""
+  }
+ ],
+ "buses": [
+  {
+   "name": "DP lanes Mac A -> mux A",
+   "group": "dp",
+   "pts": [
+    [
+     38,
+     63.6
+    ],
+    [
+     38,
+     54.5
+    ]
+   ],
+   "desc": "4 diff pairs, connector -> ESD -> TMUX_A connector side",
+   "lines": 8,
+   "hint": ""
+  },
+  {
+   "name": "DP lanes mux A -> HD3SS215 A",
+   "group": "dp",
+   "pts": [
+    [
+     38,
+     51.5
+    ],
+    [
+     38,
+     37.5
+    ],
+    [
+     68.5,
+     37.5
+    ],
+    [
+     68.5,
+     39.5
+    ]
+   ],
+   "desc": "4 diff pairs DP0-3 (TMUX_A system side -> HD3SS215 port A, south edge). 85-90 ohm, length-matched within pair",
+   "lines": 8,
+   "hint": "inner stripline under the TPS65988/USB2 crossings"
+  },
+  {
+   "name": "DP lanes Mac B -> mux B",
+   "group": "dp",
+   "pts": [
+    [
+     58,
+     63.6
+    ],
+    [
+     58,
+     54.5
+    ]
+   ],
+   "desc": "4 diff pairs, connector -> ESD -> TMUX_B connector side",
+   "lines": 8,
+   "hint": ""
+  },
+  {
+   "name": "DP lanes mux B -> HD3SS215 B",
+   "group": "dp",
+   "pts": [
+    [
+     58,
+     51.5
+    ],
+    [
+     58,
+     43.5
+    ],
+    [
+     64.5,
+     43.5
+    ]
+   ],
+   "desc": "4 diff pairs DP0-3 (TMUX_B system side -> HD3SS215 port B, west edge)",
+   "lines": 8,
+   "hint": ""
+  },
+  {
+   "name": "DP lanes HD3SS215 C -> DP out",
+   "group": "dp",
+   "pts": [
+    [
+     72.5,
+     43.5
+    ],
+    [
+     80,
+     43.5
+    ],
+    [
+     80,
+     58.0
+    ]
+   ],
+   "desc": "4 diff pairs ML0-3 + AC caps (100 ohm diff after the mux)",
+   "lines": 8,
+   "hint": ""
+  },
+  {
+   "name": "SBU/AUX Mac A",
+   "group": "aux",
+   "pts": [
+    [
+     38,
+     63.6
+    ],
+    [
+     37,
+     59.5
+    ],
+    [
+     41.0,
+     53.0
+    ],
+    [
+     42.5,
+     49.0
+    ],
+    [
+     66.0,
+     49.0
+    ],
+    [
+     66.0,
+     47.5
+    ]
+   ],
+   "desc": "SBU1/2 -> TPD8S300 OVP -> TMUX_A (orientation) -> AUX_A on HD3SS215 (north edge)",
+   "lines": 2,
+   "hint": ""
+  },
+  {
+   "name": "SBU/AUX Mac B",
+   "group": "aux",
+   "pts": [
+    [
+     58,
+     63.6
+    ],
+    [
+     57,
+     59.5
+    ],
+    [
+     61.0,
+     53.0
+    ],
+    [
+     62.5,
+     49.5
+    ],
+    [
+     70.0,
+     49.5
+    ],
+    [
+     70.0,
+     47.5
+    ]
+   ],
+   "desc": "SBU1/2 -> TPD8S300 OVP -> TMUX_B -> AUX_B on HD3SS215",
+   "lines": 2,
+   "hint": ""
+  },
+  {
+   "name": "AUX/HPD to DP out",
+   "group": "aux",
+   "pts": [
+    [
+     68.5,
+     47.5
+    ],
+    [
+     68.5,
+     50.5
+    ],
+    [
+     76.0,
+     54.5
+    ],
+    [
+     76.0,
+     58.0
+    ]
+   ],
+   "desc": "AUX_C (with AC caps + bias) and HPD_C to J4",
+   "lines": 3,
+   "hint": ""
+  },
+  {
+   "name": "CC port A",
+   "group": "cc",
+   "pts": [
+    [
+     38,
+     63.6
+    ],
+    [
+     38,
+     59.5
+    ],
+    [
+     43.0,
+     57.0
+    ],
+    [
+     44.5,
+     53.5
+    ]
+   ],
+   "desc": "CC1/CC2 Mac A -> TPD8S300 -> TPS65988 port 1",
+   "lines": 2,
+   "hint": ""
+  },
+  {
+   "name": "CC port B",
+   "group": "cc",
+   "pts": [
+    [
+     58,
+     63.6
+    ],
+    [
+     58,
+     59.5
+    ],
+    [
+     53.0,
+     57.0
+    ],
+    [
+     51.5,
+     53.5
+    ]
+   ],
+   "desc": "CC1/CC2 Mac B -> TPD8S300 -> TPS65988 port 2",
+   "lines": 2,
+   "hint": ""
+  },
+  {
+   "name": "VBUS sense A/B",
+   "group": "cc",
+   "pts": [
+    [
+     40.5,
+     63.6
+    ],
+    [
+     46.0,
+     57.5
+    ],
+    [
+     48.0,
+     55.5
+    ],
+    [
+     50.0,
+     57.5
+    ],
+    [
+     55.5,
+     63.6
+    ]
+   ],
+   "desc": "Mac VBUS -> TPS65988 VBUS1/VBUS2 sense only (sink-only, no power path to the board)",
+   "lines": 2,
+   "hint": ""
+  },
+  {
+   "name": "I2C1 MCU <-> TPS65988",
+   "group": "ctrl",
+   "pts": [
+    [
+     27.5,
+     35.5
+    ],
+    [
+     40.0,
+     41.0
+    ],
+    [
+     46.0,
+     48.5
+    ]
+   ],
+   "desc": "I2C + IRQ, MCU is master",
+   "lines": 3,
+   "hint": "crosses DP A lanes on another layer"
+  },
+  {
+   "name": "I2C3 TPS65988 -> TMUX A/B",
+   "group": "ctrl",
+   "pts": [
+    [
+     45.5,
+     48.5
+    ],
+    [
+     41.5,
+     50.5
+    ],
+    [
+     41.0,
+     52.0
+    ],
+    [
+     44.0,
+     56.5
+    ],
+    [
+     55.0,
+     56.5
+    ],
+    [
+     55.0,
+     54.0
+    ]
+   ],
+   "desc": "TPS65988 I2C3 master sets orientation/mode on both TMUXHS4446",
+   "lines": 2,
+   "hint": ""
+  },
+  {
+   "name": "SPI flash",
+   "group": "ctrl",
+   "pts": [
+    [
+     48.0,
+     48.5
+    ],
+    [
+     48.0,
+     46.6
+    ]
+   ],
+   "desc": "TPS65988 SPI -> W25X05CL",
+   "lines": 4,
+   "hint": ""
+  },
+  {
+   "name": "HPD",
+   "group": "ctrl",
+   "pts": [
+    [
+     78.0,
+     54.5
+    ],
+    [
+     60.0,
+     41.0
+    ],
+    [
+     50.5,
+     48.5
+    ]
+   ],
+   "desc": "monitor HPD -> conditioning -> MCU and TPS65988 HPD1/HPD2",
+   "lines": 1,
+   "hint": ""
+  },
+  {
+   "name": "HPD to MCU",
+   "group": "ctrl",
+   "pts": [
+    [
+     60.0,
+     41.0
+    ],
+    [
+     27.5,
+     33.0
+    ]
+   ],
+   "desc": "HPD sense into RP2040",
+   "lines": 1,
+   "hint": ""
+  },
+  {
+   "name": "Mux selects",
+   "group": "ctrl",
+   "pts": [
+    [
+     27.5,
+     32.0
+    ],
+    [
+     60.0,
+     33.0
+    ],
+    [
+     68.5,
+     39.5
+    ]
+   ],
+   "desc": "RP2040 -> HD3SS215 Dx_SEL/AUX_SEL/OE, TS3USB221A S/OE, hub RESET",
+   "lines": 4,
+   "hint": ""
+  },
+  {
+   "name": "Buttons + LEDs",
+   "group": "ctrl",
+   "pts": [
+    [
+     14,
+     1.0
+    ],
+    [
+     14,
+     8
+    ],
+    [
+     22,
+     3.5
+    ],
+    [
+     22,
+     30.5
+    ],
+    [
+     36,
+     1.0
+    ],
+    [
+     36,
+     8
+    ],
+    [
+     44,
+     3.5
+    ],
+    [
+     27.5,
+     30.5
+    ]
+   ],
+   "desc": "SW1/SW2 inputs, D1/D2 PWM outputs",
+   "lines": 4,
+   "hint": ""
+  },
+  {
+   "name": "USB2 Mac A",
+   "group": "usb",
+   "pts": [
+    [
+     37.0,
+     63.6
+    ],
+    [
+     37.0,
+     59.5
+    ],
+    [
+     43.0,
+     44.0
+    ],
+    [
+     49.6,
+     31.0
+    ]
+   ],
+   "desc": "D+/D- Mac A -> TPD8S300 (ESD) -> TS3USB221A 1D",
+   "lines": 2,
+   "hint": "crosses DP A lanes: via hop"
+  },
+  {
+   "name": "USB2 Mac B",
+   "group": "usb",
+   "pts": [
+    [
+     57.0,
+     63.6
+    ],
+    [
+     57.0,
+     59.5
+    ],
+    [
+     53.0,
+     44.0
+    ],
+    [
+     50.4,
+     31.0
+    ]
+   ],
+   "desc": "D+/D- Mac B -> TPD8S300 (ESD) -> TS3USB221A 2D",
+   "lines": 2,
+   "hint": "crosses DP A lanes: via hop"
+  },
+  {
+   "name": "USB2 switch -> hub",
+   "group": "usb",
+   "pts": [
+    [
+     50.0,
+     29.0
+    ],
+    [
+     50.0,
+     26.0
+    ],
+    [
+     61.0,
+     26.0
+    ]
+   ],
+   "desc": "D+/D- upstream, 90 ohm",
+   "lines": 2,
+   "hint": ""
+  },
+  {
+   "name": "USB2 hub -> USB-A",
+   "group": "usb",
+   "pts": [
+    [
+     62.0,
+     23.0
+    ],
+    [
+     64.0,
+     13.0
+    ],
+    [
+     66.0,
+     23.0
+    ],
+    [
+     84.0,
+     13.0
+    ]
+   ],
+   "desc": "two downstream D+/D- pairs",
+   "lines": 2,
+   "hint": ""
+  },
+  {
+   "name": "RP2040 USB -> J1",
+   "group": "usb",
+   "pts": [
+    [
+     20.5,
+     35.0
+    ],
+    [
+     11.0,
+     38.0
+    ],
+    [
+     11.0,
+     55.0
+    ],
+    [
+     14.0,
+     61.0
+    ],
+    [
+     14.0,
+     63.6
+    ]
+   ],
+   "desc": "RP2040 USB (UF2 updates, serial console) via USBLC6 to J1",
+   "lines": 2,
+   "hint": ""
+  },
+  {
+   "name": "5 V input",
+   "group": "pwr",
+   "pts": [
+    [
+     14.0,
+     63.6
+    ],
+    [
+     8.0,
+     58.0
+    ],
+    [
+     21.0,
+     58.0
+    ],
+    [
+     19.5,
+     51.5
+    ]
+   ],
+   "desc": "J1 VBUS -> PPTC -> TVS -> buck input",
+   "lines": 3,
+   "hint": ""
+  },
+  {
+   "name": "5 V to USB-A switches",
+   "group": "pwr",
+   "pts": [
+    [
+     21.0,
+     58.0
+    ],
+    [
+     30.0,
+     20.0
+    ],
+    [
+     55.0,
+     17.0
+    ],
+    [
+     93.0,
+     17.0
+    ]
+   ],
+   "desc": "5 V rail to SY6280 x2 (inner-layer pour; ~1 A)",
+   "lines": 3,
+   "hint": ""
+  },
+  {
+   "name": "3.3 V rail",
+   "group": "pwr",
+   "pts": [
+    [
+     25.0,
+     51.5
+    ],
+    [
+     24.0,
+     37.5
+    ],
+    [
+     48.0,
+     48.5
+    ],
+    [
+     68.5,
+     47.5
+    ],
+    [
+     64.0,
+     29.0
+    ],
+    [
+     89.5,
+     54.5
+    ]
+   ],
+   "desc": "buck -> TPS65988 VIN_3V3, TMUX x2, HD3SS215, hub, RP2040, DP_PWR switch (inner plane)",
+   "lines": 3,
+   "hint": ""
+  }
+ ],
+ "colors": {
+  "dp": "#d85a30",
+  "aux": "#7f77dd",
+  "cc": "#1d9e75",
+  "ctrl": "#888780",
+  "usb": "#378add",
+  "pwr": "#ba7517"
+ },
+ "groups": {
+  "dp": "DisplayPort main lanes",
+  "aux": "SBU / AUX / HPD to DP",
+  "cc": "CC + VBUS sense",
+  "ctrl": "Control (I2C, SPI, HPD, selects, UI)",
+  "usb": "USB 2.0",
+  "pwr": "Power"
+ },
+ "checks": {
+  "passed": 93,
+  "failed": 0,
+  "lines": [
+   [
+    "PASS",
+    "J1 on board / at its edge",
+    "bbox x 9.53..18.47, y 63.65..71.00"
+   ],
+   [
+    "PASS",
+    "J2 on board / at its edge",
+    "bbox x 33.53..42.47, y 63.65..71.00"
+   ],
+   [
+    "PASS",
+    "J3 on board / at its edge",
+    "bbox x 53.53..62.47, y 63.65..71.00"
+   ],
+   [
+    "PASS",
+    "J4 on board / at its edge",
+    "bbox x 70.50..89.50, y 58.00..71.00"
+   ],
+   [
+    "PASS",
+    "J5 on board / at its edge",
+    "bbox x 57.45..70.55, y -1.00..13.00"
+   ],
+   [
+    "PASS",
+    "J6 on board / at its edge",
+    "bbox x 77.45..90.55, y -1.00..13.00"
+   ],
+   [
+    "PASS",
+    "SW1 on board / at its edge",
+    "bbox x 19.00..25.00, y 0.00..3.50"
+   ],
+   [
+    "PASS",
+    "SW2 on board / at its edge",
+    "bbox x 41.00..47.00, y 0.00..3.50"
+   ],
+   [
+    "PASS",
+    "D1 on board / at its edge",
+    "bbox x 13.00..15.00, y 0.00..1.00"
+   ],
+   [
+    "PASS",
+    "D2 on board / at its edge",
+    "bbox x 35.00..37.00, y 0.00..1.00"
+   ],
+   [
+    "PASS",
+    "U4 on board / at its edge",
+    "bbox x 36.50..39.50, y 58.00..61.00"
+   ],
+   [
+    "PASS",
+    "U6 on board / at its edge",
+    "bbox x 35.00..41.00, y 51.50..54.50"
+   ],
+   [
+    "PASS",
+    "D3 on board / at its edge",
+    "bbox x 33.90..34.90, y 60.05..62.55"
+   ],
+   [
+    "PASS",
+    "D4 on board / at its edge",
+    "bbox x 41.10..42.10, y 60.05..62.55"
+   ],
+   [
+    "PASS",
+    "U5 on board / at its edge",
+    "bbox x 56.50..59.50, y 58.00..61.00"
+   ],
+   [
+    "PASS",
+    "U7 on board / at its edge",
+    "bbox x 55.00..61.00, y 51.50..54.50"
+   ],
+   [
+    "PASS",
+    "D5 on board / at its edge",
+    "bbox x 53.90..54.90, y 60.05..62.55"
+   ],
+   [
+    "PASS",
+    "D6 on board / at its edge",
+    "bbox x 61.10..62.10, y 60.05..62.55"
+   ],
+   [
+    "PASS",
+    "U1 on board / at its edge",
+    "bbox x 44.50..51.50, y 48.50..55.50"
+   ],
+   [
+    "PASS",
+    "U2 on board / at its edge",
+    "bbox x 46.50..49.50, y 44.60..46.60"
+   ],
+   [
+    "PASS",
+    "U8 on board / at its edge",
+    "bbox x 64.50..72.50, y 39.50..47.50"
+   ],
+   [
+    "PASS",
+    "R1 on board / at its edge",
+    "bbox x 75.50..80.50, y 53.00..56.00"
+   ],
+   [
+    "PASS",
+    "U9 on board / at its edge",
+    "bbox x 87.50..91.50, y 53.00..56.00"
+   ],
+   [
+    "PASS",
+    "U10 on board / at its edge",
+    "bbox x 49.25..50.75, y 29.00..31.00"
+   ],
+   [
+    "PASS",
+    "U11 on board / at its edge",
+    "bbox x 61.00..67.00, y 23.00..29.00"
+   ],
+   [
+    "PASS",
+    "Y2 on board / at its edge",
+    "bbox x 69.40..72.60, y 25.75..28.25"
+   ],
+   [
+    "PASS",
+    "U12 on board / at its edge",
+    "bbox x 53.50..56.50, y 15.50..18.50"
+   ],
+   [
+    "PASS",
+    "U13 on board / at its edge",
+    "bbox x 91.50..94.50, y 15.50..18.50"
+   ],
+   [
+    "PASS",
+    "U14 on board / at its edge",
+    "bbox x 20.50..27.50, y 30.50..37.50"
+   ],
+   [
+    "PASS",
+    "U15 on board / at its edge",
+    "bbox x 22.50..25.50, y 25.50..27.50"
+   ],
+   [
+    "PASS",
+    "Y1 on board / at its edge",
+    "bbox x 29.40..32.60, y 28.25..30.75"
+   ],
+   [
+    "PASS",
+    "TP1 on board / at its edge",
+    "bbox x 9.00..17.00, y 38.00..42.00"
+   ],
+   [
+    "PASS",
+    "TP2 on board / at its edge",
+    "bbox x 3.85..24.15, y 45.25..47.75"
+   ],
+   [
+    "PASS",
+    "F1 on board / at its edge",
+    "bbox x 5.75..10.25, y 56.40..59.60"
+   ],
+   [
+    "PASS",
+    "D9 on board / at its edge",
+    "bbox x 18.40..23.60, y 56.70..59.30"
+   ],
+   [
+    "PASS",
+    "U16 on board / at its edge",
+    "bbox x 12.50..15.50, y 59.50..62.50"
+   ],
+   [
+    "PASS",
+    "U17 on board / at its edge",
+    "bbox x 23.50..26.50, y 50.00..53.00"
+   ],
+   [
+    "PASS",
+    "L1 on board / at its edge",
+    "bbox x 17.50..21.50, y 49.50..53.50"
+   ],
+   [
+    "PASS",
+    "courtyard overlaps (all pairs)",
+    "see FAIL lines if any"
+   ],
+   [
+    "PASS",
+    "J1 clear of hole keep-out (4,66)",
+    "+2.03 mm"
+   ],
+   [
+    "PASS",
+    "J6 clear of hole keep-out (96,4)",
+    "+1.95 mm"
+   ],
+   [
+    "PASS",
+    "J1 height <= 5.7 mm",
+    "3.26 mm"
+   ],
+   [
+    "PASS",
+    "J2 height <= 5.7 mm",
+    "3.26 mm"
+   ],
+   [
+    "PASS",
+    "J3 height <= 5.7 mm",
+    "3.26 mm"
+   ],
+   [
+    "PASS",
+    "J4 height <= 5.7 mm",
+    "5.6 mm"
+   ],
+   [
+    "PASS",
+    "J5 height <= 5.7 mm",
+    "5.7 mm"
+   ],
+   [
+    "PASS",
+    "J6 height <= 5.7 mm",
+    "5.7 mm"
+   ],
+   [
+    "PASS",
+    "SW1 height <= 5.7 mm",
+    "3.5 mm"
+   ],
+   [
+    "PASS",
+    "SW2 height <= 5.7 mm",
+    "3.5 mm"
+   ],
+   [
+    "PASS",
+    "D1 height <= 5.7 mm",
+    "0.8 mm"
+   ],
+   [
+    "PASS",
+    "D2 height <= 5.7 mm",
+    "0.8 mm"
+   ],
+   [
+    "PASS",
+    "U4 height <= 5.0 mm",
+    "0.8 mm"
+   ],
+   [
+    "PASS",
+    "U6 height <= 5.0 mm",
+    "0.8 mm"
+   ],
+   [
+    "PASS",
+    "D3 height <= 5.0 mm",
+    "0.6 mm"
+   ],
+   [
+    "PASS",
+    "D4 height <= 5.0 mm",
+    "0.6 mm"
+   ],
+   [
+    "PASS",
+    "U5 height <= 5.0 mm",
+    "0.8 mm"
+   ],
+   [
+    "PASS",
+    "U7 height <= 5.0 mm",
+    "0.8 mm"
+   ],
+   [
+    "PASS",
+    "D5 height <= 5.0 mm",
+    "0.6 mm"
+   ],
+   [
+    "PASS",
+    "D6 height <= 5.0 mm",
+    "0.6 mm"
+   ],
+   [
+    "PASS",
+    "U1 height <= 5.0 mm",
+    "1.0 mm"
+   ],
+   [
+    "PASS",
+    "U2 height <= 5.0 mm",
+    "0.6 mm"
+   ],
+   [
+    "PASS",
+    "U8 height <= 5.0 mm",
+    "1.0 mm"
+   ],
+   [
+    "PASS",
+    "R1 height <= 5.0 mm",
+    "0.6 mm"
+   ],
+   [
+    "PASS",
+    "U9 height <= 5.0 mm",
+    "1.2 mm"
+   ],
+   [
+    "PASS",
+    "U10 height <= 5.0 mm",
+    "0.6 mm"
+   ],
+   [
+    "PASS",
+    "U11 height <= 5.0 mm",
+    "0.9 mm"
+   ],
+   [
+    "PASS",
+    "Y2 height <= 5.0 mm",
+    "0.8 mm"
+   ],
+   [
+    "PASS",
+    "U12 height <= 5.0 mm",
+    "1.2 mm"
+   ],
+   [
+    "PASS",
+    "U13 height <= 5.0 mm",
+    "1.2 mm"
+   ],
+   [
+    "PASS",
+    "U14 height <= 5.0 mm",
+    "0.9 mm"
+   ],
+   [
+    "PASS",
+    "U15 height <= 5.0 mm",
+    "0.6 mm"
+   ],
+   [
+    "PASS",
+    "Y1 height <= 5.0 mm",
+    "0.8 mm"
+   ],
+   [
+    "PASS",
+    "TP1 height <= 5.0 mm",
+    "0.0 mm"
+   ],
+   [
+    "PASS",
+    "TP2 height <= 5.0 mm",
+    "0.0 mm"
+   ],
+   [
+    "PASS",
+    "F1 height <= 5.0 mm",
+    "1.0 mm"
+   ],
+   [
+    "PASS",
+    "D9 height <= 5.0 mm",
+    "2.3 mm"
+   ],
+   [
+    "PASS",
+    "U16 height <= 5.0 mm",
+    "1.2 mm"
+   ],
+   [
+    "PASS",
+    "U17 height <= 5.0 mm",
+    "1.2 mm"
+   ],
+   [
+    "PASS",
+    "L1 height <= 5.0 mm",
+    "2.0 mm"
+   ],
+   [
+    "PASS",
+    "D1 matches case model (LED A)",
+    "floorplan x=14 case x=14"
+   ],
+   [
+    "PASS",
+    "SW1 matches case model (Button A)",
+    "floorplan x=22 case x=22"
+   ],
+   [
+    "PASS",
+    "D2 matches case model (LED B)",
+    "floorplan x=36 case x=36"
+   ],
+   [
+    "PASS",
+    "SW2 matches case model (Button B)",
+    "floorplan x=44 case x=44"
+   ],
+   [
+    "PASS",
+    "J5 matches case model (USB-A kbd)",
+    "floorplan x=64 case x=64, body w 13.1/13.1, h 5.7/5.7, overhang 1.0/1.0"
+   ],
+   [
+    "PASS",
+    "J6 matches case model (USB-A mouse)",
+    "floorplan x=84 case x=84, body w 13.1/13.1, h 5.7/5.7, overhang 1.0/1.0"
+   ],
+   [
+    "PASS",
+    "J1 matches case model (USB-C power/service)",
+    "floorplan x=14 case x=14, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0"
+   ],
+   [
+    "PASS",
+    "J2 matches case model (USB-C Mac A)",
+    "floorplan x=38 case x=38, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0"
+   ],
+   [
+    "PASS",
+    "J3 matches case model (USB-C Mac B)",
+    "floorplan x=58 case x=58, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0"
+   ],
+   [
+    "PASS",
+    "J4 matches case model (DisplayPort)",
+    "floorplan x=80 case x=80, body w 19.0/19.0, h 5.6/5.6, overhang 1.0/1.0"
+   ],
+   [
+    "PASS",
+    "hole (4,4) matches case (inset 4.0)",
+    ""
+   ],
+   [
+    "PASS",
+    "hole (96,4) matches case (inset 4.0)",
+    ""
+   ],
+   [
+    "PASS",
+    "hole (4,66) matches case (inset 4.0)",
+    ""
+   ],
+   [
+    "PASS",
+    "hole (96,66) matches case (inset 4.0)",
+    ""
+   ]
+  ]
+ }
+}

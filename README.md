@@ -14,7 +14,7 @@ A small desktop box that lets **two MacBooks share one monitor, keyboard and mou
 | Chip list | Frozen for rev A schematic |
 | Case | Rev A CAD done, 68/68 fit checks pass — [mechanical/case](mechanical/case) |
 | Verification | [Report](docs/07-verification-2026-11-27.md) against datasheets / suppliers |
-| Schematic / PCB | Not started — [hardware/](hardware) |
+| Schematic / PCB | F1 floorplan in owner review — [hardware/PLAN.md](hardware/PLAN.md), [floorplan](hardware/floorplan) |
 | Firmware | Planned — [firmware/](firmware), [plan](docs/03-firmware-plan.md) |
 
 ## How it works
