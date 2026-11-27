@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+mechanical/case/out/_part_*.stl
+mechanical/case/out/_loose_*.stl
+mechanical/case/out/kvm_pcb_dummy.stl
+*-backups/
+*.kicad_prl
+fp-info-cache
+build/

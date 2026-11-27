@@ -1,0 +1,556 @@
+{
+ "outer_mm": [
+  105.5,
+  75.0,
+  15.8
+ ],
+ "z_levels": {
+  "bottom": -7.1,
+  "floor_top": -5.1,
+  "pcb_bottom": -1.6,
+  "pcb_top": 0.0,
+  "split": 1.2,
+  "ceiling": 6.7,
+  "top": 8.7
+ },
+ "screw": "4x M3x8 DIN912 socket head + 4x M3 brass insert (JLC3DP service)",
+ "feet": "4x 10 mm self-adhesive rubber feet (cover the screws)",
+ "passed": 68,
+ "total": 68,
+ "checks": [
+  {
+   "check": "PCB does not touch shells (except bosses/posts contact faces)",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "LED A: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "Button A: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "LED B: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "Button B: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "USB-A kbd: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "USB-A mouse: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "USB-C power/service: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "USB-C Mac A: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "USB-C Mac B: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "DisplayPort: body clear of case",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "Button A: cap/pipe clear of case (free fit)",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "Button A: retained by flange (cannot fall out)",
+   "ok": true,
+   "detail": "forward-shift overlap 4.808 mm3"
+  },
+  {
+   "check": "Button B: cap/pipe clear of case (free fit)",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "Button B: retained by flange (cannot fall out)",
+   "ok": true,
+   "detail": "forward-shift overlap 4.808 mm3"
+  },
+  {
+   "check": "LED A: cap/pipe clear of case (free fit)",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "LED A: retained by flange (cannot fall out)",
+   "ok": true,
+   "detail": "forward-shift overlap 1.270 mm3"
+  },
+  {
+   "check": "LED B: cap/pipe clear of case (free fit)",
+   "ok": true,
+   "detail": "overlap 0.0000 mm3"
+  },
+  {
+   "check": "LED B: retained by flange (cannot fall out)",
+   "ok": true,
+   "detail": "forward-shift overlap 1.270 mm3"
+  },
+  {
+   "check": "LED A: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -2.00..2.80"
+  },
+  {
+   "check": "Button A: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -3.05..6.55"
+  },
+  {
+   "check": "LED B: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -2.00..2.80"
+  },
+  {
+   "check": "Button B: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -3.05..6.55"
+  },
+  {
+   "check": "USB-A kbd: cutout clears body by >= 0.5 mm",
+   "ok": true,
+   "detail": "side 1.45, below 1.40, above 1.40 mm"
+  },
+  {
+   "check": "USB-A kbd: top web above cutout >= 1.0 mm",
+   "ok": true,
+   "detail": "1.60 mm"
+  },
+  {
+   "check": "USB-A kbd: connector face recess from outer surface <= 2.0 mm",
+   "ok": true,
+   "detail": "1.50 mm"
+  },
+  {
+   "check": "USB-A kbd: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -1.40..7.10"
+  },
+  {
+   "check": "USB-A mouse: cutout clears body by >= 0.5 mm",
+   "ok": true,
+   "detail": "side 1.45, below 1.40, above 1.40 mm"
+  },
+  {
+   "check": "USB-A mouse: top web above cutout >= 1.0 mm",
+   "ok": true,
+   "detail": "1.60 mm"
+  },
+  {
+   "check": "USB-A mouse: connector face recess from outer surface <= 2.0 mm",
+   "ok": true,
+   "detail": "1.50 mm"
+  },
+  {
+   "check": "USB-A mouse: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -1.40..7.10"
+  },
+  {
+   "check": "USB-C power/service: cutout clears body by >= 0.5 mm",
+   "ok": true,
+   "detail": "side 2.03, below 1.87, above 1.87 mm"
+  },
+  {
+   "check": "USB-C power/service: top web above cutout >= 1.0 mm",
+   "ok": true,
+   "detail": "3.57 mm"
+  },
+  {
+   "check": "USB-C power/service: connector face recess from outer surface <= 2.0 mm",
+   "ok": true,
+   "detail": "1.50 mm"
+  },
+  {
+   "check": "USB-C power/service: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -1.87..5.13"
+  },
+  {
+   "check": "USB-C Mac A: cutout clears body by >= 0.5 mm",
+   "ok": true,
+   "detail": "side 2.03, below 1.87, above 1.87 mm"
+  },
+  {
+   "check": "USB-C Mac A: top web above cutout >= 1.0 mm",
+   "ok": true,
+   "detail": "3.57 mm"
+  },
+  {
+   "check": "USB-C Mac A: connector face recess from outer surface <= 2.0 mm",
+   "ok": true,
+   "detail": "1.50 mm"
+  },
+  {
+   "check": "USB-C Mac A: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -1.87..5.13"
+  },
+  {
+   "check": "USB-C Mac B: cutout clears body by >= 0.5 mm",
+   "ok": true,
+   "detail": "side 2.03, below 1.87, above 1.87 mm"
+  },
+  {
+   "check": "USB-C Mac B: top web above cutout >= 1.0 mm",
+   "ok": true,
+   "detail": "3.57 mm"
+  },
+  {
+   "check": "USB-C Mac B: connector face recess from outer surface <= 2.0 mm",
+   "ok": true,
+   "detail": "1.50 mm"
+  },
+  {
+   "check": "USB-C Mac B: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -1.87..5.13"
+  },
+  {
+   "check": "DisplayPort: cutout clears body by >= 0.5 mm",
+   "ok": true,
+   "detail": "side 1.25, below 1.95, above 1.95 mm"
+  },
+  {
+   "check": "DisplayPort: top web above cutout >= 1.0 mm",
+   "ok": true,
+   "detail": "1.15 mm"
+  },
+  {
+   "check": "DisplayPort: connector face recess from outer surface <= 2.0 mm",
+   "ok": true,
+   "detail": "1.50 mm"
+  },
+  {
+   "check": "DisplayPort: split line z=1.2 runs through its opening",
+   "ok": true,
+   "detail": "opening z -1.95..7.55"
+  },
+  {
+   "check": "front: web LED A | Button A >= 2.0 mm",
+   "ok": true,
+   "detail": "3.05 mm"
+  },
+  {
+   "check": "front: web Button A | LED B >= 2.0 mm",
+   "ok": true,
+   "detail": "9.05 mm"
+  },
+  {
+   "check": "front: web LED B | Button B >= 2.0 mm",
+   "ok": true,
+   "detail": "3.05 mm"
+  },
+  {
+   "check": "front: web Button B | USB-A kbd >= 2.0 mm",
+   "ok": true,
+   "detail": "8.70 mm"
+  },
+  {
+   "check": "front: web USB-A kbd | USB-A mouse >= 2.0 mm",
+   "ok": true,
+   "detail": "4.00 mm"
+  },
+  {
+   "check": "front: openings inside wall span",
+   "ok": true,
+   "detail": "left margin 13.10, right margin 8.75 mm"
+  },
+  {
+   "check": "rear: web USB-C power/service | USB-C Mac A >= 2.0 mm",
+   "ok": true,
+   "detail": "11.00 mm"
+  },
+  {
+   "check": "rear: web USB-C Mac A | USB-C Mac B >= 2.0 mm",
+   "ok": true,
+   "detail": "7.00 mm"
+  },
+  {
+   "check": "rear: web USB-C Mac B | DisplayPort >= 2.0 mm",
+   "ok": true,
+   "detail": "4.75 mm"
+  },
+  {
+   "check": "rear: openings inside wall span",
+   "ok": true,
+   "detail": "left margin 8.25, right margin 10.00 mm"
+  },
+  {
+   "check": "USB-A mouse: clear of hole keep-out at (96.0,4.0)",
+   "ok": true,
+   "detail": "1.95 mm margin"
+  },
+  {
+   "check": "tallest part below roof",
+   "ok": true,
+   "detail": "1.00 mm clearance"
+  },
+  {
+   "check": "button: cap-to-actuator gap 0.15-0.35 mm",
+   "ok": true,
+   "detail": "0.25 mm"
+  },
+  {
+   "check": "button: cap still proud when fully pressed",
+   "ok": true,
+   "detail": "0.70 mm proud at bottom of travel"
+  },
+  {
+   "check": "button: radial clearance shank/hole 0.25-0.4 mm (SLA cap in MJF wall)",
+   "ok": true,
+   "detail": "0.30 mm"
+  },
+  {
+   "check": "LED: pipe back face 0.05-1.0 mm in front of LED",
+   "ok": true,
+   "detail": "0.60 mm"
+  },
+  {
+   "check": "screw: full insert engagement",
+   "ok": true,
+   "detail": "4.10 mm into post (insert 4.0)"
+  },
+  {
+   "check": "screw: tip does not bottom out",
+   "ok": true,
+   "detail": "tip z=4.10, hole depth 5.0"
+  },
+  {
+   "check": "screw: material under head >= 2 mm",
+   "ok": true,
+   "detail": "2.30 mm"
+  },
+  {
+   "check": "foot pocket covers screw counterbore",
+   "ok": true,
+   "detail": "pocket 10.5 vs cbore 6.0"
+  },
+  {
+   "check": "board-to-wall slack covers MJF tolerance",
+   "ok": true,
+   "detail": "side gaps 0.75, front/rear 0.5; MJF +/-0.43 at 105 mm"
+  }
+ ],
+ "params": {
+  "board_w": 100.0,
+  "board_d": 70.0,
+  "board_t": 1.6,
+  "board_r": 2.0,
+  "hole_d": 3.2,
+  "hole_inset": 4.0,
+  "keepout_d": 7.0,
+  "wall": 2.0,
+  "floor": 2.0,
+  "roof": 2.0,
+  "outer_r": 3.0,
+  "gap_side": 0.75,
+  "gap_fr": 0.5,
+  "standoff": 3.5,
+  "max_part_h": 5.7,
+  "top_clear": 1.0,
+  "split_z": 1.2,
+  "cut_clear": 0.5,
+  "screw_len": 8.0,
+  "screw_head_d": 5.5,
+  "screw_head_h": 3.0,
+  "cbore_d": 6.0,
+  "cbore_h": 3.2,
+  "clear_hole_d": 3.4,
+  "boss_d": 7.0,
+  "insert_len": 4.0,
+  "insert_hole_d": 4.0,
+  "insert_hole_depth": 5.0,
+  "foot_d": 10.0,
+  "foot_pocket_d": 10.5,
+  "foot_pocket_h": 0.6,
+  "btn_hole_d": 6.6,
+  "cap_shank_d": 6.0,
+  "cap_proud": 1.2,
+  "cap_flange_d": 9.0,
+  "cap_flange_t": 0.75,
+  "btn_pocket_d": 9.6,
+  "btn_pocket_h": 1.0,
+  "act_axis_z": 1.75,
+  "act_tip_overhang": 0.5,
+  "sw_travel": 0.25,
+  "sw_body": [
+   6.0,
+   3.5,
+   3.5
+  ],
+  "led_axis_z": 0.4,
+  "led_body": [
+   2.0,
+   1.0,
+   0.8
+  ],
+  "pipe_d": 3.0,
+  "pipe_hole_d": 3.3,
+  "pipe_flange_d": 4.4,
+  "pipe_flange_t": 0.5,
+  "pipe_pocket_d": 4.8,
+  "pipe_pocket_h": 0.6
+ },
+ "parts": [
+  {
+   "name": "LED A",
+   "edge": "front",
+   "x": 14,
+   "kind": "led"
+  },
+  {
+   "name": "Button A",
+   "edge": "front",
+   "x": 22,
+   "kind": "button"
+  },
+  {
+   "name": "LED B",
+   "edge": "front",
+   "x": 36,
+   "kind": "led"
+  },
+  {
+   "name": "Button B",
+   "edge": "front",
+   "x": 44,
+   "kind": "button"
+  },
+  {
+   "name": "USB-A kbd",
+   "edge": "front",
+   "x": 64,
+   "kind": "conn",
+   "body": [
+    13.1,
+    14.0,
+    5.7
+   ],
+   "zc": 2.85,
+   "overhang": 1.0,
+   "cut": [
+    16.0,
+    8.5,
+    1.5
+   ]
+  },
+  {
+   "name": "USB-A mouse",
+   "edge": "front",
+   "x": 84,
+   "kind": "conn",
+   "body": [
+    13.1,
+    14.0,
+    5.7
+   ],
+   "zc": 2.85,
+   "overhang": 1.0,
+   "cut": [
+    16.0,
+    8.5,
+    1.5
+   ]
+  },
+  {
+   "name": "USB-C power/service",
+   "edge": "rear",
+   "x": 14,
+   "kind": "conn",
+   "body": [
+    8.94,
+    7.35,
+    3.26
+   ],
+   "zc": 1.63,
+   "overhang": 1.0,
+   "cut": [
+    13.0,
+    7.0,
+    3.5
+   ]
+  },
+  {
+   "name": "USB-C Mac A",
+   "edge": "rear",
+   "x": 38,
+   "kind": "conn",
+   "body": [
+    8.94,
+    7.35,
+    3.26
+   ],
+   "zc": 1.63,
+   "overhang": 1.0,
+   "cut": [
+    13.0,
+    7.0,
+    3.5
+   ]
+  },
+  {
+   "name": "USB-C Mac B",
+   "edge": "rear",
+   "x": 58,
+   "kind": "conn",
+   "body": [
+    8.94,
+    7.35,
+    3.26
+   ],
+   "zc": 1.63,
+   "overhang": 1.0,
+   "cut": [
+    13.0,
+    7.0,
+    3.5
+   ]
+  },
+  {
+   "name": "DisplayPort",
+   "edge": "rear",
+   "x": 80,
+   "kind": "conn",
+   "body": [
+    19.0,
+    13.0,
+    5.6
+   ],
+   "zc": 2.8,
+   "overhang": 1.0,
+   "cut": [
+    21.5,
+    9.5,
+    1.5
+   ]
+  }
+ ]
+}
