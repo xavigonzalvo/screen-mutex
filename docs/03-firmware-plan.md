@@ -39,9 +39,10 @@
    - Monitor PD controller IRQs (cable plug/unplug, Alt Mode entered) and log over USB serial.
 5. Watchdog kick; on fault → safe state (both LEDs blink).
 
-## Prototype before the PCB arrives
-- Raspberry Pi Pico board + TPS65988EVM + mux breakout boards on the bench.
-- Develop PD config + switching logic there; the same code moves to the custom PCB with only pin changes.
+## Before the PCB arrives
+- Write the RP2040 state machine (buttons, LEDs, debounce, switching sequence, flash storage, USB serial console) on a Raspberry Pi Pico with LEDs/buttons on a breadboard; it moves to the custom PCB with only pin changes.
+- Optional: build and debug the TPS65988 configuration (UFP_D, DP Alt Mode, pin assignment C only, HPD on GPIO3/4) on a TPS65988EVM. The EVM is a source-side (laptop) board, so it can show that a Mac negotiates DP Alt Mode with that config, but it cannot pass video from a Mac to a monitor.
+- The real end-to-end video test is rev A board bring-up (see 06-design-review-merged.md).
 
 ## Bring-up order on first boards
 1. Power rails → SWD connect → blink LEDs.

@@ -1,47 +1,62 @@
 # Design review: Claude rev 0 vs "Dual-MacBook USB-C KVM PCB Design" (alternative)
 
-Date: 2026-11-27, updated after verification (07-verification-2026-11-27.md), monitor info and user decisions. **Current source of truth for electronics.** Supersedes conflicting items in 01, 02 and 04. The alternative design is in `alternative-design-dual-macbook-kvm.md`.
+Date: 2026-11-27. **Current source of truth for electronics and the development plan.** Supersedes conflicting items in 01, 02 and 04. The alternative design is in `alternative-design-dual-macbook-kvm.md`.
 
 ## Decisions log (2026-11-27)
-- **Video output: DisplayPort receptacle on the box** + user-supplied **active DP→HDMI 2.0 (4K60) adapter cable** to the monitor.
-- **PD controller: TI TPS65988DH.** NRND accepted → buy all prototype quantity up front.
-- Video mux: HD3SS215 (monitor is HDMI-only → ≤4K60).
+| Decision | Choice | Why |
+|---|---|---|
+| Video output | DisplayPort receptacle on the box + user-supplied **active DP→HDMI 2.0 (4K60) cable** to the monitor | Monitor is HDMI-only; avoids an on-board DP→HDMI converter with vendor firmware |
+| Video mux | **HD3SS215** (passive, switches lanes + AUX + HPD) | ≤4K60 target; LCSC-friendly; TDP20MB421 + TMUX1574 dropped |
+| PD controller | **TI TPS65988DH**, one dual-port chip, soldered by JLC | VQFN, TI config GUI, LCSC stock (C2156209). NRND accepted → buy all prototype quantity up front |
+| Single-port alternative (2× Infineon CYPD5137 CCG5C) | **Not used in rev A**; rev B fallback | Active part, but needs SDK firmware build, no CCG5C kit, not at LCSC (MOQ 100–200 at distributors) |
+| Separate front-end test board / plug-in PD module | **Not used** | A test board is ~¼ of the final board; JLC respins are cheap → rev A full board is the test vehicle |
+
+Note: the TPS65988 already gives each Mac an independent port (own CC negotiation, orientation, DP Alt Mode state). A dual-port chip does not couple the two Macs.
 
 ## Target monitor
-User's monitor: Samsung, ~1 year old, **HDMI input only** (no DisplayPort, no USB-C). Exact model, resolution and number of HDMI ports TBC.
-- Video target ≤ **4K60 8-bit** → 4× HBR2 is enough → passive **HD3SS215**; TDP20MB421 + TMUX1574 dropped.
-- Active DP→HDMI 2.0 cable required (passive adapters won't work: no DP++). DP_PWR 3.3 V on the receptacle helps adapters that draw power from it.
-- On-board HDMI (DP→HDMI converter chip) deferred to rev B (vendor firmware, extra rails/heat).
-- USB-C video output option dropped (monitor has no USB-C input).
+Samsung, ~1 year old, **HDMI input only**. Video target ≤ **4K60 8-bit** → 4× HBR2 (17.28 Gbps) is enough (4K60 needs ~12.8–14.3 Gbps).
 
 ## Item by item
 | Area | Decision |
 |---|---|
-| PD / Alt Mode controller | **TPS65988DH** (VQFN-56, TPS65988X-CONFIG GUI, TPS65988EVM). NRND → stock all prototype parts now. Validate DP sink, pin assignment C only, on the EVM before the PCB. Fallback: Infineon CCG5/CCG6. |
-| PD config storage | SPI flash ≥64 kB (W25X05CL-class). |
-| Orientation mux | TMUXHS4446 ×2. |
-| DP 2:1 mux | HD3SS215 (passive, HBR2, switches main lanes + AUX + HPD). |
-| HPD | Monitor HPD → MCU (pulldown + clamp) → GPIO3/4 HPD inputs on TPS65988 → Status/Attention VDMs to the active Mac; inactive Mac sees HPD low. |
-| DP receptacle | DP_PWR 3.3 V (fused ~0.5 A), CONFIG1/2, AUX AC caps + bias resistors, main-link AC caps per spec. |
-| USB hub | USB2512B (2 ports = keyboard + mouse). |
+| PD / Alt Mode controller | TPS65988DH (VQFN-56 7×7). Each port UFP_D, DP Alt Mode, **pin assignment C only** (multi-function preferred = 0). Config from TPS65988X-CONFIG, stored in SPI flash. |
+| PD config storage | SPI flash ≥64 kB (W25X05CL-class) + programming pads. |
+| Orientation mux | TMUXHS4446 ×2 (sink mapping table), controlled by the TPS65988 (I2C3 master or GPIO). |
+| DP 2:1 mux | HD3SS215: lanes + AUX + HPD; SEL from MCU. |
+| HPD | Monitor HPD → MCU (pulldown + clamp) → TPS65988 GPIO3/GPIO4 (HPD inputs in sink mode) → Status/Attention VDMs to the active Mac; inactive Mac sees HPD low. |
+| DP receptacle | DP_PWR 3.3 V (fused ~0.5 A — also powers active DP→HDMI cables), CONFIG1/2, AUX AC caps + bias resistors, main-link AC caps per spec. |
+| USB 2.0 | Each Mac's D+/D− → TS3USB221A (OE + SEL from MCU) → USB2512B hub (reset from MCU) → 2× USB-A. |
 | USB-A power | Current-limited load switches on each USB-A VBUS. |
-| Power | ~7–8 W at 5 V; confirm 3 A source via CC; Mac VBUS isolated (sink-only, no back-feed). |
-| ESD / OVP | TPD8S300 per Mac port (set RPD_G); TPD4E05U06 on high-speed lanes. |
-| Switching sequence | Alternative's 9-step break-before-make. |
-| Service port | Shared with USB-C power. |
-| Debug / recovery | Full list incl. 0 Ω I2C isolation and PD SPI-flash pads. |
-| Stackup | 6-layer JLC impedance stackup; Type-C → mux ~85–90 Ω, mux → DP 100 Ω, USB2 90 Ω. |
-| Dev plan | Prove PD sink + Alt Mode on TPS65988EVM + Pico before the integrated board. |
-| Enclosure / buttons / LEDs / firmware | JLC3DP case rev A (05-mechanical-spec.md), 03-firmware-plan.md. |
+| Power | Own USB-C 5 V input (5.1 kΩ Rd per CC, read CC to confirm 3 A). Budget ~7–8 W. Mac VBUS isolated: TPS65988 sink-only, no power path to the 5 V rail, no back-feed between Macs. |
+| ESD / OVP | TPD8S300 per Mac port (CC/SBU 24 V short protection; TPS65988 CC pins rated 6 V; set RPD_G to avoid double Rd). TPD4E05U06 on high-speed lanes. ESD on USB-A and power port. |
+| MCU | RP2040 + QSPI flash; USB to the power/service port (27 Ω series); SWD pads; BOOTSEL/RUN pads. |
+| Switching | 9-step break-before-make (below). |
+| Stackup | JLC 6-layer impedance (e.g. JLC06161H-3313); Type-C → mux ~85–90 Ω diff, mux → DP 100 Ω, USB 2.0 90 Ω. |
+| Mechanics | JLC3DP case rev A; board outline, holes, edge parts and height limits in 05-mechanical-spec.md. |
 | Charging | Later revision. |
 
-## Next steps
-1. Buy TPS65988DHRSHR stock for all prototypes (e.g. 10–15 pcs; LCSC C2156209) — reserve via JLC parts pre-order so PCBA can use it.
-2. Order TPS65988EVM (check TI / distributor availability given NRND).
-3. Bench test: Mac → EVM → configure UFP_D DP Alt Mode, pin assignment C only → confirm Mac enters 4-lane DP; HPD via GPIO.
-4. Test the active DP→HDMI cable now: Mac → USB-C-to-DP adapter → cable → monitor (4K60).
-5. Pick exact edge parts (switch, LED, USB-C, DP, USB-A) → update case CONFIRM params.
-6. Schematic.
+## Switching sequence (A → B)
+1. MCU tells TPS65988 port A: HPD low (Mac A sees the display unplugged).
+2. Disable USB switch (TS3USB221A OE).
+3. Disable/park DP path.
+4. Wait for settle intervals.
+5. Select B on HD3SS215 (lanes, AUX, HPD) and TS3USB221A.
+6. Enable DP path.
+7. Pass monitor HPD state to TPS65988 port B → Mac B trains the link.
+8. Enable USB; reset hub if needed.
+9. LED B on, LED A off; save selection.
+At no time do both Macs drive a shared high-speed or sideband line.
+
+## Development plan (rev A = test vehicle)
+1. **Buy parts:** TPS65988DHRSHR ×10–15 (LCSC C2156209) into JLC parts pre-order so PCBA uses them.
+2. **Cable check now:** Mac → USB-C-to-DP adapter → active DP→HDMI 2.0 cable → monitor at 4K60.
+3. **Optional PD check on TPS65988EVM:** the EVM is built as a dual-port *laptop/source* (DP input → source-side muxes TUSB546/HD3SS3412 → Type-C), so it can confirm that a Mac negotiates DP Alt Mode with a TPS65988 configured as UFP_D (pin assignment C, HPD), but it **cannot pass video from a Mac to a monitor**. Useful for building and debugging the config file before boards arrive.
+4. **Pick edge parts** (right-angle switch, side-view LED, 24-pin USB-C, DP, USB-A) with datasheet drawings → update CONFIRM values in `mechanical/case/kvm_case.py` → re-run fit checks.
+5. **Schematic + layout** in KiCad from the DXF outline; each Mac port drawn as an identical self-contained block (connector, TPD8S300, TMUXHS4446, PD-controller port signals) so a rev B PD swap stays local.
+6. **Design-for-bring-up on rev A:** port A testable alone; 0 Ω links to isolate HD3SS215 and TS3USB221A paths and I2C buses; test pads on CC1/CC2, AUX, HPD (monitor + per port), I2C, mux selects, every rail; PD SPI-flash and SWD pads; unpopulated header footprint for an external Pico.
+7. **Order 5 assembled boards** (JLC PCBA) + one case set (JLC3DP). Fit-check board in case.
+8. **Bring-up:** rails → MCU/SWD → buttons/LEDs → PD config → Mac A DP Alt Mode → video A → video B → switching → USB → UF2 update path.
+9. **If the TPS65988 front end fails:** rev B replaces the PD block with 2× CCG5C (hand-soldered or consigned); rest of the board and the case unchanged.
 
 ## Product notes
 - Needs full-featured USB-C cables Mac → box; active DP→HDMI 2.0 cable box → monitor.

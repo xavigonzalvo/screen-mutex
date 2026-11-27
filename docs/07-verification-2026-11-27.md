@@ -24,6 +24,8 @@ Independent check of all design docs against primary sources (TI/Infineon/Microc
 | 17 | Impedance | Verified | USB2 90 Ω; DP 100 Ω; Type-C to mux ~85–90 Ω, mux to DP receptacle 100 Ω. |
 | 18 | CYPD5235 | Verified | BGA-96 6×6; LCSC C2947590 ~23 pcs, ~$5.23. |
 | 19 | macOS rearranges windows on disconnect | Unverified (no Apple doc) | Widely reported behaviour. |
+| 21 | TPS65988EVM usable to validate the full video path | **Wrong** | The EVM is configured as a dual-port laptop (DFP host); its video path runs DP receptacle → source-side muxes (HD3SS3412, TUSB546) → Type-C. It can validate PD/DP Alt Mode negotiation with a Mac (TPS65988 as UFP_D) but not video from a Mac to a monitor. Rev A board bring-up is the end-to-end test. Source: TI SLVUB62B. |
+| 22 | Infineon CYPD5137 (CCG5C) as single-port alternative | Verified (as fallback) | Active, 40-QFN 6×6, 128 KB flash, integrated SBU mux; family targets desktops/notebooks/docks. No CCG5/CCG6 kits (Infineon: use CCG3/CCG4 EVKs). UFP DP sink needs firmware build (UFP_ALT_MODE_SUPP / DP_UFP_SUPP on sibling CCG6). Not at LCSC; distributor MOQ ~100–200. Kept as rev B fallback. |
 | 20 | Other | Gaps | Power budget ~7–8 W at 5 V, not 2–3 W. TPD8S300 fits (set RPD_G to avoid double Rd). TPD4E05U06 (0.5 pF) OK for HBR2, use ≤0.25 pF for HBR3+. |
 
 ## Requirement R-CASE: board + JLC-soldered LEDs/buttons + printed case must add up
@@ -63,7 +65,7 @@ Outside size: **105.5 × 75.0 × 15.8 mm**.
 ## Required design changes (priority order)
 1. PD controller NRND risk → resolved: TPS65988DH chosen, prototype stock bought up front.
 2. Fit SPI flash (≥64 kB, W25X05CL-class) for the PD controller; MCU-over-I2C loading optional only.
-3. Configure UFP_D to advertise **pin assignment C only** (multi-function preferred = 0). Validate on TPS65988EVM.
+3. Configure UFP_D to advertise **pin assignment C only** (multi-function preferred = 0). Negotiation can be checked on the TPS65988EVM; video is validated at rev A bring-up.
 4. DP receptacle support: DP_PWR 3.3 V (fused ~0.5 A), CONFIG1/2, HPD input pulldown + clamp to MCU, AC caps.
 5. Power budget ~8 W at 5 V; current-limited load switches on USB-A VBUS; read CC to confirm 3 A source.
 6. VBUS isolation: Mac VBUS must not back-feed the 5 V rail or the other Mac.

@@ -13,6 +13,11 @@ Origin = PCB front-left corner on the PCB top surface. X along front edge, Y tow
 ## PCB
 - 100 × 70 × 1.6 mm, corner radius 2. 4× Ø3.2 holes at (4,4), (96,4), (4,66), (96,66); Ø7 keep-out (bosses/posts land here, top and bottom).
 - All components top side. Max height 5.7 mm (edge connectors); bottom side THT legs ≤2.0 mm.
+- Height rules for the schematic/layout (roof is 6.7 mm above the PCB top):
+  - Interior parts ≤5.0 mm: buck inductor, polymer/ceramic bulk caps (no tall electrolytics), crystals, fuse.
+  - Bring-up headers (external Pico, debug) are **footprint only / not populated** on boards that go into the case; SWD and SPI-flash programming use pads (Tag-Connect or pogo), not pin headers.
+  - Nothing within the Ø7 mm keep-outs around the 4 holes, top or bottom (bosses and posts land there).
+- Keep the PD controller, muxes and redriver-class parts away from the front edge parts so the case vents (lid centre, x 30–70, y 22–48) sit over the warm area.
 - Edge connectors placed so their face overhangs the PCB edge by **1.0 mm**.
 - Outline DXF for KiCad: `mechanical/case/out/kvm_pcb_outline.dxf`.
 

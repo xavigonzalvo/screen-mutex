@@ -49,11 +49,13 @@ firmware/                  RP2040 firmware (to come)
 ```
 
 ## Next steps
-1. Buy TPS65988DH stock; order TPS65988EVM.
-2. Bench test: Mac → EVM in DP sink mode, pin assignment C only → 4-lane DP confirmed.
-3. Test the active DP→HDMI 2.0 cable on the monitor (4K60).
-4. Pick exact edge parts → update CONFIRM values in `mechanical/case/kvm_case.py`.
-5. Schematic, starting with the USB-C front end.
+Rev A is the test vehicle — no separate test board (see [development plan](docs/06-design-review-merged.md#development-plan-rev-a--test-vehicle)).
+1. Buy TPS65988DH stock (10–15 pcs) into JLC parts pre-order.
+2. Test the active DP→HDMI 2.0 cable on the monitor (4K60).
+3. Optional: build the TPS65988 config on a TPS65988EVM (checks DP Alt Mode negotiation with a Mac; the EVM can't pass video).
+4. Pick exact edge parts → update CONFIRM values in `mechanical/case/kvm_case.py` → re-run fit checks.
+5. Schematic and layout with design-for-bring-up features ([hardware/](hardware)).
+6. Order 5 assembled boards + 1 case set; bring up.
 
 ## Known limitations
 - macOS rearranges windows on the inactive Mac when it loses the display.
