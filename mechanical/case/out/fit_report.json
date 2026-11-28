@@ -196,12 +196,12 @@
   {
    "check": "USB-C Mac A: cutout clears body by >= 0.5 mm",
    "ok": true,
-   "detail": "side 2.03, below 1.87, above 1.87 mm"
+   "detail": "side 2.03, below 1.92, above 1.92 mm"
   },
   {
    "check": "USB-C Mac A: top web above cutout >= 1.0 mm",
    "ok": true,
-   "detail": "3.57 mm"
+   "detail": "3.62 mm"
   },
   {
    "check": "USB-C Mac A: connector face recess from outer surface <= 2.0 mm",
@@ -211,17 +211,17 @@
   {
    "check": "USB-C Mac A: split line z=1.2 runs through its opening",
    "ok": true,
-   "detail": "opening z -1.87..5.13"
+   "detail": "opening z -1.92..5.08"
   },
   {
    "check": "USB-C Mac B: cutout clears body by >= 0.5 mm",
    "ok": true,
-   "detail": "side 2.03, below 1.87, above 1.87 mm"
+   "detail": "side 2.03, below 1.92, above 1.92 mm"
   },
   {
    "check": "USB-C Mac B: top web above cutout >= 1.0 mm",
    "ok": true,
-   "detail": "3.57 mm"
+   "detail": "3.62 mm"
   },
   {
    "check": "USB-C Mac B: connector face recess from outer surface <= 2.0 mm",
@@ -231,7 +231,7 @@
   {
    "check": "USB-C Mac B: split line z=1.2 runs through its opening",
    "ok": true,
-   "detail": "opening z -1.87..5.13"
+   "detail": "opening z -1.92..5.08"
   },
   {
    "check": "DisplayPort: cutout clears body by >= 0.5 mm",
@@ -505,10 +505,10 @@
    "kind": "conn",
    "body": [
     8.94,
-    7.35,
-    3.26
+    7.9,
+    3.16
    ],
-   "zc": 1.63,
+   "zc": 1.58,
    "overhang": 1.0,
    "cut": [
     13.0,
@@ -523,10 +523,10 @@
    "kind": "conn",
    "body": [
     8.94,
-    7.35,
-    3.26
+    7.9,
+    3.16
    ],
-   "zc": 1.63,
+   "zc": 1.58,
    "overhang": 1.0,
    "cut": [
     13.0,

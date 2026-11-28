@@ -199,7 +199,7 @@ PARTS = {
     "USBLC6": ("C7519", "USBLC6-2SC6", "Package_TO_SOT_SMD:SOT-23-6"),
     "24MHz": ("C164058", "TAXM24M4RFBCCT2T (CL 12 pF) [rv1106 Y1]", "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"),
     "12MHz": ("TBD", "12 MHz 3225 crystal, CL 10 pF (as RP2040 hardware design guide ABM8-272-T3)", "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"),
-    "USB-C 24P": ("TBD", "24-pin USB-C top-mount SMT + THT shell (Q4); C168695 rejected (mid-mount); candidate C2681555 pending drawing", "board:USB_C_24P_TBD"),
+    "USB-C 24P": ("C2681555", "SHOU HAN TYPE-C 24P QT: top-mount R/A, SMT pads 0.5 mm + 4 THT shell slots, body 8.94x7.90x3.16 (pad table to transcribe)", "board:USB_C_24P_TBD"),
     "USB-C 16P": ("C165948", "TYPE-C-31-M-12 [rv1106 J1]", "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"),
     "DP receptacle": ("C587824", "Molex 47272-0001", "board:DisplayPort_Molex_47272-0001"),
     "USB-A": ("C456018", "AF 90 WJDG [rv1106 J4]", "board:USB_A_AF90_WJDG_RightAngle_THT"),

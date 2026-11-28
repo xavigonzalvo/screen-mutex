@@ -2,8 +2,8 @@
  [
   "qs1",
   "USB-C 24-pin receptacle part",
-  "open",
-  "Candidate LCSC C168695 (24-pin, 'DIP+SMT', 1,289 in stock). I could not open its drawing without your approval; it decides the footprint and the case CONFIRM values. Approve opening the LCSC datasheet, or name a part you prefer. | ANSWER: C168695 REJECTED: datasheet title block says \u6c89\u677f (sink-board/mid-mount, drawn on 0.8 mm PCB); case and floorplan need a top-mount part on 1.6 mm. Replacement needed (candidate SHOU HAN TYPE-C 24P QT, C2681555; drawing not yet read)."
+  "closed",
+  "Candidate LCSC C168695 (24-pin, 'DIP+SMT', 1,289 in stock). I could not open its drawing without your approval; it decides the footprint and the case CONFIRM values. Approve opening the LCSC datasheet, or name a part you prefer. | ANSWER: C168695 REJECTED: datasheet title block says \u6c89\u677f (sink-board/mid-mount, drawn on 0.8 mm PCB); case and floorplan need a top-mount part on 1.6 mm. Replacement needed (candidate SHOU HAN TYPE-C 24P QT, C2681555; drawing not yet read). | 2026-11-28: C2681555 drawing read: top-mount right-angle, 24 SMT pads at 0.5 mm + 4 THT shell slots, body 8.94 x 7.90 x 3.16 mm. Case updated, 68/68 fit checks pass. Exact pad/slot coordinates to transcribe at footprint creation (L1)."
  ],
  [
   "qs2",

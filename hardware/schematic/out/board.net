@@ -2,7 +2,7 @@
   (version "D")
   (design
     (source "board.py")
-    (date "11/28/2026 06:45 AM")
+    (date "11/28/2026 06:49 AM")
     (tool "SKiDL (3.0.0)")
     (sheet
       (number 1)
@@ -3169,9 +3169,9 @@
       (footprint "board:USB_C_24P_TBD")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C2681555")
         (field
-          (name "MPN") "24-pin USB-C top-mount SMT + THT shell (Q4); C168695 rejected (mid-mount); candidate C2681555 pending drawing")
+          (name "MPN") "SHOU HAN TYPE-C 24P QT: top-mount R/A, SMT pads 0.5 mm + 4 THT shell slots, body 8.94x7.90x3.16 (pad table to transcribe)")
         (field
           (name "Block") "portA")
         (field
@@ -3203,9 +3203,9 @@
       (footprint "board:USB_C_24P_TBD")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C2681555")
         (field
-          (name "MPN") "24-pin USB-C top-mount SMT + THT shell (Q4); C168695 rejected (mid-mount); candidate C2681555 pending drawing")
+          (name "MPN") "SHOU HAN TYPE-C 24P QT: top-mount R/A, SMT pads 0.5 mm + 4 THT shell slots, body 8.94x7.90x3.16 (pad table to transcribe)")
         (field
           (name "Block") "portB")
         (field

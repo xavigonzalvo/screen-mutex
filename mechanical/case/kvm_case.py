@@ -60,8 +60,8 @@ PARTS = [
     dict(name="USB-A mouse", edge="front", x=84, kind="conn", body=(13.1, 14.0, 5.7), zc=2.85, overhang=1.0, cut=(16.0, 8.5, 1.5)),
     # rear edge (y = board_d)
     dict(name="USB-C power/service", edge="rear", x=14, kind="conn", body=(8.94, 7.35, 3.26), zc=1.63, overhang=1.0, cut=(13.0, 7.0, 3.5)),
-    dict(name="USB-C Mac A", edge="rear", x=38, kind="conn", body=(8.94, 7.35, 3.26), zc=1.63, overhang=1.0, cut=(13.0, 7.0, 3.5)),
-    dict(name="USB-C Mac B", edge="rear", x=58, kind="conn", body=(8.94, 7.35, 3.26), zc=1.63, overhang=1.0, cut=(13.0, 7.0, 3.5)),
+    dict(name="USB-C Mac A", edge="rear", x=38, kind="conn", body=(8.94, 7.90, 3.16), zc=1.58, overhang=1.0, cut=(13.0, 7.0, 3.5)),
+    dict(name="USB-C Mac B", edge="rear", x=58, kind="conn", body=(8.94, 7.90, 3.16), zc=1.58, overhang=1.0, cut=(13.0, 7.0, 3.5)),
     dict(name="DisplayPort", edge="rear", x=80, kind="conn", body=(19.0, 13.0, 5.6), zc=2.8, overhang=1.0, cut=(21.5, 9.5, 1.5)),
 ]
 

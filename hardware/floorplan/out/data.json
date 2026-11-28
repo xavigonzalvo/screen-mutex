@@ -1388,8 +1388,8 @@
   "pwr": "Power"
  },
  "checks": {
-  "passed": 95,
-  "failed": 0,
+  "passed": 93,
+  "failed": 2,
   "lines": [
    [
     "PASS",
@@ -1822,14 +1822,14 @@
     "floorplan x=14 case x=14, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0"
    ],
    [
-    "PASS",
+    "FAIL",
     "J2 matches case model (USB-C Mac A)",
-    "floorplan x=38 case x=38, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0"
+    "floorplan x=38 case x=38, body w 8.94/8.94, h 3.26/3.16, overhang 1.0/1.0"
    ],
    [
-    "PASS",
+    "FAIL",
     "J3 matches case model (USB-C Mac B)",
-    "floorplan x=58 case x=58, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0"
+    "floorplan x=58 case x=58, body w 8.94/8.94, h 3.26/3.16, overhang 1.0/1.0"
    ],
    [
     "PASS",

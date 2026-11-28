@@ -10,3 +10,4 @@
 ## Owner answers (2026-11-28)
 - qs2-qs6: accepted as recommended (switch/LED parts, HPD via HD3SS215, PD GPIOs drive TMUX CONF, ceramic-only USB-A bulk, BP_WaitFor3V3_External).
 - qs1: datasheet opened. C168695 is a sink-board (mid-mount, 0.8 mm PCB) part; rejected because the case and floorplan use a top-mount connector on a 1.6 mm board. Replacement still to be confirmed from its drawing.
+- qs1 closed: SHOU HAN TYPE-C 24P QT (C2681555) chosen. Top-mount R/A, body 8.94 x 7.90 x 3.16 mm; case Mac A/B bodies updated, 68/68 fit checks pass. Footprint pad coordinates still to transcribe from a sharp copy of the drawing.
