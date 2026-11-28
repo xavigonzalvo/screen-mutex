@@ -5,7 +5,7 @@
 |---|---|---|
 | A. Requirements and architecture | Product design, chip choice, verification | Done (`docs/06`, `docs/07`) |
 | B. Case | Parametric JLC3DP case, fit checks | Rev A model done; re-checked whenever the board changes |
-| C. PCB | Phases F1 → L6 below | **F1 approved 2026-11-27**; next S1 |
+| C. PCB | Phases F1 → L6 below | **F1 approved 2026-11-27; S1 closed 2026-11-28**; next L1 (see HANDOFF.md) |
 | D. Parts and order | Buy TPS65988DH stock, JLC PCBA (5 boards) + 1 case set | After L6 |
 | E. Firmware | RP2040 app, TPS65988 config (`docs/03`) | Can start in parallel with S1 |
 | F. Bring-up | Ordered procedure, test points (`hardware/bringup.md`, written in L5) | When boards arrive |
