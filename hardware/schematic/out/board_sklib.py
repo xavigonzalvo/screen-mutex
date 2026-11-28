@@ -54,7 +54,7 @@ board = SchLib(tool=SKIDL).add_parts(*[
             Pin(num='2',name='2',func=pin_types.PASSIVE)] }),
         Part(**{ 'name':'TP', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TP'}), 'ref_prefix':'TP', 'fplist':None, 'footprint':'TestPoint:TestPoint_Pad_D1.0mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
             Pin(num='1',name='1',func=pin_types.PASSIVE)] }),
-        Part(**{ 'name':'USBC24', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'USBC24'}), 'ref_prefix':'J', 'fplist':None, 'footprint':'board:USB_C_24P_TBD', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
+        Part(**{ 'name':'USBC24', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'USBC24'}), 'ref_prefix':'J', 'fplist':None, 'footprint':'board:USB_C_24P_SHOUHAN_TYPE-C-24P-QT', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
             Pin(num='A1',name='A1',func=pin_types.PASSIVE),
             Pin(num='A2',name='A2',func=pin_types.PASSIVE),
             Pin(num='A3',name='A3',func=pin_types.PASSIVE),
