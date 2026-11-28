@@ -41,10 +41,10 @@ def part(ref, name, role, pkg, lcsc, w, d, x, y, rot=0, h=1.0, group="misc", sid
 OV = 1.0
 part("J1", "USB-C power + service", "5 V in, RP2040 USB (firmware/console)", "USB-C 16-pin TYPE-C-31-M-12", "C165948",
      8.94, 7.35, 14, 70 + OV - 7.35 / 2, h=3.26, group="power", edge="rear", sides={"N": "plug"})
-part("J2", "USB-C Mac A", "DP Alt Mode pin C + USB 2.0 from Mac A", "USB-C 24-pin receptacle (part TBD)", "TBD",
-     8.94, 7.35, 38, 70 + OV - 7.35 / 2, h=3.26, group="portA", edge="rear", sides={"N": "plug"})
-part("J3", "USB-C Mac B", "DP Alt Mode pin C + USB 2.0 from Mac B", "USB-C 24-pin receptacle (part TBD)", "TBD",
-     8.94, 7.35, 58, 70 + OV - 7.35 / 2, h=3.26, group="portB", edge="rear", sides={"N": "plug"})
+part("J2", "USB-C Mac A", "DP Alt Mode pin C + USB 2.0 from Mac A", "USB-C 24P top-mount SHOU HAN TYPE-C 24P QT", "C2681555",
+     8.94, 7.90, 38, 70 + OV - 7.90 / 2, h=3.16, group="portA", edge="rear", sides={"N": "plug"})
+part("J3", "USB-C Mac B", "DP Alt Mode pin C + USB 2.0 from Mac B", "USB-C 24P top-mount SHOU HAN TYPE-C 24P QT", "C2681555",
+     8.94, 7.90, 58, 70 + OV - 7.90 / 2, h=3.16, group="portB", edge="rear", sides={"N": "plug"})
 part("J4", "DisplayPort out", "to monitor via active DP->HDMI cable", "DP receptacle right-angle (part TBD)", "TBD",
      19.0, 13.0, 80, 70 + OV - 13.0 / 2, h=5.6, group="video", edge="rear", sides={"N": "plug", "S": "pins"})
 
@@ -69,9 +69,9 @@ for port, x0, grp in (("A", 38, "portA"), ("B", 58, "portB")):
          "WQFN-40 6x3 (RET)", "C35471229", 6.0, 3.0, x0, 53.0, h=0.8, group=grp,
          sides={"N": "connector side: CTX/CRX 1,2 + SBU", "S": "system side: DP0-3", "E": "AUX, ctrl"})
     part(f"D{3 + 2 * n}", f"ESD lanes {port}1", f"TPD4E05U06, SS pins row 1, Mac {port}", "USON-10 2.5x1.0", "check",
-         2.5, 1.0, x0 - 3.6, 61.3, rot=90, h=0.6, group=grp)
+         2.5, 1.0, x0 - 3.6, 60.8, rot=90, h=0.6, group=grp)
     part(f"D{4 + 2 * n}", f"ESD lanes {port}2", f"TPD4E05U06, SS pins row 2, Mac {port}", "USON-10 2.5x1.0", "check",
-         2.5, 1.0, x0 + 3.6, 61.3, rot=90, h=0.6, group=grp)
+         2.5, 1.0, x0 + 3.6, 60.8, rot=90, h=0.6, group=grp)
 
 part("U1", "TPS65988DH", "dual-port PD / DP Alt Mode controller (UFP_D, pin C only)", "VQFN-56 7x7 (RSH)", "C2156209",
      7.0, 7.0, 48, 52.0, rot=-90, h=1.0, group="pd",

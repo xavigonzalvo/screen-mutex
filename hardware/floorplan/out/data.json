@@ -52,14 +52,14 @@
    "ref": "J2",
    "name": "USB-C Mac A",
    "role": "DP Alt Mode pin C + USB 2.0 from Mac A",
-   "pkg": "USB-C 24-pin receptacle (part TBD)",
-   "lcsc": "TBD",
+   "pkg": "USB-C 24P top-mount SHOU HAN TYPE-C 24P QT",
+   "lcsc": "C2681555",
    "w": 8.94,
-   "d": 7.35,
+   "d": 7.9,
    "x": 38,
-   "y": 67.325,
+   "y": 67.05,
    "rot": 0,
-   "h": 3.26,
+   "h": 3.16,
    "group": "portA",
    "sides": {
     "N": "plug"
@@ -71,14 +71,14 @@
    "ref": "J3",
    "name": "USB-C Mac B",
    "role": "DP Alt Mode pin C + USB 2.0 from Mac B",
-   "pkg": "USB-C 24-pin receptacle (part TBD)",
-   "lcsc": "TBD",
+   "pkg": "USB-C 24P top-mount SHOU HAN TYPE-C 24P QT",
+   "lcsc": "C2681555",
    "w": 8.94,
-   "d": 7.35,
+   "d": 7.9,
    "x": 58,
-   "y": 67.325,
+   "y": 67.05,
    "rot": 0,
-   "h": 3.26,
+   "h": 3.16,
    "group": "portB",
    "sides": {
     "N": "plug"
@@ -262,7 +262,7 @@
    "w": 2.5,
    "d": 1.0,
    "x": 34.4,
-   "y": 61.3,
+   "y": 60.8,
    "rot": 90,
    "h": 0.6,
    "group": "portA",
@@ -279,7 +279,7 @@
    "w": 2.5,
    "d": 1.0,
    "x": 41.6,
-   "y": 61.3,
+   "y": 60.8,
    "rot": 90,
    "h": 0.6,
    "group": "portA",
@@ -337,7 +337,7 @@
    "w": 2.5,
    "d": 1.0,
    "x": 54.4,
-   "y": 61.3,
+   "y": 60.8,
    "rot": 90,
    "h": 0.6,
    "group": "portB",
@@ -354,7 +354,7 @@
    "w": 2.5,
    "d": 1.0,
    "x": 61.6,
-   "y": 61.3,
+   "y": 60.8,
    "rot": 90,
    "h": 0.6,
    "group": "portB",
@@ -1388,8 +1388,8 @@
   "pwr": "Power"
  },
  "checks": {
-  "passed": 93,
-  "failed": 2,
+  "passed": 95,
+  "failed": 0,
   "lines": [
    [
     "PASS",
@@ -1399,12 +1399,12 @@
    [
     "PASS",
     "J2 on board / at its edge",
-    "bbox x 33.53..42.47, y 63.65..71.00"
+    "bbox x 33.53..42.47, y 63.10..71.00"
    ],
    [
     "PASS",
     "J3 on board / at its edge",
-    "bbox x 53.53..62.47, y 63.65..71.00"
+    "bbox x 53.53..62.47, y 63.10..71.00"
    ],
    [
     "PASS",
@@ -1454,12 +1454,12 @@
    [
     "PASS",
     "D3 on board / at its edge",
-    "bbox x 33.90..34.90, y 60.05..62.55"
+    "bbox x 33.90..34.90, y 59.55..62.05"
    ],
    [
     "PASS",
     "D4 on board / at its edge",
-    "bbox x 41.10..42.10, y 60.05..62.55"
+    "bbox x 41.10..42.10, y 59.55..62.05"
    ],
    [
     "PASS",
@@ -1474,12 +1474,12 @@
    [
     "PASS",
     "D5 on board / at its edge",
-    "bbox x 53.90..54.90, y 60.05..62.55"
+    "bbox x 53.90..54.90, y 59.55..62.05"
    ],
    [
     "PASS",
     "D6 on board / at its edge",
-    "bbox x 61.10..62.10, y 60.05..62.55"
+    "bbox x 61.10..62.10, y 59.55..62.05"
    ],
    [
     "PASS",
@@ -1604,12 +1604,12 @@
    [
     "PASS",
     "J2 height <= 5.7 mm",
-    "3.26 mm"
+    "3.16 mm"
    ],
    [
     "PASS",
     "J3 height <= 5.7 mm",
-    "3.26 mm"
+    "3.16 mm"
    ],
    [
     "PASS",
@@ -1822,14 +1822,14 @@
     "floorplan x=14 case x=14, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0"
    ],
    [
-    "FAIL",
+    "PASS",
     "J2 matches case model (USB-C Mac A)",
-    "floorplan x=38 case x=38, body w 8.94/8.94, h 3.26/3.16, overhang 1.0/1.0"
+    "floorplan x=38 case x=38, body w 8.94/8.94, h 3.16/3.16, overhang 1.0/1.0"
    ],
    [
-    "FAIL",
+    "PASS",
     "J3 matches case model (USB-C Mac B)",
-    "floorplan x=58 case x=58, body w 8.94/8.94, h 3.26/3.16, overhang 1.0/1.0"
+    "floorplan x=58 case x=58, body w 8.94/8.94, h 3.16/3.16, overhang 1.0/1.0"
    ],
    [
     "PASS",
