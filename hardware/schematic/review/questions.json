@@ -3,36 +3,36 @@
   "qs1",
   "USB-C 24-pin receptacle part",
   "open",
-  "Candidate LCSC C168695 (24-pin, 'DIP+SMT', 1,289 in stock). I could not open its drawing without your approval; it decides the footprint and the case CONFIRM values. Approve opening the LCSC datasheet, or name a part you prefer."
+  "Candidate LCSC C168695 (24-pin, 'DIP+SMT', 1,289 in stock). I could not open its drawing without your approval; it decides the footprint and the case CONFIRM values. Approve opening the LCSC datasheet, or name a part you prefer. | ANSWER: C168695 REJECTED: datasheet title block says \u6c89\u677f (sink-board/mid-mount, drawn on 0.8 mm PCB); case and floorplan need a top-mount part on 1.6 mm. Replacement needed (candidate SHOU HAN TYPE-C 24P QT, C2681555; drawing not yet read)."
  ],
  [
   "qs2",
   "Button and LED parts",
-  "open",
-  "Still to pick: a right-angle side-actuated tactile switch and a side-view LED, both with datasheet drawings (needed for the footprints and the case). I will propose them in L1 unless you have favourites."
+  "closed",
+  "Still to pick: a right-angle side-actuated tactile switch and a side-view LED, both with datasheet drawings (needed for the footprints and the case). I will propose them in L1 unless you have favourites. | ANSWER: Owner OK 2026-11-28: proposed switch/LED parts; exact positions in placement."
  ],
  [
   "qs3",
   "HPD switched by the HD3SS215",
-  "open",
-  "Monitor HPD goes through the HD3SS215 to the selected Mac's PD port; the other Mac is held 'unplugged' by a pull-down. The MCU does break-before-make with the mux OE pin. OK?"
+  "closed",
+  "Monitor HPD goes through the HD3SS215 to the selected Mac's PD port; the other Mac is held 'unplugged' by a pull-down. The MCU does break-before-make with the mux OE pin. OK? | ANSWER: Owner OK 2026-11-28: HPD switched by HD3SS215."
  ],
  [
   "qs4",
   "Mux control by the PD controller",
-  "open",
-  "The TPS65988 drives each TMUXHS4446 (orientation + DP mode) from GPIO events; the RP2040 can take over through not-fitted 0-ohm links if that mapping does not work at bring-up. OK?"
+  "closed",
+  "The TPS65988 drives each TMUXHS4446 (orientation + DP mode) from GPIO events; the RP2040 can take over through not-fitted 0-ohm links if that mapping does not work at bring-up. OK? | ANSWER: Owner OK 2026-11-28: TPS65988 GPIO12-15 drive TMUX CONF; MCU fallback via DNP 0R."
  ],
  [
   "qs5",
   "USB-A bulk capacitance",
-  "open",
-  "Per port 22 uF + 47 uF ceramic instead of a polymer bulk cap. USB 2.0 asks 120 uF downstream and the Microchip USB2512B checklist 150 uF per port; a polymer is too tall for the 5 mm interior rule. OK with ceramic only, or allow one low-profile (<= 5 mm) polymer per port?"
+  "closed",
+  "Per port 22 uF + 47 uF ceramic instead of a polymer bulk cap. USB 2.0 asks 120 uF downstream and the Microchip USB2512B checklist 150 uF per port; a polymer is too tall for the 5 mm interior rule. OK with ceramic only, or allow one low-profile (<= 5 mm) polymer per port? | ANSWER: Owner OK 2026-11-28: ceramic only for rev A (22 uF + 47 uF per port); polymer considered for rev B if inrush resets appear."
  ],
  [
   "qs6",
   "PD controller waits for the board's 3.3 V",
-  "open",
-  "Boot strap BP_WaitFor3V3_External: a Mac plugged into an unpowered box gets no PD answer and no video until the box has power. OK?"
+  "closed",
+  "Boot strap BP_WaitFor3V3_External: a Mac plugged into an unpowered box gets no PD answer and no video until the box has power. OK? | ANSWER: Owner OK 2026-11-28: BP_WaitFor3V3_External."
  ]
 ]
