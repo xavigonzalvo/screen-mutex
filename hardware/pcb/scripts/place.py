@@ -135,8 +135,23 @@ def clear_of_holes(bb):
     return True
 
 
+_BBOFF = {}   # (ref, rot) -> courtyard bbox relative to the footprint position (computed once)
+
+
+def _bboff(ref, rot):
+    k = (ref, rot)
+    if k not in _BBOFF:
+        place(ref, 0.0, 0.0, rot)
+        bb = PLACED.pop(ref)
+        _BBOFF[k] = bb
+    return _BBOFF[k]
+
+
 def legalize(ref, x, y, rots=(0, 90, 180, 270), radius=20.0, step=0.1):
+    """Spiral search; the courtyard is moved arithmetically (offsets cached per rotation), the footprint is placed
+    once at the result (same result as placing it at every candidate, much faster)."""
     PLACED.pop(ref, None)
+    offs = {rot: _bboff(ref, rot) for rot in rots}
     r = 0.0
     while r <= radius + 1e-9:
         n = max(1, int(round(2 * math.pi * r / step))) if r > 0 else 1
@@ -144,11 +159,11 @@ def legalize(ref, x, y, rots=(0, 90, 180, 270), radius=20.0, step=0.1):
             a = 2 * math.pi * i / n
             cx, cy = x + r * math.cos(a), y + r * math.sin(a)
             for rot in rots:
-                place(ref, cx, cy, rot)
-                bb = PLACED[ref]
+                o = offs[rot]
+                bb = (o[0] + cx, o[1] + cy, o[2] + cx, o[3] + cy)
                 if in_board(bb) and clear_of_holes(bb) and not overlaps(bb, ref):
+                    place(ref, cx, cy, rot)
                     return cx, cy, rot, r
-                PLACED.pop(ref, None)
         r += step
     raise RuntimeError("no free spot for %s near (%.1f, %.1f)" % (ref, x, y))
 

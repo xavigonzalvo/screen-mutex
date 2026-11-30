@@ -9,7 +9,7 @@ PASS P2  DRC copper_edge_clearance: 0
 PASS P2  DRC hole_clearance (footprint land patterns): 0
 PASS P2  DRC annular_width (footprint land patterns): 0
 PASS P2  DRC silk-to-edge only at the edge connectors' faces (0 other)
-PASS P2  DRC summary (info): lib_footprint_issues 199, silk_edge_clearance 6, silk_over_copper 199, silk_overlap 199
+PASS P2  DRC summary (info): clearance 12, lib_footprint_issues 199, silk_edge_clearance 6, silk_over_copper 199, silk_overlap 199
 PASS P3  J1: at (14.00, 67.35) rot 180; floorplan (14.0, 67.325) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
 PASS P3  J2: at (38.00, 71.00) rot 180; floorplan (38.0, 67.05) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
 PASS P3  J3: at (58.00, 71.00) rot 180; floorplan (58.0, 67.05) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f

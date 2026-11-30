@@ -294,15 +294,155 @@
   "net_settings": {
     "classes": [
       {
-        "clearance": 0.1,
+        "bus_width": 12,
+        "clearance": 0.127,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_width": 0.15,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
+        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.15,
         "tuning_profile": "",
         "via_diameter": 0.4,
-        "via_drill": 0.2
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.1191,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "AUX_100",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1191,
+        "tuning_profile": "",
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "CC_SBU",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.1191,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "DP_100",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1191,
+        "tuning_profile": "",
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.5,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.1717,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "TYPEC_SS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1717,
+        "tuning_profile": "",
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.1537,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB_90",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1537,
+        "tuning_profile": "",
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.15,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "XTAL",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -310,7 +450,152 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "TYPEC_SS",
+        "pattern": "MAC?_CTX*"
+      },
+      {
+        "netclass": "TYPEC_SS",
+        "pattern": "MAC?_CRX*"
+      },
+      {
+        "netclass": "DP_100",
+        "pattern": "MAC?_ML*"
+      },
+      {
+        "netclass": "DP_100",
+        "pattern": "DP_ML*"
+      },
+      {
+        "netclass": "DP_100",
+        "pattern": "DPJ_ML*"
+      },
+      {
+        "netclass": "AUX_100",
+        "pattern": "MAC?_AUX_*"
+      },
+      {
+        "netclass": "AUX_100",
+        "pattern": "DP_AUX_P"
+      },
+      {
+        "netclass": "AUX_100",
+        "pattern": "DP_AUX_N"
+      },
+      {
+        "netclass": "AUX_100",
+        "pattern": "DP_AUX_P_SW"
+      },
+      {
+        "netclass": "AUX_100",
+        "pattern": "DP_AUX_N_SW"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "MAC?_USB_D?"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "HUB_UP_D?"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "KBD_D?"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "MOUSE_D?"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "J1_D?"
+      },
+      {
+        "netclass": "USB_90",
+        "pattern": "RP_USB_D?"
+      },
+      {
+        "netclass": "CC_SBU",
+        "pattern": "MAC?_CC?"
+      },
+      {
+        "netclass": "CC_SBU",
+        "pattern": "MAC?_C_CC?"
+      },
+      {
+        "netclass": "CC_SBU",
+        "pattern": "MAC?_SBU?"
+      },
+      {
+        "netclass": "CC_SBU",
+        "pattern": "MAC?_C_SBU?"
+      },
+      {
+        "netclass": "CC_SBU",
+        "pattern": "J1_CC?"
+      },
+      {
+        "netclass": "XTAL",
+        "pattern": "RP_XIN"
+      },
+      {
+        "netclass": "XTAL",
+        "pattern": "RP_XOUT"
+      },
+      {
+        "netclass": "XTAL",
+        "pattern": "RP_XOUT_R"
+      },
+      {
+        "netclass": "XTAL",
+        "pattern": "HUB_XI"
+      },
+      {
+        "netclass": "XTAL",
+        "pattern": "HUB_XO"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "VBUS_IN"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "VBUS_5V"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "VBUS_KBD"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "VBUS_MOUSE"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "VBUS_MACA"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "VBUS_MACB"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "DP_PWR"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "BUCK_SW"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "PD_LDO_3V3"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "RP_1V1"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

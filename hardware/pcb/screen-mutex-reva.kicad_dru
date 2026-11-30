@@ -8,3 +8,118 @@
 (rule "USB-C 24P L-shaped shell slots"
   (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && (A.memberOfFootprint('J2') || A.memberOfFootprint('J3'))")
   (constraint annular_width (min 0mm)))
+
+# Impedance classes (stackup.py, JLC06161H-3313, L3)
+(rule "TYPEC_SS 85 ohm diff on F.Cu"
+  (layer "F.Cu")
+  (condition "A.NetClass == 'TYPEC_SS'")
+  (constraint track_width (min 0.1617mm) (opt 0.1717mm) (max 0.1917mm))
+  (constraint diff_pair_gap (min 0.1932mm) (opt 0.2032mm) (max 0.2232mm))
+  (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "TYPEC_SS 85 ohm diff on In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetClass == 'TYPEC_SS'")
+  (constraint track_width (min 0.1500mm) (opt 0.1600mm) (max 0.1800mm))
+  (constraint diff_pair_gap (min 0.1932mm) (opt 0.2032mm) (max 0.2232mm))
+  (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "TYPEC_SS to other nets"
+  (condition "A.NetClass == 'TYPEC_SS' && B.NetClass != 'TYPEC_SS' && B.Type != 'Pad'")
+  (constraint clearance (min 0.300mm)))
+
+(rule "DP_100 100 ohm diff on F.Cu"
+  (layer "F.Cu")
+  (condition "A.NetClass == 'DP_100'")
+  (constraint track_width (min 0.1091mm) (opt 0.1191mm) (max 0.1391mm))
+  (constraint diff_pair_gap (min 0.1932mm) (opt 0.2032mm) (max 0.2232mm))
+  (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "DP_100 100 ohm diff on In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetClass == 'DP_100'")
+  (constraint track_width (min 0.1000mm) (opt 0.1100mm) (max 0.1300mm))
+  (constraint diff_pair_gap (min 0.1932mm) (opt 0.2032mm) (max 0.2232mm))
+  (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "DP_100 to other nets"
+  (condition "A.NetClass == 'DP_100' && B.NetClass != 'DP_100' && B.Type != 'Pad'")
+  (constraint clearance (min 0.300mm)))
+
+(rule "AUX_100 100 ohm diff on F.Cu"
+  (layer "F.Cu")
+  (condition "A.NetClass == 'AUX_100'")
+  (constraint track_width (min 0.1091mm) (opt 0.1191mm) (max 0.1391mm))
+  (constraint diff_pair_gap (min 0.1932mm) (opt 0.2032mm) (max 0.2232mm))
+  (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "AUX_100 100 ohm diff on In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetClass == 'AUX_100'")
+  (constraint track_width (min 0.1000mm) (opt 0.1100mm) (max 0.1300mm))
+  (constraint diff_pair_gap (min 0.1932mm) (opt 0.2032mm) (max 0.2232mm))
+  (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "AUX_100 to other nets"
+  (condition "A.NetClass == 'AUX_100' && B.NetClass != 'AUX_100' && B.Type != 'Pad'")
+  (constraint clearance (min 0.200mm)))
+
+(rule "USB_90 90 ohm diff on F.Cu"
+  (layer "F.Cu")
+  (condition "A.NetClass == 'USB_90'")
+  (constraint track_width (min 0.1437mm) (opt 0.1537mm) (max 0.1737mm))
+  (constraint diff_pair_gap (min 0.1932mm) (opt 0.2032mm) (max 0.2232mm))
+  (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "USB_90 90 ohm diff on In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetClass == 'USB_90'")
+  (constraint track_width (min 0.1320mm) (opt 0.1420mm) (max 0.1620mm))
+  (constraint diff_pair_gap (min 0.1932mm) (opt 0.2032mm) (max 0.2232mm))
+  (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "USB_90 to other nets"
+  (condition "A.NetClass == 'USB_90' && B.NetClass != 'USB_90' && B.Type != 'Pad'")
+  (constraint clearance (min 0.200mm)))
+
+(rule "CC_SBU single, 24 V tolerant side on F.Cu"
+  (layer "F.Cu")
+  (condition "A.NetClass == 'CC_SBU'")
+  (constraint track_width (min 0.1900mm) (opt 0.2000mm) (max 0.2200mm)))
+
+(rule "CC_SBU single, 24 V tolerant side on In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetClass == 'CC_SBU'")
+  (constraint track_width (min 0.1900mm) (opt 0.2000mm) (max 0.2200mm)))
+
+(rule "CC_SBU to other nets"
+  (condition "A.NetClass == 'CC_SBU' && B.NetClass != 'CC_SBU' && B.Type != 'Pad'")
+  (constraint clearance (min 0.200mm)))
+
+(rule "XTAL crystal on F.Cu"
+  (layer "F.Cu")
+  (condition "A.NetClass == 'XTAL'")
+  (constraint track_width (min 0.1400mm) (opt 0.1500mm) (max 0.1700mm)))
+
+(rule "XTAL crystal on In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetClass == 'XTAL'")
+  (constraint track_width (min 0.1400mm) (opt 0.1500mm) (max 0.1700mm)))
+
+(rule "XTAL to other nets"
+  (condition "A.NetClass == 'XTAL' && B.NetClass != 'XTAL' && B.Type != 'Pad'")
+  (constraint clearance (min 0.300mm)))
+
+(rule "PWR power on F.Cu"
+  (layer "F.Cu")
+  (condition "A.NetClass == 'PWR'")
+  (constraint track_width (min 0.4900mm) (opt 0.5000mm) (max 0.5200mm)))
+
+(rule "PWR power on In2.Cu"
+  (layer "In2.Cu")
+  (condition "A.NetClass == 'PWR'")
+  (constraint track_width (min 0.4900mm) (opt 0.5000mm) (max 0.5200mm)))
+
+(rule "PWR to other nets"
+  (condition "A.NetClass == 'PWR' && B.NetClass != 'PWR' && B.Type != 'Pad'")
+  (constraint clearance (min 0.200mm)))

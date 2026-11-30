@@ -8,7 +8,7 @@
   * loads each footprint (KiCad stock library or hardware/footprints/board.pretty), sets reference, value and the
     LCSC / MPN / Block fields; DNP parts are marked DNP + excluded from BOM/CPL, test pads excluded from BOM/CPL;
   * creates every net and assigns every netlist pad (fails if a netlist pad is missing from its footprint);
-  * 6 copper layers, 1.6 mm (JLC 6-layer impedance stackup chosen in L3), JLC 6-layer minimum rules;
+  * 6 copper layers, JLC06161H-3313 stackup and impedance net classes (stackup.py, L3), JLC 6-layer minimum rules;
   * Edge.Cuts = the case model's PCB (100 x 70, R 2.0 corners, read from mechanical/case/kvm_case.py);
   * 4 x M3 NPTH (MountingHole_3.2mm_M3) at the case holes + Ø7 copper/part keep-out rule areas;
   * 3 fiducials (Fiducial_1mm_Mask2mm) for JLC assembly;
@@ -21,6 +21,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import boardlib as bl  # noqa: E402
+import stackup as su  # noqa: E402
 
 import pcbnew  # noqa: E402
 
@@ -111,6 +112,17 @@ def mech(board, ref, fpid, x, y, value):
     return fp
 
 
+def add_stackup(path):
+    """JLC06161H-3313 stackup into the saved board's setup block (pcbnew has no simple API for it); idempotent."""
+    import re
+    with open(path, encoding="utf-8") as fh:
+        s = fh.read()
+    s = re.sub(r"\n\t\t\(stackup\n.*?\n\t\t\)\n", "\n", s, flags=re.S)
+    s = s.replace("\t(setup\n", "\t(setup\n" + su.STACKUP, 1)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(s)
+
+
 def write_project():
     pro = {"meta": {"filename": bl.PROJECT + ".kicad_pro", "version": 1},
            "board": {"design_settings": {"rules": RULES,
@@ -120,12 +132,11 @@ def write_project():
                                                             {"diameter": 0.6, "drill": 0.3}],
                                          "rule_severities": {"missing_courtyard": "error", "courtyards_overlap": "error",
                                                              "malformed_courtyard": "error"}}},
-           "net_settings": {"classes": [{"name": "Default", "clearance": 0.1, "track_width": 0.15,
-                                         "via_diameter": 0.4, "via_drill": 0.2}]}}
+           "net_settings": su.project_classes()}
     with open(bl.PRO_FILE, "w", encoding="utf-8") as fh:
         json.dump(pro, fh, indent=2); fh.write("\n")
     with open(bl.PRO_FILE.replace(".kicad_pro", ".kicad_dru"), "w", encoding="utf-8") as fh:
-        fh.write(DRU)
+        fh.write(DRU + "\n# Impedance classes (stackup.py, JLC06161H-3313, L3)\n" + su.dru_rules())
     with open(os.path.join(bl.PCB_DIR, "fp-lib-table"), "w", encoding="utf-8") as fh:
         fh.write('(fp_lib_table\n  (version 7)\n  (lib (name "board")(type "KiCad")(uri "${KIPRJMOD}/../footprints/board.pretty")(options "")(descr "screen-mutex custom footprints"))\n)\n')
 
@@ -135,6 +146,8 @@ def main():
     P, _ = bl.case_model()
     board = pcbnew.BOARD()
     board.SetCopperLayerCount(6)
+    for lname, nice in su.LAYER_NAMES.items():
+        board.SetLayerName(board.GetLayerID(lname), nice)
     ds = board.GetDesignSettings()
     ds.SetBoardThickness(MM(P["board_t"]))
     ds.m_MinClearance = MM(RULES["min_clearance"])
@@ -193,6 +206,7 @@ def main():
     os.makedirs(bl.PCB_DIR, exist_ok=True)
     write_project()
     pcbnew.SaveBoard(bl.BOARD_FILE, board)
+    add_stackup(bl.BOARD_FILE)
     b2 = pcbnew.LoadBoard(bl.BOARD_FILE)
     nfp = len(list(b2.GetFootprints()))
     print("board: %s" % bl.BOARD_FILE)

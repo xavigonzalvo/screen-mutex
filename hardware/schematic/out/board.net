@@ -2,7 +2,7 @@
   (version "D")
   (design
     (source "board.py")
-    (date "11/29/2026 07:26 PM")
+    (date "11/29/2026 08:03 PM")
     (tool "SKiDL (3.0.0)")
     (sheet
       (number 1)
@@ -9580,6 +9580,10 @@
         (pin "5")
         (pintype "PASSIVE"))
       (node
+        (ref "D3")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
         (ref "J2")
         (pin "B10")
         (pintype "PASSIVE"))
@@ -9594,6 +9598,10 @@
       (node
         (ref "D3")
         (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D3")
+        (pin "7")
         (pintype "PASSIVE"))
       (node
         (ref "J2")
@@ -9612,6 +9620,10 @@
         (pin "5")
         (pintype "PASSIVE"))
       (node
+        (ref "D4")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
         (ref "J2")
         (pin "A10")
         (pintype "PASSIVE"))
@@ -9626,6 +9638,10 @@
       (node
         (ref "D4")
         (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D4")
+        (pin "7")
         (pintype "PASSIVE"))
       (node
         (ref "J2")
@@ -9644,6 +9660,10 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
+        (ref "D3")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
         (ref "J2")
         (pin "A3")
         (pintype "PASSIVE"))
@@ -9658,6 +9678,10 @@
       (node
         (ref "D3")
         (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D3")
+        (pin "10")
         (pintype "PASSIVE"))
       (node
         (ref "J2")
@@ -9676,6 +9700,10 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
+        (ref "D4")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
         (ref "J2")
         (pin "B3")
         (pintype "PASSIVE"))
@@ -9690,6 +9718,10 @@
       (node
         (ref "D4")
         (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D4")
+        (pin "10")
         (pintype "PASSIVE"))
       (node
         (ref "J2")
@@ -10076,6 +10108,10 @@
         (pin "5")
         (pintype "PASSIVE"))
       (node
+        (ref "D5")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
         (ref "J3")
         (pin "B10")
         (pintype "PASSIVE"))
@@ -10090,6 +10126,10 @@
       (node
         (ref "D5")
         (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D5")
+        (pin "7")
         (pintype "PASSIVE"))
       (node
         (ref "J3")
@@ -10108,6 +10148,10 @@
         (pin "5")
         (pintype "PASSIVE"))
       (node
+        (ref "D6")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
         (ref "J3")
         (pin "A10")
         (pintype "PASSIVE"))
@@ -10122,6 +10166,10 @@
       (node
         (ref "D6")
         (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D6")
+        (pin "7")
         (pintype "PASSIVE"))
       (node
         (ref "J3")
@@ -10140,6 +10188,10 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
+        (ref "D5")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
         (ref "J3")
         (pin "A3")
         (pintype "PASSIVE"))
@@ -10154,6 +10206,10 @@
       (node
         (ref "D5")
         (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D5")
+        (pin "10")
         (pintype "PASSIVE"))
       (node
         (ref "J3")
@@ -10172,6 +10228,10 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
+        (ref "D6")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
         (ref "J3")
         (pin "B3")
         (pintype "PASSIVE"))
@@ -10186,6 +10246,10 @@
       (node
         (ref "D6")
         (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D6")
+        (pin "10")
         (pintype "PASSIVE"))
       (node
         (ref "J3")

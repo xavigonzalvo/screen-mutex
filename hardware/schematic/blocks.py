@@ -60,12 +60,16 @@ def mac_port(x, j, u_tpd, u_mux, d_e1, d_e2):
     cap("10nF 50V", vb, blk, "VBUS 10 nF at connector (TPS65988 SLVSDB5 §9: 10 nF at each Type-C VBUS pin)", j)
     cap("1uF 25V", vb, blk, "VBUS sense capacitance 1 uF typ (TPS65988 VBUSx 0.5-12 uF)", j)
     # lane ESD, row 1 end (TX1/RX1) and row 2 end (TX2/RX2)
+    # flow-through (TI SLVSBO7O: NC pins "used for optional straight-through routing"): pads 10/9/7/6 face
+    # 1/2/4/5 and carry the same lines, so each lane runs straight over its pad pair (L3)
     part(d_e1, "TPD4E05U06", "TPD4E05U06", {"D1+": m + "CTX1_P", "D1-": m + "CTX1_N", "D2+": m + "CRX1_P",
-                                            "D2-": m + "CRX1_N", "GND": G, "NC6": None, "NC7": None,
-                                            "NC9": None, "NC10": None}, blk, "SS lane ESD TX1/RX1", j)
+                                            "D2-": m + "CRX1_N", "GND": G, "NC10": m + "CTX1_P",
+                                            "NC9": m + "CTX1_N", "NC7": m + "CRX1_P", "NC6": m + "CRX1_N"}, blk, "SS lane ESD TX1/RX1", j)
+    # flow-through (TI SLVSBO7O: NC pins "used for optional straight-through routing"): pads 10/9/7/6 face
+    # 1/2/4/5 and carry the same lines, so each lane runs straight over its pad pair (L3)
     part(d_e2, "TPD4E05U06", "TPD4E05U06", {"D1+": m + "CTX2_P", "D1-": m + "CTX2_N", "D2+": m + "CRX2_P",
-                                            "D2-": m + "CRX2_N", "GND": G, "NC6": None, "NC7": None,
-                                            "NC9": None, "NC10": None}, blk, "SS lane ESD TX2/RX2", j)
+                                            "D2-": m + "CRX2_N", "GND": G, "NC10": m + "CTX2_P",
+                                            "NC9": m + "CTX2_N", "NC7": m + "CRX2_P", "NC6": m + "CRX2_N"}, blk, "SS lane ESD TX2/RX2", j)
     # TPD8S300: no dead-battery Rd needed (box powered from J1; TPS65988 VIN_3V3 from the board) -> RPD_G to GND
     part(u_tpd, "TPD8S300", "TPD8S300", {
         "C_SBU1": m + "C_SBU1", "C_SBU2": m + "C_SBU2", "C_CC1": m + "C_CC1", "C_CC2": m + "C_CC2",
