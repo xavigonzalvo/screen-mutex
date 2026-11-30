@@ -32,6 +32,11 @@ import boardlib as bl  # noqa: E402
 import pcbnew  # noqa: E402
 
 PIN_DIST = 4.0
+# L3: parts whose IC sits inside a high-speed lane corridor (place.py CORRIDORS) are kept out of the lanes; they reach
+# their pin over a short trace and the L2 GND / L5 3V3 planes. Limit per part (mm) and reason.
+PIN_DIST_ALLOW = {r: (6.5, "TPD8S300 in the Mac-port lane area (L3 corridors)") for r in ("C109", "C110", "C121", "C122")}
+PIN_DIST_ALLOW.update({r: (5.0, "TPD8S300 FLT pull-up, lane area (L3 corridors)") for r in ("R110", "R115")})
+PIN_DIST_ALLOW["C131"] = (5.5, "TPS65988 VIN_3V3 bulk between the two lane areas (L3 corridors)")
 INSIDE_MAX_H = 5.0
 EDGE_REFS = {"D1": "LED A", "SW1": "Button A", "D2": "LED B", "SW2": "Button B", "J5": "USB-A kbd", "J6": "USB-A mouse",
              "J1": "USB-C power/service", "J2": "USB-C Mac A", "J3": "USB-C Mac B", "J4": "DisplayPort"}
@@ -178,7 +183,11 @@ def run(board_file):
 
     # P7
     nfar = 0
+    with open(os.path.join(bl.OUT, "placement_l2.csv"), newline="") as fh:
+        fixed = {r["ref"] for r in csv.DictReader(fh) if r["kind"] == "fixed"}
     for ref, r in parts.items():
+        if ref in fixed:          # parts fixed in a high-speed lane (place.py FIXED): judged by the routing checks
+            continue
         pn = (r.get("place_near") or "").split()
         if len(pn) >= 3 and pn[1] in ("pin", "pins") and pn[0] in FP and ref in FP:
             pins = pn[2].split("/")
@@ -187,9 +196,10 @@ def run(board_file):
                 continue
             cx, cy = bl.to_board(FP[ref].GetPosition())
             d = min(math.hypot(cx - bl.to_board(p.GetPosition())[0], cy - bl.to_board(p.GetPosition())[1]) for p in pads)
-            if d > PIN_DIST:
+            lim, why = PIN_DIST_ALLOW.get(ref, (PIN_DIST, ""))
+            if d > lim:
                 nfar += 1
-            add("P7", d <= PIN_DIST, f"{ref} ({r['role'][:40]}): {d:.2f} mm from {pn[0]} pin {pn[2]}")
+            add("P7", d <= lim, f"{ref} ({r['role'][:40]}): {d:.2f} mm from {pn[0]} pin {pn[2]}" + (f" (limit {lim}: {why})" if why else ""))
     return res
 
 

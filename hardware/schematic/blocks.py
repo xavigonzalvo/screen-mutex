@@ -62,14 +62,16 @@ def mac_port(x, j, u_tpd, u_mux, d_e1, d_e2):
     # lane ESD, row 1 end (TX1/RX1) and row 2 end (TX2/RX2)
     # flow-through (TI SLVSBO7O: NC pins "used for optional straight-through routing"): pads 10/9/7/6 face
     # 1/2/4/5 and carry the same lines, so each lane runs straight over its pad pair (L3)
-    part(d_e1, "TPD4E05U06", "TPD4E05U06", {"D1+": m + "CTX1_P", "D1-": m + "CTX1_N", "D2+": m + "CRX1_P",
-                                            "D2-": m + "CRX1_N", "GND": G, "NC10": m + "CTX1_P",
-                                            "NC9": m + "CTX1_N", "NC7": m + "CRX1_P", "NC6": m + "CRX1_N"}, blk, "SS lane ESD TX1/RX1", j)
+    # ESD channels are identical: the P/N pin order of each channel is chosen so the connector -> ESD hop needs no
+    # P/N swap (rear-row lanes RX1 / TX2 leave the connector toward its face, which reverses their order, L3)
+    part(d_e1, "TPD4E05U06", "TPD4E05U06", {"D1+": m + "CTX1_P", "D1-": m + "CTX1_N", "D2+": m + "CRX1_N",
+                                            "D2-": m + "CRX1_P", "GND": G, "NC10": m + "CTX1_P",
+                                            "NC9": m + "CTX1_N", "NC7": m + "CRX1_N", "NC6": m + "CRX1_P"}, blk, "SS lane ESD TX1/RX1", j)
     # flow-through (TI SLVSBO7O: NC pins "used for optional straight-through routing"): pads 10/9/7/6 face
     # 1/2/4/5 and carry the same lines, so each lane runs straight over its pad pair (L3)
-    part(d_e2, "TPD4E05U06", "TPD4E05U06", {"D1+": m + "CTX2_P", "D1-": m + "CTX2_N", "D2+": m + "CRX2_P",
-                                            "D2-": m + "CRX2_N", "GND": G, "NC10": m + "CTX2_P",
-                                            "NC9": m + "CTX2_N", "NC7": m + "CRX2_P", "NC6": m + "CRX2_N"}, blk, "SS lane ESD TX2/RX2", j)
+    part(d_e2, "TPD4E05U06", "TPD4E05U06", {"D1+": m + "CTX2_N", "D1-": m + "CTX2_P", "D2+": m + "CRX2_P",
+                                            "D2-": m + "CRX2_N", "GND": G, "NC10": m + "CTX2_N",
+                                            "NC9": m + "CTX2_P", "NC7": m + "CRX2_P", "NC6": m + "CRX2_N"}, blk, "SS lane ESD TX2/RX2", j)
     # TPD8S300: no dead-battery Rd needed (box powered from J1; TPS65988 VIN_3V3 from the board) -> RPD_G to GND
     part(u_tpd, "TPD8S300", "TPD8S300", {
         "C_SBU1": m + "C_SBU1", "C_SBU2": m + "C_SBU2", "C_CC1": m + "C_CC1", "C_CC2": m + "C_CC2",
@@ -192,14 +194,12 @@ def video():
     two("C", "100nF", "DP_AUX_N_SW", "DP_AUX_N", blk, "AUX- AC coupling", place_near="J4 pin 17")
     res("100k", "DP_AUX_P", G, blk, "source AUX+ 100k pull-down (VERIFY)", "J4 pin 15")
     res("100k", "DP_AUX_N", V3, blk, "source AUX- 100k pull-up (VERIFY)", "J4 pin 17")
-    for k in range(4):
-        for s in ("P", "N"):
-            res("0R", f"DP_ML{k}_{s}", f"DPJ_ML{k}_{s}", blk,
-                f"main-link lane {k}{s} link: 0R fitted, 100-220 nF AC cap if needed at bring-up (SLAS971E)", "J4")
+    # main-link lanes go straight from HD3SS215 port C to J4 (L3, owner: 0 R links removed; the DP source
+    # AC-couples the main link, the HD3SS215 is a passive switch)
     conn = {"GND": G, "CONFIG1": "DP_CONFIG1", "CONFIG2": G, "AUX+": "DP_AUX_P", "AUX-": "DP_AUX_N",
             "HPD": "DP_HPD", "RTN": G, "DP_PWR": "DP_PWR", "SHIELD": G}
     for k in range(4):
-        conn[f"ML{k}+"], conn[f"ML{k}-"] = f"DPJ_ML{k}_P", f"DPJ_ML{k}_N"
+        conn[f"ML{k}+"], conn[f"ML{k}-"] = f"DP_ML{k}_P", f"DP_ML{k}_N"
     part("J4", "DP20", "DP receptacle", conn, blk, "DisplayPort out (to monitor via active DP->HDMI cable)")
     res("1M", "DP_CONFIG1", G, blk, "CONFIG1 1M to GND (VERIFY)", "J4 pin 13")
     part("U9", "SY6280", "SY6280", {"IN": V3, "EN": "DP_PWR_EN", "ISET": "DP_PWR_ISET", "OUT": "DP_PWR", "GND": G},

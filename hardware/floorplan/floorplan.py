@@ -148,7 +148,7 @@ bus("VBUS sense A/B", "cc", [(40.5, 63.6), (46.0, 57.5), (48.0, 55.5), (50.0, 57
 # control
 bus("I2C1 MCU <-> TPS65988", "ctrl", [(27.5, 35.5), (40.0, 41.0), (46.0, 48.5)], "I2C + IRQ, MCU is master", 3, "crosses DP A lanes on another layer")
 bus("GPIO TPS65988 -> TMUX A/B CONF", "ctrl", [(45.5, 48.5), (41.5, 50.5), (41.0, 52.0), (44.0, 56.5), (55.0, 56.5), (55.0, 54.0)],
-    "TPS65988 GPIO12-15 drive CONF0/CONF1 (orientation, DP mode) on both TMUXHS4446; MCU fallback via DNP 0R; 0R lane links DP_ML->DPJ_ML at J4", 2)
+    "TPS65988 GPIO12-15 drive CONF0/CONF1 (orientation, DP mode) on both TMUXHS4446; MCU fallback via DNP 0R; DP lanes direct U8 -> J4 (0R links removed in L3)", 2)
 bus("SPI flash", "ctrl", [(48.0, 48.5), (48.0, 46.6)], "TPS65988 SPI -> W25X05CL", 4)
 bus("HPD", "ctrl", [(78.0, 52.0), (60.0, 41.0), (50.5, 48.5)], "monitor HPD -> conditioning -> MCU and TPS65988 HPD1/HPD2", 1)
 bus("HPD to MCU", "ctrl", [(60.0, 41.0), (27.5, 33.0)], "HPD sense into RP2040", 1)

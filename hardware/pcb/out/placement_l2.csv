@@ -5,45 +5,45 @@ C103,100nF,power,free,28.037,50.55,0.0,26.138,50.55,1.9,pin U17 pin 4
 C104,6.8pF,power,free,26.482,53.704,0.0,26.138,52.45,1.3,pin U17 pin 5
 C105,22uF,power,free,21.571,54.547,0.0,21.0,51.5,3.1,nets shared with L1
 C106,22uF,power,free,18.557,54.667,0.0,21.0,51.5,4.0,nets shared with L1
-C107,10nF 50V,portA,free,43.3,63.8,90.0,38.0,63.8,5.3,nets shared with J2
-C108,1uF 25V,portA,free,32.508,64.099,90.0,38.0,63.8,5.5,nets shared with J2
-C109,100nF 50V,portA,free,35.543,58.549,90.0,38.0,60.9,3.4,pin U4 pin 3
-C110,1uF,portA,free,34.51,58.5,90.0,36.6,58.7,2.1,pin U4 pin 10
-C111,100nF,portA,free,37.219,50.292,0.0,37.914,53.211,3.0,nets shared with U6
-C112,100nF,portA,free,39.11,50.242,0.0,37.914,53.211,3.2,nets shared with U6
-C113,100nF,portA,free,38.487,56.461,0.0,37.914,53.211,3.3,nets shared with U6
-C114,100nF,portA,free,40.798,55.529,0.0,37.914,53.211,3.7,nets shared with U6
-C115,100nF,portA,free,35.24,50.236,0.0,37.914,53.211,4.0,nets shared with U6
-C116,100nF,portA,free,37.192,49.276,0.0,37.914,53.211,4.0,nets shared with U6
-C117,1uF,portA,free,40.511,56.512,0.0,37.914,53.211,4.2,nets shared with U6
-C118,10uF,portA,free,39.692,48.968,0.0,37.914,53.211,4.6,nets shared with U6
-C119,10nF 50V,portB,free,63.3,63.8,90.0,58.0,63.8,5.3,nets shared with J3
-C120,1uF 25V,portB,free,52.508,64.099,90.0,58.0,63.8,5.5,nets shared with J3
-C121,100nF 50V,portB,free,55.543,58.549,90.0,58.0,60.9,3.4,pin U5 pin 3
-C122,1uF,portB,free,54.51,58.5,90.0,56.6,58.7,2.1,pin U5 pin 10
-C123,100nF,portB,free,57.219,50.292,0.0,57.914,53.211,3.0,nets shared with U7
-C124,100nF,portB,free,59.11,50.242,0.0,57.914,53.211,3.2,nets shared with U7
-C125,100nF,portB,free,58.487,56.461,0.0,57.914,53.211,3.3,nets shared with U7
-C126,100nF,portB,free,60.798,55.529,0.0,57.914,53.211,3.7,nets shared with U7
-C127,100nF,portB,free,55.24,50.236,0.0,57.914,53.211,4.0,nets shared with U7
-C128,100nF,portB,free,57.192,49.276,0.0,57.914,53.211,4.0,nets shared with U7
-C129,1uF,portB,free,60.511,56.512,0.0,57.914,53.211,4.2,nets shared with U7
-C130,10uF,portB,free,59.692,48.968,0.0,57.914,53.211,4.6,nets shared with U7
-C131,22uF 25V,pd,free,53.0,55.35,90.0,49.0,55.35,4.0,pin U1 pin 5
+C107,10nF 50V,portA,free,32.768,64.646,90.0,38.0,63.8,5.3,nets shared with J2
+C108,1uF 25V,portA,free,43.565,66.044,90.0,38.0,63.8,6.0,nets shared with J2
+C109,100nF 50V,portA,free,43.249,63.594,90.0,38.0,60.9,5.9,pin U4 pin 3
+C110,1uF,portA,free,32.035,56.66,90.0,36.6,58.7,5.0,pin U4 pin 10
+C111,100nF,portA,free,39.367,48.741,0.0,37.914,53.211,4.7,nets shared with U6
+C112,100nF,portA,free,33.962,50.314,90.0,37.914,53.211,4.9,nets shared with U6
+C113,100nF,portA,free,35.56,48.8,0.0,37.914,53.211,5.0,nets shared with U6
+C114,100nF,portA,free,37.39,47.836,0.0,37.914,53.211,5.4,nets shared with U6
+C115,100nF,portA,free,41.27,48.728,0.0,37.914,53.211,5.6,nets shared with U6
+C116,100nF,portA,free,39.252,47.67,0.0,37.914,53.211,5.7,nets shared with U6
+C117,1uF,portA,free,32.993,49.956,90.0,37.914,53.211,5.9,nets shared with U6
+C118,10uF,portA,free,34.751,47.532,0.0,37.914,53.211,6.5,nets shared with U6
+C119,10nF 50V,portB,free,52.768,64.646,90.0,58.0,63.8,5.3,nets shared with J3
+C120,1uF 25V,portB,free,63.565,66.044,90.0,58.0,63.8,6.0,nets shared with J3
+C121,100nF 50V,portB,free,63.249,63.594,90.0,58.0,60.9,5.9,pin U5 pin 3
+C122,1uF,portB,free,51.798,60.696,90.0,56.6,58.7,5.2,pin U5 pin 10
+C123,100nF,portB,free,59.367,48.741,0.0,57.914,53.211,4.7,nets shared with U7
+C124,100nF,portB,free,55.56,48.8,0.0,57.914,53.211,5.0,nets shared with U7
+C125,100nF,portB,free,61.983,50.304,90.0,57.914,53.211,5.0,nets shared with U7
+C126,100nF,portB,free,57.39,47.836,0.0,57.914,53.211,5.4,nets shared with U7
+C127,100nF,portB,free,61.27,48.728,0.0,57.914,53.211,5.6,nets shared with U7
+C128,100nF,portB,free,59.252,47.67,0.0,57.914,53.211,5.7,nets shared with U7
+C129,1uF,portB,free,62.954,50.34,90.0,57.914,53.211,5.8,nets shared with U7
+C130,10uF,portB,free,54.751,47.532,0.0,57.914,53.211,6.5,nets shared with U7
+C131,22uF 25V,pd,free,49.3,60.241,0.0,49.0,55.35,4.9,pin U1 pin 5
 C132,22uF 25V,pd,free,49.718,58.234,0.0,47.4,55.35,3.7,pin U1 pin 9
 C133,4.7uF,pd,free,47.382,47.525,0.0,47.8,48.65,1.2,pin U1 pin 35
 C134,100nF,pd,free,49.84,47.369,0.0,49.425,46.35,1.1,pin U2 pin 8
-C135,220pF,pd,free,43.09,52.084,0.0,44.65,51.0,1.9,nets shared with U1
+C135,220pF,pd,free,42.561,50.311,90.0,44.65,51.0,2.2,nets shared with U1
 C136,220pF,pd,free,43.534,50.642,90.0,44.65,50.2,1.2,nets shared with U1
-C137,220pF,pd,free,53.55,50.2,90.0,51.35,50.2,2.2,nets shared with U1
-C138,220pF,pd,free,52.55,51.0,90.0,51.35,51.0,1.2,nets shared with U1
-C139,100nF,video,free,70.071,48.452,0.0,69.75,47.4,1.1,pin U8 pin 19
-C140,100nF,video,free,69.543,38.212,0.0,71.25,39.6,2.2,pin U8 pin 55
-C141,10uF,video,free,74.1,43.5,90.0,70.5,43.5,3.6,nets shared with U8
-C142,100nF,video,free,81.078,54.077,0.0,81.5,56.44,2.4,pin J4 pin 15
-C143,100nF,video,free,82.971,54.087,0.0,82.5,56.44,2.4,pin J4 pin 17
+C137,220pF,pd,free,53.45,50.2,90.0,51.35,50.2,2.1,nets shared with U1
+C138,220pF,pd,free,52.45,51.0,90.0,51.35,51.0,1.1,nets shared with U1
+C139,100nF,video,free,67.488,50.454,90.0,69.75,47.4,3.8,pin U8 pin 19
+C140,100nF,video,free,70.726,36.342,0.0,71.25,39.6,3.3,pin U8 pin 55
+C141,10uF,video,free,76.3,43.5,90.0,70.5,43.5,5.8,nets shared with U8
+C142,100nF,video,fixed,70.0,50.5,90.0,70.0,50.5,0.0,"fixed (L3 lane): AUX+ AC cap in the AUX lane (AUX runs north on the west side of the DP channel, P east)"
+C143,100nF,video,fixed,69.0,50.5,90.0,69.0,50.5,0.0,"fixed (L3 lane): AUX- AC cap, next to C142"
 C144,1uF,video,free,90.982,54.204,0.0,90.637,52.95,1.3,pin U9 pin 5
-C145,1uF,video,free,84.86,53.986,0.0,84.0,56.44,2.6,pin J4 pin 20
+C145,1uF,video,free,83.578,54.077,0.0,84.0,56.44,2.4,pin J4 pin 20
 C146,100nF,usb2,free,50.175,32.047,0.0,50.0,30.86,1.2,pin U10 pin 10
 C147,100nF,usb2,free,63.775,21.884,0.0,64.0,23.062,1.2,pin U11 pin 5
 C148,100nF,usb2,free,68.138,24.0,90.0,66.938,24.0,1.2,pin U11 pin 10
@@ -79,9 +79,9 @@ C177,15pF,mcu,free,27.2,28.85,90.0,24.7,28.85,2.5,pin Y1 pin 3
 C178,100nF,mcu,free,22.84,41.769,0.0,22.425,40.75,1.1,pin U15 pin 8
 D1,LED,mcu,key,14.0,0.2,0.0,14.0,0.775,0.0,edge part: front face at the case-model position (footprint origin = face)
 D2,LED,mcu,key,36.0,0.2,0.0,36.0,0.775,0.0,edge part: front face at the case-model position (footprint origin = face)
-D3,TPD4E05U06,portA,key,42.1,60.8,90.0,34.4,60.8,0.0,"lane-1 ESD (CTX1/CRX1) on the east side, where J2's TX1/RX1 pins and U6's lane-1 pins are; east-west so each lane runs straight through a pad pair (L2 verifier: lanes crossed with the floorplan sides); 0.5 mm further out to clear the TPD8S300"
+D3,TPD4E05U06,portA,key,42.1,60.8,-90.0,34.4,60.8,0.0,"lane-1 ESD (CTX1/CRX1) on the east side, where J2's TX1/RX1 pins and U6's lane-1 pins are; east-west so each lane runs straight through a pad pair (L2 verifier: lanes crossed with the floorplan sides); 0.5 mm further out to clear the TPD8S300"
 D4,TPD4E05U06,portA,key,33.9,60.8,90.0,41.6,60.8,0.0,"lane-2 ESD (CTX2/CRX2) on the west side, same reason as D3"
-D5,TPD4E05U06,portB,key,62.1,60.8,90.0,54.4,60.8,0.0,"as D3, Mac B"
+D5,TPD4E05U06,portB,key,62.1,60.8,-90.0,54.4,60.8,0.0,"as D3, Mac B"
 D6,TPD4E05U06,portB,key,53.9,60.8,90.0,61.6,60.8,0.0,"as D4, Mac B"
 D9,SMAJ5.0A,power,key,21.0,58.0,0.0,21.0,58.0,0.0,
 F1,PPTC 3A,power,key,8.0,58.0,0.0,8.0,58.0,0.0,
@@ -102,23 +102,23 @@ R106,442k 1%,power,free,27.584,52.054,90.0,26.138,52.45,1.5,pin U17 pin 5
 R107,100k,power,free,26.656,54.691,0.0,26.138,52.45,2.3,pin U17 pin 5
 R108,100k,power,free,30.667,40.246,0.0,30.493,39.261,1.0,small nets (leaf R109)
 R109,47k,power,free,32.177,40.246,90.0,31.177,40.246,1.0,small nets (leaf R108)
-R110,10k,portA,free,36.203,57.038,0.0,36.6,59.1,2.1,pin U4 pin 9
-R111,100k,portA,free,34.036,53.749,90.0,35.025,53.6,1.0,nets shared with U6
-R112,100k,portA,free,35.274,55.479,0.0,35.025,54.0,1.5,nets shared with U6
-R113,1M,portA,free,38.912,55.476,0.0,38.297,53.259,2.3,nets shared with U6
-R114,1M,portA,free,41.975,54.0,90.0,40.975,54.0,1.0,nets shared with U6
-R115,10k,portB,free,56.203,57.038,0.0,56.6,59.1,2.1,pin U5 pin 9
-R116,100k,portB,free,54.035,52.61,90.0,55.025,53.6,1.4,nets shared with U7
-R117,100k,portB,free,55.274,55.479,0.0,55.025,54.0,1.5,nets shared with U7
-R118,1M,portB,free,58.912,55.476,0.0,58.297,53.259,2.3,nets shared with U7
-R119,1M,portB,free,61.975,54.0,90.0,60.975,54.0,1.0,nets shared with U7
+R110,10k,portA,free,32.033,58.551,90.0,36.6,59.1,4.6,pin U4 pin 9
+R111,100k,portA,free,32.53,53.75,90.0,35.025,53.6,2.5,nets shared with U6
+R112,100k,portA,free,32.53,51.841,90.0,35.025,54.0,3.3,nets shared with U6
+R113,1M,portA,free,37.477,48.835,0.0,38.297,53.259,4.5,nets shared with U6
+R114,1M,portA,free,43.978,57.216,90.0,40.975,54.0,4.4,nets shared with U6
+R115,10k,portB,free,52.033,58.551,90.0,56.6,59.1,4.6,pin U5 pin 9
+R116,100k,portB,free,52.53,53.75,90.0,55.025,53.6,2.5,nets shared with U7
+R117,100k,portB,free,51.456,56.741,0.0,55.025,54.0,4.5,nets shared with U7
+R118,1M,portB,free,57.477,48.835,0.0,58.297,53.259,4.5,nets shared with U7
+R119,1M,portB,free,63.481,53.307,90.0,60.975,54.0,2.6,nets shared with U7
 R120,56k 1%,pd,free,48.898,56.718,0.0,48.6,55.35,1.4,pin U1 pin 6
 R121,44.2k 1%,pd,free,47.414,57.203,90.0,48.6,55.35,2.2,pin U1 pin 6
 R122,100k,pd,free,45.906,56.779,0.0,47.0,55.35,1.8,pin U1 pin 10
 R123,10k,pd,free,45.887,57.81,0.0,47.0,55.35,2.7,pin U1 pin 10
-R124,1M,pd,free,43.534,54.242,90.0,44.65,53.8,1.2,pin U1 pin 17
-R125,10k,pd,free,43.442,48.751,90.0,44.65,49.8,1.6,small nets
-R126,10k,pd,free,44.925,47.52,0.0,44.65,49.4,1.9,small nets
+R124,1M,pd,free,43.476,53.551,90.0,44.65,53.8,1.2,pin U1 pin 17
+R125,10k,pd,free,43.352,48.413,90.0,44.65,49.8,1.9,small nets
+R126,10k,pd,free,44.825,47.508,0.0,44.65,49.4,1.9,small nets
 R127,10k,pd,free,12.954,48.789,0.0,12.73,46.5,2.3,small nets (leaf J7)
 R128,10k,pd,free,10.414,48.789,0.0,10.19,46.5,2.3,small nets (leaf J7)
 R129,10k,pd,free,15.494,48.789,0.0,15.27,46.5,2.3,small nets (leaf J7)
@@ -127,72 +127,64 @@ R131,10k,pd,free,44.301,46.003,90.0,46.575,46.35,2.3,small nets (leaf U2)
 R132,10k,pd,free,45.983,43.835,0.0,46.575,45.85,2.1,small nets (leaf U2)
 R133,10k,pd,free,45.336,45.742,90.0,46.575,45.35,1.3,small nets
 R134,10k,pd,free,50.725,45.85,90.0,49.425,45.85,1.3,small nets
-R135,0R,pd,free,33.825,55.821,90.0,34.764,55.479,1.0,small nets (leaf R112)
-R136,0R,pd,free,33.047,53.388,90.0,34.036,53.239,1.0,small nets (leaf R111)
-R137,0R,pd,free,53.059,57.572,0.0,54.764,55.479,2.7,small nets (leaf R117)
-R138,0R,pd,free,54.993,49.152,0.0,54.035,52.1,3.1,small nets (leaf R116)
-R139,10k,video,free,71.452,38.232,0.0,71.75,39.6,1.4,pin U8 pin 56
-R140,10k,video,free,73.8,40.25,90.0,72.4,40.25,1.4,pin U8 pin 1
-R141,100k,video,free,64.952,38.232,0.0,65.25,39.6,1.4,pin U8 pin 43
-R142,100k,video,free,84.319,51.989,0.0,84.444,52.982,1.0,small nets (leaf R145)
-R143,100k,video,free,71.957,48.491,0.0,71.25,47.4,1.3,small nets (leaf U8)
-R144,100k,video,free,71.049,49.479,0.0,70.75,47.4,2.1,small nets (leaf U8)
-R145,1k,video,free,84.954,52.982,0.0,83.841,51.975,1.5,small nets (leaf R142)
-R146,100k,video,free,81.052,53.07,0.0,81.5,56.44,3.4,pin J4 pin 15
-R147,100k,video,free,82.998,52.976,0.0,82.5,56.44,3.5,pin J4 pin 17
-R148,0R,video,free,74.078,54.077,0.0,74.5,56.44,2.4,nets shared with J4
-R149,0R,video,free,76.021,53.995,0.0,75.5,56.44,2.5,nets shared with J4
-R150,0R,video,free,77.468,53.597,90.0,76.0,56.44,3.2,nets shared with J4
-R151,0R,video,free,75.964,52.992,0.0,77.0,56.44,3.6,nets shared with J4
-R152,0R,video,free,78.962,53.041,0.0,77.5,56.44,3.7,nets shared with J4
-R153,0R,video,free,78.1,52.058,0.0,78.5,56.44,4.4,nets shared with J4
-R154,0R,video,free,80.017,51.954,0.0,79.0,56.44,4.6,nets shared with J4
-R155,0R,video,free,81.944,51.942,0.0,80.0,56.44,4.9,nets shared with J4
-R156,1M,video,free,79.071,54.032,0.0,80.5,56.44,2.8,pin J4 pin 13
-R157,11k 1%,video,free,88.115,49.774,0.0,88.363,51.05,1.3,pin U9 pin 3
-R158,100k,video,free,90.39,49.774,0.0,90.637,51.05,1.3,pin U9 pin 4
-R159,100k,usb2,free,51.838,30.75,90.0,50.638,30.75,1.2,small nets (leaf U10)
-R160,10k,usb2,free,50.488,27.959,0.0,50.638,29.25,1.3,small nets (leaf U10)
-R161,12k 1%,usb2,free,60.42,21.878,0.0,61.062,24.5,2.7,pin U11 pin 35
-R162,100k,usb2,free,66.211,30.156,0.0,64.5,28.938,2.1,small nets
-R163,100k,usb2,free,62.38,30.216,0.0,63.5,28.938,1.7,small nets
-R164,100k,usb2,free,63.421,31.199,0.0,63.0,28.938,2.3,small nets
-R165,100k,usb2,free,60.937,30.597,90.0,61.062,28.0,2.6,small nets
-R166,10k,usb2,free,69.138,25.5,90.0,66.938,25.5,2.2,small nets
-R167,10k,usb2,free,68.579,28.457,0.0,66.938,27.5,1.9,small nets
-R168,100k,usb2,free,61.953,31.785,90.0,62.5,28.938,2.9,small nets (leaf U11)
-R169,100k,usb2,free,59.914,31.094,90.0,62.0,28.938,3.0,small nets (leaf U11)
-R170,6.8k,usb2,free,53.615,14.774,0.0,53.862,16.05,1.3,pin U12 pin 3
-R171,100k,usb2,free,55.89,14.774,0.0,56.138,16.05,1.3,pin U12 pin 4
-R172,6.8k,usb2,free,91.615,14.774,0.0,91.863,16.05,1.3,pin U13 pin 3
-R173,100k,usb2,free,93.89,14.774,0.0,94.137,16.05,1.3,pin U13 pin 4
-R174,1k,mcu,free,26.215,28.783,90.0,23.8,30.562,3.0,pin U14 pin 21
-R175,1k,mcu,free,19.99,41.769,0.0,19.575,40.75,1.1,small nets (leaf U15)
-R176,10k,mcu,free,25.19,46.5,90.0,22.89,46.5,2.3,small nets (leaf J7)
-R177,10k,mcu,free,17.545,60.75,90.0,16.564,60.552,1.0,small nets (leaf R101)
-R178,10k,mcu,free,10.266,60.575,0.0,10.391,61.567,1.0,small nets (leaf R102)
-R179,0R,mcu,free,32.826,55.973,90.0,34.764,55.479,2.0,small nets (leaf R112)
-R180,0R,mcu,free,33.547,51.927,0.0,34.036,53.239,1.4,small nets (leaf R111)
-R181,0R,mcu,free,52.993,58.613,0.0,54.764,55.479,3.6,small nets (leaf R117)
-R182,0R,mcu,free,53.462,48.242,90.0,54.035,52.1,3.9,small nets (leaf R116)
-R183,10k,mcu,free,22.273,4.378,0.0,22.0,2.7,1.7,small nets (leaf SW1)
-R184,220R,mcu,free,12.178,1.258,90.0,13.25,1.01,1.1,small nets (leaf D1)
-R185,10k,mcu,free,44.273,4.378,0.0,44.0,2.7,1.7,small nets (leaf SW2)
-R186,220R,mcu,free,34.178,1.258,90.0,35.25,1.01,1.1,small nets (leaf D2)
+R135,0R,pd,free,31.541,51.48,90.0,32.53,51.331,1.0,small nets (leaf R112)
+R136,0R,pd,free,31.541,53.389,90.0,32.53,53.24,1.0,small nets (leaf R111)
+R137,0R,pd,free,47.086,59.422,90.0,50.946,56.741,4.7,small nets (leaf R117)
+R138,0R,pd,free,51.731,47.495,0.0,52.53,53.24,5.8,small nets (leaf R116)
+R139,10k,video,free,73.213,37.697,90.0,71.75,39.6,2.4,pin U8 pin 56
+R140,10k,video,free,74.208,37.983,90.0,72.4,40.25,2.9,pin U8 pin 1
+R141,100k,video,free,63.424,38.373,90.0,65.25,39.6,2.2,pin U8 pin 43
+R142,100k,video,free,86.059,53.092,90.0,85.031,52.7,1.1,small nets (leaf R145)
+R143,100k,video,free,74.719,48.952,90.0,71.25,47.4,3.8,small nets (leaf U8)
+R144,100k,video,free,75.706,48.974,90.0,70.75,47.4,5.2,small nets (leaf U8)
+R145,1k,video,free,85.031,53.21,90.0,86.057,52.588,1.2,small nets (leaf R142)
+R146,100k,video,free,81.55,53.54,90.0,81.5,56.44,2.9,pin J4 pin 15
+R147,100k,video,free,83.047,53.084,0.0,82.5,56.44,3.4,pin J4 pin 17
+R148,1M,video,free,80.078,54.077,0.0,80.5,56.44,2.4,pin J4 pin 13
+R149,11k 1%,video,free,88.115,49.774,0.0,88.363,51.05,1.3,pin U9 pin 3
+R150,100k,video,free,90.39,49.774,0.0,90.637,51.05,1.3,pin U9 pin 4
+R151,100k,usb2,free,51.838,30.75,90.0,50.638,30.75,1.2,small nets (leaf U10)
+R152,10k,usb2,free,50.488,27.959,0.0,50.638,29.25,1.3,small nets (leaf U10)
+R153,12k 1%,usb2,free,60.42,21.878,0.0,61.062,24.5,2.7,pin U11 pin 35
+R154,100k,usb2,free,66.211,30.156,0.0,64.5,28.938,2.1,small nets
+R155,100k,usb2,free,62.38,30.216,0.0,63.5,28.938,1.7,small nets
+R156,100k,usb2,free,63.421,31.199,0.0,63.0,28.938,2.3,small nets
+R157,100k,usb2,free,60.937,30.597,90.0,61.062,28.0,2.6,small nets
+R158,10k,usb2,free,69.138,25.5,90.0,66.938,25.5,2.2,small nets
+R159,10k,usb2,free,68.579,28.457,0.0,66.938,27.5,1.9,small nets
+R160,100k,usb2,free,61.953,31.785,90.0,62.5,28.938,2.9,small nets (leaf U11)
+R161,100k,usb2,free,59.914,31.094,90.0,62.0,28.938,3.0,small nets (leaf U11)
+R162,6.8k,usb2,free,53.615,14.774,0.0,53.862,16.05,1.3,pin U12 pin 3
+R163,100k,usb2,free,55.89,14.774,0.0,56.138,16.05,1.3,pin U12 pin 4
+R164,6.8k,usb2,free,91.615,14.774,0.0,91.863,16.05,1.3,pin U13 pin 3
+R165,100k,usb2,free,93.89,14.774,0.0,94.137,16.05,1.3,pin U13 pin 4
+R166,1k,mcu,free,26.215,28.783,90.0,23.8,30.562,3.0,pin U14 pin 21
+R167,1k,mcu,free,19.99,41.769,0.0,19.575,40.75,1.1,small nets (leaf U15)
+R168,10k,mcu,free,25.19,46.5,90.0,22.89,46.5,2.3,small nets (leaf J7)
+R169,10k,mcu,free,17.545,60.75,90.0,16.564,60.552,1.0,small nets (leaf R101)
+R170,10k,mcu,free,10.266,60.575,0.0,10.391,61.567,1.0,small nets (leaf R102)
+R171,0R,mcu,free,31.486,49.988,0.0,32.53,51.331,1.7,small nets (leaf R112)
+R172,0R,mcu,free,30.552,53.538,90.0,32.53,53.24,2.0,small nets (leaf R111)
+R173,0R,mcu,free,50.347,61.806,0.0,50.946,56.741,5.1,small nets (leaf R117)
+R174,0R,mcu,free,52.204,46.448,0.0,52.53,53.24,6.8,small nets (leaf R116)
+R175,10k,mcu,free,22.273,4.378,0.0,22.0,2.7,1.7,small nets (leaf SW1)
+R176,220R,mcu,free,12.178,1.258,90.0,13.25,1.01,1.1,small nets (leaf D1)
+R177,10k,mcu,free,44.273,4.378,0.0,44.0,2.7,1.7,small nets (leaf SW2)
+R178,220R,mcu,free,34.178,1.258,90.0,35.25,1.01,1.1,small nets (leaf D2)
 SW1,Tact RA,mcu,key,22.0,0.6,0.0,22.0,1.46,0.0,edge part: front face at the case-model position (footprint origin = face)
 SW2,Tact RA,mcu,key,44.0,0.6,0.0,44.0,1.46,0.0,edge part: front face at the case-model position (footprint origin = face)
 TP101,TP,power,free,15.888,55.176,0.0,16.917,57.887,2.9,block power
 TP102,TP,power,free,19.156,60.833,0.0,16.917,57.887,3.7,block power
 TP103,TP,power,free,12.876,57.192,0.0,16.917,57.887,4.1,block power
-TP104,TP,pd,free,52.236,46.143,180.0,48.0,48.8,5.0,block pd
-TP105,TP,pd,free,42.778,46.73,0.0,46.902,47.525,4.2,small nets (leaf C133)
+TP104,TP,pd,free,48.05,43.3,0.0,48.0,48.8,5.5,block pd
+TP105,TP,pd,free,42.742,46.437,0.0,46.902,47.525,4.3,small nets (leaf C133)
 TP106,TP,pd,free,12.957,50.304,0.0,12.444,48.789,1.6,small nets (leaf R127)
 TP107,TP,pd,free,10.417,50.304,0.0,9.904,48.789,1.6,small nets (leaf R128)
-TP108,TP,pd,free,43.009,56.265,0.0,42.61,52.084,4.2,small nets (leaf C135)
-TP109,TP,pd,free,55.033,47.585,0.0,53.55,49.72,2.6,small nets (leaf C137)
-TP110,TP,video,free,83.537,50.413,0.0,83.809,51.989,1.6,small nets (leaf R142)
+TP108,TP,pd,free,40.548,46.144,0.0,42.561,49.831,4.2,small nets (leaf C135)
+TP109,TP,pd,free,54.195,45.688,0.0,53.45,49.72,4.1,small nets (leaf C137)
+TP110,TP,video,free,85.809,51.103,0.0,86.059,52.582,1.5,small nets (leaf R142)
 TP111,TP,mcu,free,21.013,43.284,0.0,20.5,41.769,1.6,small nets
-TP112,TP,mcu,free,26.79,45.99,0.0,25.19,45.99,1.6,small nets (leaf R176)
+TP112,TP,mcu,free,26.79,45.99,0.0,25.19,45.99,1.6,small nets (leaf R168)
 TP113,TP,mcu,free,17.165,43.673,0.0,17.81,46.5,2.9,small nets (leaf J7)
 TP114,TP,mcu,free,23.061,43.559,0.0,20.35,46.5,4.0,small nets (leaf J7)
 TP115,TP,mcu,free,17.862,36.2,0.0,20.562,36.2,2.7,small nets

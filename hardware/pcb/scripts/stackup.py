@@ -49,7 +49,7 @@ CLASSES = {
     "TYPEC_SS": dict(z="85 ohm diff", w={"F.Cu": 0.1717, "In2.Cu": 0.1600}, gap=GAP, clearance=0.30,
                      patterns=["MAC?_CTX*", "MAC?_CRX*"]),
     "DP_100": dict(z="100 ohm diff", w={"F.Cu": 0.1191, "In2.Cu": 0.1100}, gap=GAP, clearance=0.30,
-                   patterns=["MAC?_ML*", "DP_ML*", "DPJ_ML*"]),
+                   patterns=["MAC?_ML*", "DP_ML*"]),
     "AUX_100": dict(z="100 ohm diff", w={"F.Cu": 0.1191, "In2.Cu": 0.1100}, gap=GAP, clearance=0.20,
                     patterns=["MAC?_AUX_*", "DP_AUX_P", "DP_AUX_N", "DP_AUX_P_SW", "DP_AUX_N_SW"]),
     "USB_90": dict(z="90 ohm diff", w={"F.Cu": 0.1537, "In2.Cu": 0.1420}, gap=GAP, clearance=0.20,

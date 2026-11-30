@@ -29,26 +29,24 @@ Open item for L6: the switch bracket pads sit 0.30 mm from the front edge (JLC m
 
 ## L3 critical routing (in progress, 2026-11-29)
 Done:
-- Stackup JLC06161H-3313 from JLC's impedance calculator, layer roles L1 SIG / L2 GND / L3 HS stripline / L4 GND /
-  L5 PWR / L6 SIG, impedance net classes and per-layer DRU widths (`pcb/scripts/stackup.py`, used by build_board.py):
-  85 ohm Type-C SS (L1 0.1717 / L3 0.160), 100 ohm DP + AUX (0.1191 / 0.110), 90 ohm USB 2.0 (0.1537 / 0.142), gap 0.2032.
-- TPD4E05U06 flow-through: NC pins 10/9/7/6 now carry the lane nets (TI's straight-through routing), S1 318/318.
-- Router pipeline: `l3_export.py` (KiCad Python -> out/l3/geom.json), `l3_route.py` (.venv: grid 0.05 mm, pair routed
-  as one fat centreline by A* on L1/L3 with vias, then split into P/N; render out/l3/l3_pairs.png). First trial:
-  18 of 36 pair segments routed. place.py legalizer now caches courtyard offsets (same result, much faster).
-Findings to settle before routing further (owner questions for the L3/L4 review):
-1. DP output (U8 port C -> J4) is mirrored: entering J4's tails from the south needs a P/N swap on every pair and the
-   lanes cross. Entering from the north (around the west end of the tail row, under the connector body on L3) keeps
-   lane order and polarity. Plan: J4 ports face north for DP lanes.
-2. The eight 0 R DP links R148-R155 (optional AC-cap positions from S1) and the AUX caps C142/C143 sit in that corridor;
-   proposal: remove the 0 R links (DP sources AC-couple inside the Mac; HD3SS215 is a passive switch) or place them as
-   pairs on the lane pitch.
-3. Lane 1 (TX1/RX1) of each USB-C port has P/N in opposite order at J2/J3 and at the TMUX: one crossover per pair
-   (4 in total) is unavoidable. Plan: turn the lane-1 ESD (D3/D5) 270 deg so it matches the connector and do the swap
-   between ESD and TMUX with a two-via crossover macro (to write).
-4. Mac A's lanes run ~35-41 mm to U8 with L3 sections; ML0/ML3 did not route in the first trial (congestion near U1).
-Next: settle 1-2, crossover macro, write routes into the board (`l3_write.py`), `check_routing.py` (DRC 0, widths per
-layer, P/N skew <= 0.15 mm, lengths report), USB 2.0 / CC / power paths, independent verifier.
+- Stackup JLC06161H-3313 (JLC impedance calculator), layers L1 SIG / L2 GND / L3 HS / L4 GND / L5 PWR / L6 SIG,
+  impedance classes + per-layer DRU widths (`pcb/scripts/stackup.py`): 85 ohm Type-C SS 0.1717/0.160, 100 ohm DP+AUX
+  0.1191/0.110, 90 ohm USB 2.0 0.1537/0.142 (L1/L3), gap 0.2032.
+- Owner (L3): 0 R DP links R148-R155 removed (DP_ML nets now U8 -> J4 direct; 213 parts, 183 nets, S1 317/317);
+  J4 entered from the north (keeps lane order and P/N; from the south the bundle is mirrored).
+- TPD4E05U06 flow-through pins carry the lane nets; each ESD channel's P/N pin order chosen so connector -> ESD needs no
+  swap. Lane-1 ESD (D3/D5) at 270 deg. Remaining unavoidable crossover: TX1 of each port (TMUX side).
+- Placement: high-speed lane corridors in place.py (no free parts in them), AUX AC caps fixed in the AUX lane;
+  legalizer now ~10 s (courtyard offsets cached). check_placement 133/133 (TPD8S300/TPS65988 cap distance allowances
+  recorded with reasons).
+- Router prototype (`l3_export.py`, `l3_route.py`): pair = fat centreline (A* on L1/L3 with vias), split into P/N;
+  ports with direction (J2/J3 rear row exits toward the connector face; J4 from the north); pass-through ESD; crossover
+  macro; rip-up/retry passes. Result: all 32 pair segments find a path (pass 5), lengths/skew reported.
+Not production quality yet (do not write to the board as is): P/N tapers fold where a path doubles back near a port,
+TX1 crossover finds no site (lines cross), some rear-row lanes loop on L1 under the USB-C shell (needs an L1 keep-out
+under connector bodies except the via-escape strip), no length/skew tuning, no DRC loop. Next: either finish the
+router (keep-outs, 45-degree centreline + proper P/N construction, crossover at a layer change, skew bumps, write +
+DRC loop) or route the 16 DP/USB-C pairs interactively in KiCad on these rules and verify with the scripted checks.
 
 ## Review pages (claude.ai artifacts)
 - Floorplan: https://claude.ai/artifact/Qic7nUcGB595M75gUZwGdJ

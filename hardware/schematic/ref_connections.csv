@@ -107,11 +107,11 @@ U8,56,DP_SEL,Dx_SEL from MCU
 U8,43,DP_OE,OE from MCU
 U8,19,VCC_3V3,VDD
 U8,55,VCC_3V3,VDD
-J4,1,DPJ_ML0_P,DP receptacle pin 1 ML_Lane0+
-J4,3,DPJ_ML0_N,DP pin 3 ML_Lane0-
-J4,4,DPJ_ML1_P,DP pin 4 ML_Lane1+
-J4,10,DPJ_ML3_P,DP pin 10 ML_Lane3+
-J4,12,DPJ_ML3_N,DP pin 12 ML_Lane3-
+J4,1,DP_ML0_P,DP receptacle pin 1 ML_Lane0+
+J4,3,DP_ML0_N,DP pin 3 ML_Lane0-
+J4,4,DP_ML1_P,DP pin 4 ML_Lane1+
+J4,10,DP_ML3_P,DP pin 10 ML_Lane3+
+J4,12,DP_ML3_N,DP pin 12 ML_Lane3-
 J4,15,DP_AUX_P,DP pin 15 AUX+
 J4,17,DP_AUX_N,DP pin 17 AUX-
 J4,18,DP_HPD,DP pin 18 HPD

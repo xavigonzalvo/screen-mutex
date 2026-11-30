@@ -2,7 +2,7 @@
   (version "D")
   (design
     (source "board.py")
-    (date "11/29/2026 08:03 PM")
+    (date "11/29/2026 08:22 PM")
     (tool "SKiDL (3.0.0)")
     (sheet
       (number 1)
@@ -5056,294 +5056,6 @@
       (tstamps "95a50701-487a-55e6-bd27-6742e0f82804"))
     (comp
       (ref "R148")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "video")
-        (field
-          (name "Role") "main-link lane 0P link: 0R fitted, 100-220 nF AC cap if needed at bring-up (SLAS971E)")
-        (field
-          (name "place_near") "J4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R148")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "0f55ae30-00ea-59ab-adc4-132079db0c47"))
-    (comp
-      (ref "R149")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "video")
-        (field
-          (name "Role") "main-link lane 0N link: 0R fitted, 100-220 nF AC cap if needed at bring-up (SLAS971E)")
-        (field
-          (name "place_near") "J4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R149")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "d07ce4f0-a8c7-5757-b8d4-f1c1390890bf"))
-    (comp
-      (ref "R150")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "video")
-        (field
-          (name "Role") "main-link lane 1P link: 0R fitted, 100-220 nF AC cap if needed at bring-up (SLAS971E)")
-        (field
-          (name "place_near") "J4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R150")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "90a1160e-d9c3-50a6-8f5d-8ce0659e3f18"))
-    (comp
-      (ref "R151")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "video")
-        (field
-          (name "Role") "main-link lane 1N link: 0R fitted, 100-220 nF AC cap if needed at bring-up (SLAS971E)")
-        (field
-          (name "place_near") "J4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R151")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "ddc2b22d-b600-5af2-ac72-a10bad095a01"))
-    (comp
-      (ref "R152")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "video")
-        (field
-          (name "Role") "main-link lane 2P link: 0R fitted, 100-220 nF AC cap if needed at bring-up (SLAS971E)")
-        (field
-          (name "place_near") "J4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R152")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "214b0f9b-35fb-5dca-a788-d64dd3cf7f0f"))
-    (comp
-      (ref "R153")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "video")
-        (field
-          (name "Role") "main-link lane 2N link: 0R fitted, 100-220 nF AC cap if needed at bring-up (SLAS971E)")
-        (field
-          (name "place_near") "J4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R153")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "fb973982-0bee-56a4-bebf-775f7e9add95"))
-    (comp
-      (ref "R154")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "video")
-        (field
-          (name "Role") "main-link lane 3P link: 0R fitted, 100-220 nF AC cap if needed at bring-up (SLAS971E)")
-        (field
-          (name "place_near") "J4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R154")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "532e2113-a933-5a66-ad5b-2470ec9c50dc"))
-    (comp
-      (ref "R155")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "video")
-        (field
-          (name "Role") "main-link lane 3N link: 0R fitted, 100-220 nF AC cap if needed at bring-up (SLAS971E)")
-        (field
-          (name "place_near") "J4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R155")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "18626d11-d2cb-5247-95de-c048bf9decf2"))
-    (comp
-      (ref "R156")
       (value "1M")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
@@ -5367,7 +5079,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "R156")
+          (name "SKiDL Tag") "R148")
         (field
           (name "SKiDL Line") "lib.py:242"))
       (libsource
@@ -5377,9 +5089,9 @@
         (names "/")
         (tstamps "/"))
       (component_classes)
-      (tstamps "34b73ff2-e693-5eff-b981-c3f2ddec6be3"))
+      (tstamps "0f55ae30-00ea-59ab-adc4-132079db0c47"))
     (comp
-      (ref "R157")
+      (ref "R149")
       (value "11k 1%")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
@@ -5403,7 +5115,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "R157")
+          (name "SKiDL Tag") "R149")
         (field
           (name "SKiDL Line") "lib.py:242"))
       (libsource
@@ -5413,9 +5125,9 @@
         (names "/")
         (tstamps "/"))
       (component_classes)
-      (tstamps "5907437d-458f-5f9e-817c-8b08132b77e2"))
+      (tstamps "d07ce4f0-a8c7-5757-b8d4-f1c1390890bf"))
     (comp
-      (ref "R158")
+      (ref "R150")
       (value "100k")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
@@ -5439,7 +5151,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "R158")
+          (name "SKiDL Tag") "R150")
         (field
           (name "SKiDL Line") "lib.py:242"))
       (libsource
@@ -5449,9 +5161,9 @@
         (names "/")
         (tstamps "/"))
       (component_classes)
-      (tstamps "49579908-5b0f-5d91-b41b-f245f0be308a"))
+      (tstamps "90a1160e-d9c3-50a6-8f5d-8ce0659e3f18"))
     (comp
-      (ref "R159")
+      (ref "R151")
       (value "100k")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
@@ -5473,7 +5185,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "R159")
+          (name "SKiDL Tag") "R151")
         (field
           (name "SKiDL Line") "lib.py:242"))
       (libsource
@@ -5483,9 +5195,9 @@
         (names "/")
         (tstamps "/"))
       (component_classes)
-      (tstamps "69050d03-462e-52dc-bd44-a76a6cb8fa49"))
+      (tstamps "ddc2b22d-b600-5af2-ac72-a10bad095a01"))
     (comp
-      (ref "R160")
+      (ref "R152")
       (value "10k")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
@@ -5507,7 +5219,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "R160")
+          (name "SKiDL Tag") "R152")
         (field
           (name "SKiDL Line") "lib.py:242"))
       (libsource
@@ -5517,9 +5229,9 @@
         (names "/")
         (tstamps "/"))
       (component_classes)
-      (tstamps "ee2cb732-0f64-535b-9753-e2632655e7e9"))
+      (tstamps "214b0f9b-35fb-5dca-a788-d64dd3cf7f0f"))
     (comp
-      (ref "R161")
+      (ref "R153")
       (value "12k 1%")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
@@ -5543,6 +5255,278 @@
         (field
           (name "Datasheet"))
         (field
+          (name "SKiDL Tag") "R153")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "fb973982-0bee-56a4-bebf-775f7e9add95"))
+    (comp
+      (ref "R154")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25741")
+        (field
+          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
+        (field
+          (name "Block") "usb2")
+        (field
+          (name "Role") "HUB_NONREM1 strap = 0 (100k per Microchip checklist)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R154")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "532e2113-a933-5a66-ad5b-2470ec9c50dc"))
+    (comp
+      (ref "R155")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25741")
+        (field
+          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
+        (field
+          (name "Block") "usb2")
+        (field
+          (name "Role") "HUB_CFGSEL0 strap = 0 (100k per Microchip checklist)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R155")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "18626d11-d2cb-5247-95de-c048bf9decf2"))
+    (comp
+      (ref "R156")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25741")
+        (field
+          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
+        (field
+          (name "Block") "usb2")
+        (field
+          (name "Role") "HUB_CFGSEL1 strap = 0 (100k per Microchip checklist)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R156")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "34b73ff2-e693-5eff-b981-c3f2ddec6be3"))
+    (comp
+      (ref "R157")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25741")
+        (field
+          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
+        (field
+          (name "Block") "usb2")
+        (field
+          (name "Role") "HUB_NONREM0 strap = 0 (100k per Microchip checklist)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R157")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "5907437d-458f-5f9e-817c-8b08132b77e2"))
+    (comp
+      (ref "R158")
+      (value "10k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25744")
+        (field
+          (name "MPN") "0402WGF1002TCE")
+        (field
+          (name "Block") "usb2")
+        (field
+          (name "Role") "OCS_N1 inactive (SY6280 has no fault output)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R158")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "49579908-5b0f-5d91-b41b-f245f0be308a"))
+    (comp
+      (ref "R159")
+      (value "10k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25744")
+        (field
+          (name "MPN") "0402WGF1002TCE")
+        (field
+          (name "Block") "usb2")
+        (field
+          (name "Role") "OCS_N2 inactive")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R159")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "69050d03-462e-52dc-bd44-a76a6cb8fa49"))
+    (comp
+      (ref "R160")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25741")
+        (field
+          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
+        (field
+          (name "Block") "usb2")
+        (field
+          (name "Role") "hub held in reset until the MCU releases it")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R160")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "ee2cb732-0f64-535b-9753-e2632655e7e9"))
+    (comp
+      (ref "R161")
+      (value "100k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25741")
+        (field
+          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
+        (field
+          (name "Block") "usb2")
+        (field
+          (name "Role") "VBUS_DET low until the MCU signals a host (self-powered hub)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
           (name "SKiDL Tag") "R161")
         (field
           (name "SKiDL Line") "lib.py:242"))
@@ -5556,18 +5540,20 @@
       (tstamps "c6ad9bcf-b5cf-5c1c-9423-039fb43a7d62"))
     (comp
       (ref "R162")
-      (value "100k")
+      (value "6.8k")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
       (fields
         (field
-          (name "LCSC") "C25741")
+          (name "LCSC") "C25917")
         (field
-          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
+          (name "MPN") "0402WGF6801TCE (VERIFY) [rv1106 RSET]")
         (field
           (name "Block") "usb2")
         (field
-          (name "Role") "HUB_NONREM1 strap = 0 (100k per Microchip checklist)")
+          (name "Role") "ISET: ILIM 0.75-1.25 A [rv1106 RSET]")
+        (field
+          (name "place_near") "U12 pin 3")
         (field
           (name "pinout_source") "2-terminal")
         (field
@@ -5601,7 +5587,9 @@
         (field
           (name "Block") "usb2")
         (field
-          (name "Role") "HUB_CFGSEL0 strap = 0 (100k per Microchip checklist)")
+          (name "Role") "EN must not float; keeps hub BC_EN strap low")
+        (field
+          (name "place_near") "U12 pin 4")
         (field
           (name "pinout_source") "2-terminal")
         (field
@@ -5624,18 +5612,20 @@
       (tstamps "018b4291-56be-52d3-99bf-0feb993e9d2a"))
     (comp
       (ref "R164")
-      (value "100k")
+      (value "6.8k")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
       (fields
         (field
-          (name "LCSC") "C25741")
+          (name "LCSC") "C25917")
         (field
-          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
+          (name "MPN") "0402WGF6801TCE (VERIFY) [rv1106 RSET]")
         (field
           (name "Block") "usb2")
         (field
-          (name "Role") "HUB_CFGSEL1 strap = 0 (100k per Microchip checklist)")
+          (name "Role") "ISET: ILIM 0.75-1.25 A [rv1106 RSET]")
+        (field
+          (name "place_near") "U13 pin 3")
         (field
           (name "pinout_source") "2-terminal")
         (field
@@ -5669,7 +5659,9 @@
         (field
           (name "Block") "usb2")
         (field
-          (name "Role") "HUB_NONREM0 strap = 0 (100k per Microchip checklist)")
+          (name "Role") "EN must not float; keeps hub BC_EN strap low")
+        (field
+          (name "place_near") "U13 pin 4")
         (field
           (name "pinout_source") "2-terminal")
         (field
@@ -5692,286 +5684,6 @@
       (tstamps "e34d1c27-b002-566d-85ec-395cddca786b"))
     (comp
       (ref "R166")
-      (value "10k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25744")
-        (field
-          (name "MPN") "0402WGF1002TCE")
-        (field
-          (name "Block") "usb2")
-        (field
-          (name "Role") "OCS_N1 inactive (SY6280 has no fault output)")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R166")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "cfdc5245-acc8-53e9-8dfc-795b05979a48"))
-    (comp
-      (ref "R167")
-      (value "10k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25744")
-        (field
-          (name "MPN") "0402WGF1002TCE")
-        (field
-          (name "Block") "usb2")
-        (field
-          (name "Role") "OCS_N2 inactive")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R167")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "869625b9-9dd8-5217-b630-a38e5fe107f0"))
-    (comp
-      (ref "R168")
-      (value "100k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25741")
-        (field
-          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
-        (field
-          (name "Block") "usb2")
-        (field
-          (name "Role") "hub held in reset until the MCU releases it")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R168")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "7d395ef5-cc88-5723-9b9b-4bc649253c93"))
-    (comp
-      (ref "R169")
-      (value "100k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25741")
-        (field
-          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
-        (field
-          (name "Block") "usb2")
-        (field
-          (name "Role") "VBUS_DET low until the MCU signals a host (self-powered hub)")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R169")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "18efc841-7878-57cd-ac4e-6bd92944c7b6"))
-    (comp
-      (ref "R170")
-      (value "6.8k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25917")
-        (field
-          (name "MPN") "0402WGF6801TCE (VERIFY) [rv1106 RSET]")
-        (field
-          (name "Block") "usb2")
-        (field
-          (name "Role") "ISET: ILIM 0.75-1.25 A [rv1106 RSET]")
-        (field
-          (name "place_near") "U12 pin 3")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R170")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "d1204dba-a730-51e1-8958-0cad211d4036"))
-    (comp
-      (ref "R171")
-      (value "100k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25741")
-        (field
-          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
-        (field
-          (name "Block") "usb2")
-        (field
-          (name "Role") "EN must not float; keeps hub BC_EN strap low")
-        (field
-          (name "place_near") "U12 pin 4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R171")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "2079d229-4cce-560c-9976-0e81c1bc270b"))
-    (comp
-      (ref "R172")
-      (value "6.8k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25917")
-        (field
-          (name "MPN") "0402WGF6801TCE (VERIFY) [rv1106 RSET]")
-        (field
-          (name "Block") "usb2")
-        (field
-          (name "Role") "ISET: ILIM 0.75-1.25 A [rv1106 RSET]")
-        (field
-          (name "place_near") "U13 pin 3")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R172")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "1cce5b1e-a5bc-55c5-b0c3-6ddee4376dc8"))
-    (comp
-      (ref "R173")
-      (value "100k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25741")
-        (field
-          (name "MPN") "0402WGF1003TCE [rv1106 R_FBB]")
-        (field
-          (name "Block") "usb2")
-        (field
-          (name "Role") "EN must not float; keeps hub BC_EN strap low")
-        (field
-          (name "place_near") "U13 pin 4")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R173")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "beecb560-8e44-555d-9000-e80603c73668"))
-    (comp
-      (ref "R174")
       (value "1k")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
@@ -5995,6 +5707,286 @@
         (field
           (name "Datasheet"))
         (field
+          (name "SKiDL Tag") "R166")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "cfdc5245-acc8-53e9-8dfc-795b05979a48"))
+    (comp
+      (ref "R167")
+      (value "1k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C11702")
+        (field
+          (name "MPN") "0402WGF1001TCE")
+        (field
+          (name "Block") "mcu")
+        (field
+          (name "Role") "BOOTSEL: short TP to GND at reset (RP2040 HW design guide)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R167")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "869625b9-9dd8-5217-b630-a38e5fe107f0"))
+    (comp
+      (ref "R168")
+      (value "10k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25744")
+        (field
+          (name "MPN") "0402WGF1002TCE")
+        (field
+          (name "Block") "mcu")
+        (field
+          (name "Role") "RUN pull-up")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R168")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "7d395ef5-cc88-5723-9b9b-4bc649253c93"))
+    (comp
+      (ref "R169")
+      (value "10k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25744")
+        (field
+          (name "MPN") "0402WGF1002TCE")
+        (field
+          (name "Block") "mcu")
+        (field
+          (name "Role") "J1 CC1 -> ADC0 (10k limits clamp current)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R169")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "18efc841-7878-57cd-ac4e-6bd92944c7b6"))
+    (comp
+      (ref "R170")
+      (value "10k")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C25744")
+        (field
+          (name "MPN") "0402WGF1002TCE")
+        (field
+          (name "Block") "mcu")
+        (field
+          (name "Role") "J1 CC2 -> ADC1")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R170")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "d1204dba-a730-51e1-8958-0cad211d4036"))
+    (comp
+      (ref "R171")
+      (value "0R")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C17168")
+        (field
+          (name "MPN") "0402WGF0000TCE")
+        (field
+          (name "Block") "mcu")
+        (field
+          (name "Role") "MCU_MUXA_FLIP -> MACA_MUX_FLIP (bring-up alternative, DNP)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "DNP") "yes")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R171")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "2079d229-4cce-560c-9976-0e81c1bc270b"))
+    (comp
+      (ref "R172")
+      (value "0R")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C17168")
+        (field
+          (name "MPN") "0402WGF0000TCE")
+        (field
+          (name "Block") "mcu")
+        (field
+          (name "Role") "MCU_MUXA_DP -> MACA_MUX_DP (bring-up alternative, DNP)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "DNP") "yes")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R172")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "1cce5b1e-a5bc-55c5-b0c3-6ddee4376dc8"))
+    (comp
+      (ref "R173")
+      (value "0R")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C17168")
+        (field
+          (name "MPN") "0402WGF0000TCE")
+        (field
+          (name "Block") "mcu")
+        (field
+          (name "Role") "MCU_MUXB_FLIP -> MACB_MUX_FLIP (bring-up alternative, DNP)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "DNP") "yes")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "R173")
+        (field
+          (name "SKiDL Line") "lib.py:242"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "beecb560-8e44-555d-9000-e80603c73668"))
+    (comp
+      (ref "R174")
+      (value "0R")
+      (description "")
+      (footprint "Resistor_SMD:R_0402_1005Metric")
+      (fields
+        (field
+          (name "LCSC") "C17168")
+        (field
+          (name "MPN") "0402WGF0000TCE")
+        (field
+          (name "Block") "mcu")
+        (field
+          (name "Role") "MCU_MUXB_DP -> MACB_MUX_DP (bring-up alternative, DNP)")
+        (field
+          (name "pinout_source") "2-terminal")
+        (field
+          (name "DNP") "yes")
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
+        (field
+          (name "Datasheet"))
+        (field
           (name "SKiDL Tag") "R174")
         (field
           (name "SKiDL Line") "lib.py:242"))
@@ -6008,18 +6000,18 @@
       (tstamps "6a864018-930f-5795-b797-195ec2b345d2"))
     (comp
       (ref "R175")
-      (value "1k")
+      (value "10k")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
       (fields
         (field
-          (name "LCSC") "C11702")
+          (name "LCSC") "C25744")
         (field
-          (name "MPN") "0402WGF1001TCE")
+          (name "MPN") "0402WGF1002TCE")
         (field
           (name "Block") "mcu")
         (field
-          (name "Role") "BOOTSEL: short TP to GND at reset (RP2040 HW design guide)")
+          (name "Role") "button A pull-up")
         (field
           (name "pinout_source") "2-terminal")
         (field
@@ -6042,18 +6034,18 @@
       (tstamps "1356db21-6349-55e4-a0c4-247a2ffa8bcb"))
     (comp
       (ref "R176")
-      (value "10k")
+      (value "220R")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
       (fields
         (field
-          (name "LCSC") "C25744")
+          (name "LCSC") "C25091")
         (field
-          (name "MPN") "0402WGF1002TCE")
+          (name "MPN") "0402WGF2200TCE")
         (field
           (name "Block") "mcu")
         (field
-          (name "Role") "RUN pull-up")
+          (name "Role") "LED A series (220R: ~6 mA at Vf 1.9 V)")
         (field
           (name "pinout_source") "2-terminal")
         (field
@@ -6087,7 +6079,7 @@
         (field
           (name "Block") "mcu")
         (field
-          (name "Role") "J1 CC1 -> ADC0 (10k limits clamp current)")
+          (name "Role") "button B pull-up")
         (field
           (name "pinout_source") "2-terminal")
         (field
@@ -6110,286 +6102,6 @@
       (tstamps "0ab4a62d-9548-5d94-a0f6-aac994995c32"))
     (comp
       (ref "R178")
-      (value "10k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25744")
-        (field
-          (name "MPN") "0402WGF1002TCE")
-        (field
-          (name "Block") "mcu")
-        (field
-          (name "Role") "J1 CC2 -> ADC1")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R178")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "783b5d81-5ad7-5384-940e-8f055e738f60"))
-    (comp
-      (ref "R179")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "mcu")
-        (field
-          (name "Role") "MCU_MUXA_FLIP -> MACA_MUX_FLIP (bring-up alternative, DNP)")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "DNP") "yes")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R179")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "75db5555-9e82-55c5-b24e-b3c02b6795f4"))
-    (comp
-      (ref "R180")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "mcu")
-        (field
-          (name "Role") "MCU_MUXA_DP -> MACA_MUX_DP (bring-up alternative, DNP)")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "DNP") "yes")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R180")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "cc786459-5f55-5203-b670-aab6ccea4316"))
-    (comp
-      (ref "R181")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "mcu")
-        (field
-          (name "Role") "MCU_MUXB_FLIP -> MACB_MUX_FLIP (bring-up alternative, DNP)")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "DNP") "yes")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R181")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "12dafd74-dc15-50cb-b7fe-441b393456a7"))
-    (comp
-      (ref "R182")
-      (value "0R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C17168")
-        (field
-          (name "MPN") "0402WGF0000TCE")
-        (field
-          (name "Block") "mcu")
-        (field
-          (name "Role") "MCU_MUXB_DP -> MACB_MUX_DP (bring-up alternative, DNP)")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "DNP") "yes")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R182")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "20de5767-e471-5086-9ea2-06ee8e4b95ed"))
-    (comp
-      (ref "R183")
-      (value "10k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25744")
-        (field
-          (name "MPN") "0402WGF1002TCE")
-        (field
-          (name "Block") "mcu")
-        (field
-          (name "Role") "button A pull-up")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R183")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "6b9dea9c-2a6c-5794-9aef-2ea2392e830a"))
-    (comp
-      (ref "R184")
-      (value "220R")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25091")
-        (field
-          (name "MPN") "0402WGF2200TCE")
-        (field
-          (name "Block") "mcu")
-        (field
-          (name "Role") "LED A series (220R: ~6 mA at Vf 1.9 V)")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R184")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "be7a8dd4-842e-5cb7-9f5e-cdb0bb6ce603"))
-    (comp
-      (ref "R185")
-      (value "10k")
-      (description "")
-      (footprint "Resistor_SMD:R_0402_1005Metric")
-      (fields
-        (field
-          (name "LCSC") "C25744")
-        (field
-          (name "MPN") "0402WGF1002TCE")
-        (field
-          (name "Block") "mcu")
-        (field
-          (name "Role") "button B pull-up")
-        (field
-          (name "pinout_source") "2-terminal")
-        (field
-          (name "Description"))
-        (field
-          (name "Footprint") "Resistor_SMD:R_0402_1005Metric")
-        (field
-          (name "Datasheet"))
-        (field
-          (name "SKiDL Tag") "R185")
-        (field
-          (name "SKiDL Line") "lib.py:242"))
-      (libsource
-        (lib "NO_LIB")
-        (part "R"))
-      (sheetpath
-        (names "/")
-        (tstamps "/"))
-      (component_classes)
-      (tstamps "d790a0fa-dadc-5e79-b515-8c822bb43408"))
-    (comp
-      (ref "R186")
       (value "220R")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
@@ -6411,7 +6123,7 @@
         (field
           (name "Datasheet"))
         (field
-          (name "SKiDL Tag") "R186")
+          (name "SKiDL Tag") "R178")
         (field
           (name "SKiDL Line") "lib.py:242"))
       (libsource
@@ -6421,7 +6133,7 @@
         (names "/")
         (tstamps "/"))
       (component_classes)
-      (tstamps "e0420d05-fbf6-5736-aac9-2e007dca254f"))
+      (tstamps "783b5d81-5ad7-5384-940e-8f055e738f60"))
     (comp
       (ref "SW1")
       (value "Tact RA")
@@ -7796,7 +7508,7 @@
       (name "BTN_A_N")
       (class "Default")
       (node
-        (ref "R183")
+        (ref "R175")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -7812,7 +7524,7 @@
       (name "BTN_B_N")
       (class "Default")
       (node
-        (ref "R185")
+        (ref "R177")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -7869,102 +7581,6 @@
         (pintype "POWER-OUT")))
     (net
       (code 6)
-      (name "DPJ_ML0_N")
-      (class "Default")
-      (node
-        (ref "J4")
-        (pin "3")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R149")
-        (pin "2")
-        (pintype "PASSIVE")))
-    (net
-      (code 7)
-      (name "DPJ_ML0_P")
-      (class "Default")
-      (node
-        (ref "J4")
-        (pin "1")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R148")
-        (pin "2")
-        (pintype "PASSIVE")))
-    (net
-      (code 8)
-      (name "DPJ_ML1_N")
-      (class "Default")
-      (node
-        (ref "J4")
-        (pin "6")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R151")
-        (pin "2")
-        (pintype "PASSIVE")))
-    (net
-      (code 9)
-      (name "DPJ_ML1_P")
-      (class "Default")
-      (node
-        (ref "J4")
-        (pin "4")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R150")
-        (pin "2")
-        (pintype "PASSIVE")))
-    (net
-      (code 10)
-      (name "DPJ_ML2_N")
-      (class "Default")
-      (node
-        (ref "J4")
-        (pin "9")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R153")
-        (pin "2")
-        (pintype "PASSIVE")))
-    (net
-      (code 11)
-      (name "DPJ_ML2_P")
-      (class "Default")
-      (node
-        (ref "J4")
-        (pin "7")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R152")
-        (pin "2")
-        (pintype "PASSIVE")))
-    (net
-      (code 12)
-      (name "DPJ_ML3_N")
-      (class "Default")
-      (node
-        (ref "J4")
-        (pin "12")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R155")
-        (pin "2")
-        (pintype "PASSIVE")))
-    (net
-      (code 13)
-      (name "DPJ_ML3_P")
-      (class "Default")
-      (node
-        (ref "J4")
-        (pin "10")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R154")
-        (pin "2")
-        (pintype "PASSIVE")))
-    (net
-      (code 14)
       (name "DP_AUX_N")
       (class "Default")
       (node
@@ -7980,7 +7596,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 15)
+      (code 7)
       (name "DP_AUX_N_SW")
       (class "Default")
       (node
@@ -7992,7 +7608,7 @@
         (pin "14")
         (pintype "PASSIVE")))
     (net
-      (code 16)
+      (code 8)
       (name "DP_AUX_P")
       (class "Default")
       (node
@@ -8008,7 +7624,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 17)
+      (code 9)
       (name "DP_AUX_P_SW")
       (class "Default")
       (node
@@ -8020,7 +7636,7 @@
         (pin "13")
         (pintype "PASSIVE")))
     (net
-      (code 18)
+      (code 10)
       (name "DP_AUX_SEL")
       (class "Default")
       (node
@@ -8036,7 +7652,7 @@
         (pin "1")
         (pintype "INPUT")))
     (net
-      (code 19)
+      (code 11)
       (name "DP_CONFIG1")
       (class "Default")
       (node
@@ -8044,11 +7660,11 @@
         (pin "13")
         (pintype "PASSIVE"))
       (node
-        (ref "R156")
+        (ref "R148")
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 20)
+      (code 12)
       (name "DP_HPD")
       (class "Default")
       (node
@@ -8072,23 +7688,23 @@
         (pin "15")
         (pintype "PASSIVE")))
     (net
-      (code 21)
+      (code 13)
       (name "DP_ML0_N")
       (class "Default")
       (node
-        (ref "R149")
-        (pin "1")
+        (ref "J4")
+        (pin "3")
         (pintype "PASSIVE"))
       (node
         (ref "U8")
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 22)
+      (code 14)
       (name "DP_ML0_P")
       (class "Default")
       (node
-        (ref "R148")
+        (ref "J4")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -8096,79 +7712,79 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 23)
+      (code 15)
       (name "DP_ML1_N")
       (class "Default")
       (node
-        (ref "R151")
-        (pin "1")
+        (ref "J4")
+        (pin "6")
         (pintype "PASSIVE"))
       (node
         (ref "U8")
         (pin "6")
         (pintype "PASSIVE")))
     (net
-      (code 24)
+      (code 16)
       (name "DP_ML1_P")
       (class "Default")
       (node
-        (ref "R150")
-        (pin "1")
+        (ref "J4")
+        (pin "4")
         (pintype "PASSIVE"))
       (node
         (ref "U8")
         (pin "5")
         (pintype "PASSIVE")))
     (net
-      (code 25)
+      (code 17)
       (name "DP_ML2_N")
       (class "Default")
       (node
-        (ref "R153")
-        (pin "1")
+        (ref "J4")
+        (pin "9")
         (pintype "PASSIVE"))
       (node
         (ref "U8")
         (pin "9")
         (pintype "PASSIVE")))
     (net
-      (code 26)
+      (code 18)
       (name "DP_ML2_P")
       (class "Default")
       (node
-        (ref "R152")
-        (pin "1")
+        (ref "J4")
+        (pin "7")
         (pintype "PASSIVE"))
       (node
         (ref "U8")
         (pin "8")
         (pintype "PASSIVE")))
     (net
-      (code 27)
+      (code 19)
       (name "DP_ML3_N")
       (class "Default")
       (node
-        (ref "R155")
-        (pin "1")
+        (ref "J4")
+        (pin "12")
         (pintype "PASSIVE"))
       (node
         (ref "U8")
         (pin "12")
         (pintype "PASSIVE")))
     (net
-      (code 28)
+      (code 20)
       (name "DP_ML3_P")
       (class "Default")
       (node
-        (ref "R154")
-        (pin "1")
+        (ref "J4")
+        (pin "10")
         (pintype "PASSIVE"))
       (node
         (ref "U8")
         (pin "11")
         (pintype "PASSIVE")))
     (net
-      (code 29)
+      (code 21)
       (name "DP_OE")
       (class "Default")
       (node
@@ -8184,7 +7800,7 @@
         (pin "43")
         (pintype "INPUT")))
     (net
-      (code 30)
+      (code 22)
       (name "DP_PWR")
       (class "Default")
       (node
@@ -8200,11 +7816,11 @@
         (pin "1")
         (pintype "POWER-OUT")))
     (net
-      (code 31)
+      (code 23)
       (name "DP_PWR_EN")
       (class "Default")
       (node
-        (ref "R158")
+        (ref "R150")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -8216,11 +7832,11 @@
         (pin "4")
         (pintype "INPUT")))
     (net
-      (code 32)
+      (code 24)
       (name "DP_PWR_ISET")
       (class "Default")
       (node
-        (ref "R157")
+        (ref "R149")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -8228,7 +7844,7 @@
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 33)
+      (code 25)
       (name "DP_SEL")
       (class "Default")
       (node
@@ -8244,7 +7860,7 @@
         (pin "56")
         (pintype "INPUT")))
     (net
-      (code 34)
+      (code 26)
       (name "GND")
       (class "Default")
       (node
@@ -8788,6 +8404,34 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
+        (ref "R148")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R149")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R150")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R151")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R153")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R154")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R155")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
         (ref "R156")
         (pin "2")
         (pintype "PASSIVE"))
@@ -8796,11 +8440,7 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R158")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R159")
+        (ref "R160")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -8821,30 +8461,6 @@
         (pintype "PASSIVE"))
       (node
         (ref "R165")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R168")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R169")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R170")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R171")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R172")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R173")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -9112,11 +8728,11 @@
         (pin "4")
         (pintype "PASSIVE")))
     (net
-      (code 35)
+      (code 27)
       (name "HUB_CFGSEL0")
       (class "Default")
       (node
-        (ref "R163")
+        (ref "R155")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9124,11 +8740,11 @@
         (pin "24")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 36)
+      (code 28)
       (name "HUB_CFGSEL1")
       (class "Default")
       (node
-        (ref "R164")
+        (ref "R156")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9136,7 +8752,7 @@
         (pin "25")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 37)
+      (code 29)
       (name "HUB_CRFILT")
       (class "Default")
       (node
@@ -9148,11 +8764,11 @@
         (pin "14")
         (pintype "PASSIVE")))
     (net
-      (code 38)
+      (code 30)
       (name "HUB_NONREM0")
       (class "Default")
       (node
-        (ref "R165")
+        (ref "R157")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9160,11 +8776,11 @@
         (pin "28")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 39)
+      (code 31)
       (name "HUB_NONREM1")
       (class "Default")
       (node
-        (ref "R162")
+        (ref "R154")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9172,11 +8788,11 @@
         (pin "22")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 40)
+      (code 32)
       (name "HUB_OCS1_N")
       (class "Default")
       (node
-        (ref "R166")
+        (ref "R158")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9184,11 +8800,11 @@
         (pin "13")
         (pintype "INPUT")))
     (net
-      (code 41)
+      (code 33)
       (name "HUB_OCS2_N")
       (class "Default")
       (node
-        (ref "R167")
+        (ref "R159")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9196,7 +8812,7 @@
         (pin "17")
         (pintype "INPUT")))
     (net
-      (code 42)
+      (code 34)
       (name "HUB_PLLFILT")
       (class "Default")
       (node
@@ -9208,11 +8824,11 @@
         (pin "34")
         (pintype "PASSIVE")))
     (net
-      (code 43)
+      (code 35)
       (name "HUB_RBIAS")
       (class "Default")
       (node
-        (ref "R161")
+        (ref "R153")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9220,11 +8836,11 @@
         (pin "35")
         (pintype "PASSIVE")))
     (net
-      (code 44)
+      (code 36)
       (name "HUB_RESET_N")
       (class "Default")
       (node
-        (ref "R168")
+        (ref "R160")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9236,7 +8852,7 @@
         (pin "18")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 45)
+      (code 37)
       (name "HUB_UP_DM")
       (class "Default")
       (node
@@ -9248,7 +8864,7 @@
         (pin "30")
         (pintype "PASSIVE")))
     (net
-      (code 46)
+      (code 38)
       (name "HUB_UP_DP")
       (class "Default")
       (node
@@ -9260,11 +8876,11 @@
         (pin "31")
         (pintype "PASSIVE")))
     (net
-      (code 47)
+      (code 39)
       (name "HUB_VBUS_DET")
       (class "Default")
       (node
-        (ref "R169")
+        (ref "R161")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9276,7 +8892,7 @@
         (pin "27")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 48)
+      (code 40)
       (name "HUB_XI")
       (class "Default")
       (node
@@ -9292,7 +8908,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 49)
+      (code 41)
       (name "HUB_XO")
       (class "Default")
       (node
@@ -9308,7 +8924,7 @@
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 50)
+      (code 42)
       (name "J1_CC1")
       (class "Default")
       (node
@@ -9320,11 +8936,11 @@
         (pin "1")
         (pintype "PASSIVE"))
       (node
-        (ref "R177")
+        (ref "R169")
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 51)
+      (code 43)
       (name "J1_CC2")
       (class "Default")
       (node
@@ -9336,11 +8952,11 @@
         (pin "1")
         (pintype "PASSIVE"))
       (node
-        (ref "R178")
+        (ref "R170")
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 52)
+      (code 44)
       (name "J1_DM")
       (class "Default")
       (node
@@ -9364,7 +8980,7 @@
         (pin "4")
         (pintype "PASSIVE")))
     (net
-      (code 53)
+      (code 45)
       (name "J1_DP")
       (class "Default")
       (node
@@ -9388,7 +9004,7 @@
         (pin "6")
         (pintype "PASSIVE")))
     (net
-      (code 54)
+      (code 46)
       (name "KBD_DM")
       (class "Default")
       (node
@@ -9408,7 +9024,7 @@
         (pin "4")
         (pintype "PASSIVE")))
     (net
-      (code 55)
+      (code 47)
       (name "KBD_DP")
       (class "Default")
       (node
@@ -9428,11 +9044,11 @@
         (pin "6")
         (pintype "PASSIVE")))
     (net
-      (code 56)
+      (code 48)
       (name "KBD_ISET")
       (class "Default")
       (node
-        (ref "R170")
+        (ref "R162")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9440,11 +9056,11 @@
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 57)
+      (code 49)
       (name "KBD_PWR_EN")
       (class "Default")
       (node
-        (ref "R171")
+        (ref "R163")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9456,7 +9072,7 @@
         (pin "4")
         (pintype "INPUT")))
     (net
-      (code 58)
+      (code 50)
       (name "LED_A_A")
       (class "Default")
       (node
@@ -9464,15 +9080,15 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R184")
+        (ref "R176")
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 59)
+      (code 51)
       (name "LED_A_DRV")
       (class "Default")
       (node
-        (ref "R184")
+        (ref "R176")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9480,7 +9096,7 @@
         (pin "6")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 60)
+      (code 52)
       (name "LED_B_A")
       (class "Default")
       (node
@@ -9488,15 +9104,15 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R186")
+        (ref "R178")
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 61)
+      (code 53)
       (name "LED_B_DRV")
       (class "Default")
       (node
-        (ref "R186")
+        (ref "R178")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -9504,7 +9120,7 @@
         (pin "7")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 62)
+      (code 54)
       (name "MACA_AUX_N")
       (class "Default")
       (node
@@ -9520,7 +9136,7 @@
         (pin "29")
         (pintype "PASSIVE")))
     (net
-      (code 63)
+      (code 55)
       (name "MACA_AUX_P")
       (class "Default")
       (node
@@ -9536,7 +9152,7 @@
         (pin "30")
         (pintype "PASSIVE")))
     (net
-      (code 64)
+      (code 56)
       (name "MACA_CC1")
       (class "Default")
       (node
@@ -9556,7 +9172,7 @@
         (pin "12")
         (pintype "PASSIVE")))
     (net
-      (code 65)
+      (code 57)
       (name "MACA_CC2")
       (class "Default")
       (node
@@ -9572,28 +9188,8 @@
         (pin "11")
         (pintype "PASSIVE")))
     (net
-      (code 66)
+      (code 58)
       (name "MACA_CRX1_N")
-      (class "Default")
-      (node
-        (ref "D3")
-        (pin "5")
-        (pintype "PASSIVE"))
-      (node
-        (ref "D3")
-        (pin "6")
-        (pintype "PASSIVE"))
-      (node
-        (ref "J2")
-        (pin "B10")
-        (pintype "PASSIVE"))
-      (node
-        (ref "U6")
-        (pin "24")
-        (pintype "PASSIVE")))
-    (net
-      (code 67)
-      (name "MACA_CRX1_P")
       (class "Default")
       (node
         (ref "D3")
@@ -9605,6 +9201,26 @@
         (pintype "PASSIVE"))
       (node
         (ref "J2")
+        (pin "B10")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "24")
+        (pintype "PASSIVE")))
+    (net
+      (code 59)
+      (name "MACA_CRX1_P")
+      (class "Default")
+      (node
+        (ref "D3")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D3")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J2")
         (pin "B11")
         (pintype "PASSIVE"))
       (node
@@ -9612,7 +9228,7 @@
         (pin "25")
         (pintype "PASSIVE")))
     (net
-      (code 68)
+      (code 60)
       (name "MACA_CRX2_N")
       (class "Default")
       (node
@@ -9632,7 +9248,7 @@
         (pin "33")
         (pintype "PASSIVE")))
     (net
-      (code 69)
+      (code 61)
       (name "MACA_CRX2_P")
       (class "Default")
       (node
@@ -9652,7 +9268,7 @@
         (pin "34")
         (pintype "PASSIVE")))
     (net
-      (code 70)
+      (code 62)
       (name "MACA_CTX1_N")
       (class "Default")
       (node
@@ -9672,7 +9288,7 @@
         (pin "27")
         (pintype "PASSIVE")))
     (net
-      (code 71)
+      (code 63)
       (name "MACA_CTX1_P")
       (class "Default")
       (node
@@ -9692,28 +9308,8 @@
         (pin "28")
         (pintype "PASSIVE")))
     (net
-      (code 72)
+      (code 64)
       (name "MACA_CTX2_N")
-      (class "Default")
-      (node
-        (ref "D4")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "D4")
-        (pin "9")
-        (pintype "PASSIVE"))
-      (node
-        (ref "J2")
-        (pin "B3")
-        (pintype "PASSIVE"))
-      (node
-        (ref "U6")
-        (pin "30")
-        (pintype "PASSIVE")))
-    (net
-      (code 73)
-      (name "MACA_CTX2_P")
       (class "Default")
       (node
         (ref "D4")
@@ -9725,6 +9321,26 @@
         (pintype "PASSIVE"))
       (node
         (ref "J2")
+        (pin "B3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "30")
+        (pintype "PASSIVE")))
+    (net
+      (code 65)
+      (name "MACA_CTX2_P")
+      (class "Default")
+      (node
+        (ref "D4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D4")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J2")
         (pin "B2")
         (pintype "PASSIVE"))
       (node
@@ -9732,7 +9348,7 @@
         (pin "31")
         (pintype "PASSIVE")))
     (net
-      (code 74)
+      (code 66)
       (name "MACA_C_CC1")
       (class "Default")
       (node
@@ -9744,7 +9360,7 @@
         (pin "4")
         (pintype "PASSIVE")))
     (net
-      (code 75)
+      (code 67)
       (name "MACA_C_CC2")
       (class "Default")
       (node
@@ -9756,7 +9372,7 @@
         (pin "5")
         (pintype "PASSIVE")))
     (net
-      (code 76)
+      (code 68)
       (name "MACA_C_SBU1")
       (class "Default")
       (node
@@ -9768,7 +9384,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 77)
+      (code 69)
       (name "MACA_C_SBU2")
       (class "Default")
       (node
@@ -9780,7 +9396,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 78)
+      (code 70)
       (name "MACA_HPD")
       (class "Default")
       (node
@@ -9796,7 +9412,7 @@
         (pin "16")
         (pintype "PASSIVE")))
     (net
-      (code 79)
+      (code 71)
       (name "MACA_ML0_N")
       (class "Default")
       (node
@@ -9808,7 +9424,7 @@
         (pin "53")
         (pintype "PASSIVE")))
     (net
-      (code 80)
+      (code 72)
       (name "MACA_ML0_P")
       (class "Default")
       (node
@@ -9820,7 +9436,7 @@
         (pin "54")
         (pintype "PASSIVE")))
     (net
-      (code 81)
+      (code 73)
       (name "MACA_ML1_N")
       (class "Default")
       (node
@@ -9832,7 +9448,7 @@
         (pin "50")
         (pintype "PASSIVE")))
     (net
-      (code 82)
+      (code 74)
       (name "MACA_ML1_P")
       (class "Default")
       (node
@@ -9844,7 +9460,7 @@
         (pin "51")
         (pintype "PASSIVE")))
     (net
-      (code 83)
+      (code 75)
       (name "MACA_ML2_N")
       (class "Default")
       (node
@@ -9856,7 +9472,7 @@
         (pin "47")
         (pintype "PASSIVE")))
     (net
-      (code 84)
+      (code 76)
       (name "MACA_ML2_P")
       (class "Default")
       (node
@@ -9868,7 +9484,7 @@
         (pin "48")
         (pintype "PASSIVE")))
     (net
-      (code 85)
+      (code 77)
       (name "MACA_ML3_N")
       (class "Default")
       (node
@@ -9880,7 +9496,7 @@
         (pin "44")
         (pintype "PASSIVE")))
     (net
-      (code 86)
+      (code 78)
       (name "MACA_ML3_P")
       (class "Default")
       (node
@@ -9892,7 +9508,7 @@
         (pin "45")
         (pintype "PASSIVE")))
     (net
-      (code 87)
+      (code 79)
       (name "MACA_MUX_DP")
       (class "Default")
       (node
@@ -9904,7 +9520,7 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R180")
+        (ref "R172")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -9912,7 +9528,7 @@
         (pin "36")
         (pintype "INPUT")))
     (net
-      (code 88)
+      (code 80)
       (name "MACA_MUX_FLIP")
       (class "Default")
       (node
@@ -9924,7 +9540,7 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R179")
+        (ref "R171")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -9932,7 +9548,7 @@
         (pin "35")
         (pintype "INPUT")))
     (net
-      (code 89)
+      (code 81)
       (name "MACA_SBU1")
       (class "Default")
       (node
@@ -9944,7 +9560,7 @@
         (pin "22")
         (pintype "PASSIVE")))
     (net
-      (code 90)
+      (code 82)
       (name "MACA_SBU2")
       (class "Default")
       (node
@@ -9956,7 +9572,7 @@
         (pin "21")
         (pintype "PASSIVE")))
     (net
-      (code 91)
+      (code 83)
       (name "MACA_TPD_FLT_N")
       (class "Default")
       (node
@@ -9972,7 +9588,7 @@
         (pin "9")
         (pintype "OPEN-COLLECTOR")))
     (net
-      (code 92)
+      (code 84)
       (name "MACA_TPD_VBIAS")
       (class "Default")
       (node
@@ -9984,7 +9600,7 @@
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 93)
+      (code 85)
       (name "MACA_USB_DM")
       (class "Default")
       (node
@@ -10008,7 +9624,7 @@
         (pin "19")
         (pintype "PASSIVE")))
     (net
-      (code 94)
+      (code 86)
       (name "MACA_USB_DP")
       (class "Default")
       (node
@@ -10032,7 +9648,7 @@
         (pin "20")
         (pintype "PASSIVE")))
     (net
-      (code 95)
+      (code 87)
       (name "MACB_AUX_N")
       (class "Default")
       (node
@@ -10048,7 +9664,7 @@
         (pin "25")
         (pintype "PASSIVE")))
     (net
-      (code 96)
+      (code 88)
       (name "MACB_AUX_P")
       (class "Default")
       (node
@@ -10064,7 +9680,7 @@
         (pin "24")
         (pintype "PASSIVE")))
     (net
-      (code 97)
+      (code 89)
       (name "MACB_CC1")
       (class "Default")
       (node
@@ -10084,7 +9700,7 @@
         (pin "12")
         (pintype "PASSIVE")))
     (net
-      (code 98)
+      (code 90)
       (name "MACB_CC2")
       (class "Default")
       (node
@@ -10100,28 +9716,8 @@
         (pin "11")
         (pintype "PASSIVE")))
     (net
-      (code 99)
+      (code 91)
       (name "MACB_CRX1_N")
-      (class "Default")
-      (node
-        (ref "D5")
-        (pin "5")
-        (pintype "PASSIVE"))
-      (node
-        (ref "D5")
-        (pin "6")
-        (pintype "PASSIVE"))
-      (node
-        (ref "J3")
-        (pin "B10")
-        (pintype "PASSIVE"))
-      (node
-        (ref "U7")
-        (pin "24")
-        (pintype "PASSIVE")))
-    (net
-      (code 100)
-      (name "MACB_CRX1_P")
       (class "Default")
       (node
         (ref "D5")
@@ -10133,6 +9729,26 @@
         (pintype "PASSIVE"))
       (node
         (ref "J3")
+        (pin "B10")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "24")
+        (pintype "PASSIVE")))
+    (net
+      (code 92)
+      (name "MACB_CRX1_P")
+      (class "Default")
+      (node
+        (ref "D5")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D5")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J3")
         (pin "B11")
         (pintype "PASSIVE"))
       (node
@@ -10140,7 +9756,7 @@
         (pin "25")
         (pintype "PASSIVE")))
     (net
-      (code 101)
+      (code 93)
       (name "MACB_CRX2_N")
       (class "Default")
       (node
@@ -10160,7 +9776,7 @@
         (pin "33")
         (pintype "PASSIVE")))
     (net
-      (code 102)
+      (code 94)
       (name "MACB_CRX2_P")
       (class "Default")
       (node
@@ -10180,7 +9796,7 @@
         (pin "34")
         (pintype "PASSIVE")))
     (net
-      (code 103)
+      (code 95)
       (name "MACB_CTX1_N")
       (class "Default")
       (node
@@ -10200,7 +9816,7 @@
         (pin "27")
         (pintype "PASSIVE")))
     (net
-      (code 104)
+      (code 96)
       (name "MACB_CTX1_P")
       (class "Default")
       (node
@@ -10220,28 +9836,8 @@
         (pin "28")
         (pintype "PASSIVE")))
     (net
-      (code 105)
+      (code 97)
       (name "MACB_CTX2_N")
-      (class "Default")
-      (node
-        (ref "D6")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "D6")
-        (pin "9")
-        (pintype "PASSIVE"))
-      (node
-        (ref "J3")
-        (pin "B3")
-        (pintype "PASSIVE"))
-      (node
-        (ref "U7")
-        (pin "30")
-        (pintype "PASSIVE")))
-    (net
-      (code 106)
-      (name "MACB_CTX2_P")
       (class "Default")
       (node
         (ref "D6")
@@ -10253,6 +9849,26 @@
         (pintype "PASSIVE"))
       (node
         (ref "J3")
+        (pin "B3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "30")
+        (pintype "PASSIVE")))
+    (net
+      (code 98)
+      (name "MACB_CTX2_P")
+      (class "Default")
+      (node
+        (ref "D6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "D6")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J3")
         (pin "B2")
         (pintype "PASSIVE"))
       (node
@@ -10260,7 +9876,7 @@
         (pin "31")
         (pintype "PASSIVE")))
     (net
-      (code 107)
+      (code 99)
       (name "MACB_C_CC1")
       (class "Default")
       (node
@@ -10272,7 +9888,7 @@
         (pin "4")
         (pintype "PASSIVE")))
     (net
-      (code 108)
+      (code 100)
       (name "MACB_C_CC2")
       (class "Default")
       (node
@@ -10284,7 +9900,7 @@
         (pin "5")
         (pintype "PASSIVE")))
     (net
-      (code 109)
+      (code 101)
       (name "MACB_C_SBU1")
       (class "Default")
       (node
@@ -10296,7 +9912,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 110)
+      (code 102)
       (name "MACB_C_SBU2")
       (class "Default")
       (node
@@ -10308,7 +9924,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 111)
+      (code 103)
       (name "MACB_HPD")
       (class "Default")
       (node
@@ -10324,7 +9940,7 @@
         (pin "17")
         (pintype "PASSIVE")))
     (net
-      (code 112)
+      (code 104)
       (name "MACB_ML0_N")
       (class "Default")
       (node
@@ -10336,7 +9952,7 @@
         (pin "40")
         (pintype "PASSIVE")))
     (net
-      (code 113)
+      (code 105)
       (name "MACB_ML0_P")
       (class "Default")
       (node
@@ -10348,7 +9964,7 @@
         (pin "41")
         (pintype "PASSIVE")))
     (net
-      (code 114)
+      (code 106)
       (name "MACB_ML1_N")
       (class "Default")
       (node
@@ -10360,7 +9976,7 @@
         (pin "37")
         (pintype "PASSIVE")))
     (net
-      (code 115)
+      (code 107)
       (name "MACB_ML1_P")
       (class "Default")
       (node
@@ -10372,7 +9988,7 @@
         (pin "38")
         (pintype "PASSIVE")))
     (net
-      (code 116)
+      (code 108)
       (name "MACB_ML2_N")
       (class "Default")
       (node
@@ -10384,7 +10000,7 @@
         (pin "34")
         (pintype "PASSIVE")))
     (net
-      (code 117)
+      (code 109)
       (name "MACB_ML2_P")
       (class "Default")
       (node
@@ -10396,7 +10012,7 @@
         (pin "35")
         (pintype "PASSIVE")))
     (net
-      (code 118)
+      (code 110)
       (name "MACB_ML3_N")
       (class "Default")
       (node
@@ -10408,7 +10024,7 @@
         (pin "31")
         (pintype "PASSIVE")))
     (net
-      (code 119)
+      (code 111)
       (name "MACB_ML3_P")
       (class "Default")
       (node
@@ -10420,7 +10036,7 @@
         (pin "32")
         (pintype "PASSIVE")))
     (net
-      (code 120)
+      (code 112)
       (name "MACB_MUX_DP")
       (class "Default")
       (node
@@ -10432,7 +10048,7 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R182")
+        (ref "R174")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -10440,7 +10056,7 @@
         (pin "36")
         (pintype "INPUT")))
     (net
-      (code 121)
+      (code 113)
       (name "MACB_MUX_FLIP")
       (class "Default")
       (node
@@ -10452,7 +10068,7 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R181")
+        (ref "R173")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -10460,7 +10076,7 @@
         (pin "35")
         (pintype "INPUT")))
     (net
-      (code 122)
+      (code 114)
       (name "MACB_SBU1")
       (class "Default")
       (node
@@ -10472,7 +10088,7 @@
         (pin "22")
         (pintype "PASSIVE")))
     (net
-      (code 123)
+      (code 115)
       (name "MACB_SBU2")
       (class "Default")
       (node
@@ -10484,7 +10100,7 @@
         (pin "21")
         (pintype "PASSIVE")))
     (net
-      (code 124)
+      (code 116)
       (name "MACB_TPD_FLT_N")
       (class "Default")
       (node
@@ -10500,7 +10116,7 @@
         (pin "9")
         (pintype "OPEN-COLLECTOR")))
     (net
-      (code 125)
+      (code 117)
       (name "MACB_TPD_VBIAS")
       (class "Default")
       (node
@@ -10512,7 +10128,7 @@
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 126)
+      (code 118)
       (name "MACB_USB_DM")
       (class "Default")
       (node
@@ -10536,7 +10152,7 @@
         (pin "19")
         (pintype "PASSIVE")))
     (net
-      (code 127)
+      (code 119)
       (name "MACB_USB_DP")
       (class "Default")
       (node
@@ -10560,7 +10176,7 @@
         (pin "20")
         (pintype "PASSIVE")))
     (net
-      (code 128)
+      (code 120)
       (name "MCU_HPD_SENSE")
       (class "Default")
       (node
@@ -10572,11 +10188,11 @@
         (pin "28")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 129)
+      (code 121)
       (name "MCU_J1_CC1")
       (class "Default")
       (node
-        (ref "R177")
+        (ref "R169")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -10584,11 +10200,11 @@
         (pin "38")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 130)
+      (code 122)
       (name "MCU_J1_CC2")
       (class "Default")
       (node
-        (ref "R178")
+        (ref "R170")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -10596,11 +10212,11 @@
         (pin "39")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 131)
+      (code 123)
       (name "MCU_MUXA_DP")
       (class "Default")
       (node
-        (ref "R180")
+        (ref "R172")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -10608,11 +10224,11 @@
         (pin "32")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 132)
+      (code 124)
       (name "MCU_MUXA_FLIP")
       (class "Default")
       (node
-        (ref "R179")
+        (ref "R171")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -10620,11 +10236,11 @@
         (pin "31")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 133)
+      (code 125)
       (name "MCU_MUXB_DP")
       (class "Default")
       (node
-        (ref "R182")
+        (ref "R174")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -10632,11 +10248,11 @@
         (pin "35")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 134)
+      (code 126)
       (name "MCU_MUXB_FLIP")
       (class "Default")
       (node
-        (ref "R181")
+        (ref "R173")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -10644,7 +10260,7 @@
         (pin "34")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 135)
+      (code 127)
       (name "MCU_SPARE25")
       (class "Default")
       (node
@@ -10656,7 +10272,7 @@
         (pin "37")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 136)
+      (code 128)
       (name "MCU_SPARE29")
       (class "Default")
       (node
@@ -10668,7 +10284,7 @@
         (pin "41")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 137)
+      (code 129)
       (name "MCU_UART_RX")
       (class "Default")
       (node
@@ -10680,7 +10296,7 @@
         (pin "3")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 138)
+      (code 130)
       (name "MCU_UART_TX")
       (class "Default")
       (node
@@ -10692,7 +10308,7 @@
         (pin "2")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 139)
+      (code 131)
       (name "MOUSE_DM")
       (class "Default")
       (node
@@ -10712,7 +10328,7 @@
         (pin "4")
         (pintype "PASSIVE")))
     (net
-      (code 140)
+      (code 132)
       (name "MOUSE_DP")
       (class "Default")
       (node
@@ -10732,11 +10348,11 @@
         (pin "6")
         (pintype "PASSIVE")))
     (net
-      (code 141)
+      (code 133)
       (name "MOUSE_ISET")
       (class "Default")
       (node
-        (ref "R172")
+        (ref "R164")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -10744,11 +10360,11 @@
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 142)
+      (code 134)
       (name "MOUSE_PWR_EN")
       (class "Default")
       (node
-        (ref "R173")
+        (ref "R165")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -10760,7 +10376,7 @@
         (pin "4")
         (pintype "INPUT")))
     (net
-      (code 143)
+      (code 135)
       (name "PD_ADCIN1")
       (class "Default")
       (node
@@ -10776,7 +10392,7 @@
         (pin "6")
         (pintype "INPUT")))
     (net
-      (code 144)
+      (code 136)
       (name "PD_ADCIN2")
       (class "Default")
       (node
@@ -10792,7 +10408,7 @@
         (pin "10")
         (pintype "INPUT")))
     (net
-      (code 145)
+      (code 137)
       (name "PD_DRAIN1")
       (class "Default")
       (node
@@ -10812,7 +10428,7 @@
         (pin "8")
         (pintype "PASSIVE")))
     (net
-      (code 146)
+      (code 138)
       (name "PD_DRAIN2")
       (class "Default")
       (node
@@ -10832,7 +10448,7 @@
         (pin "7")
         (pintype "PASSIVE")))
     (net
-      (code 147)
+      (code 139)
       (name "PD_FLASH_HOLD")
       (class "Default")
       (node
@@ -10844,7 +10460,7 @@
         (pin "7")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 148)
+      (code 140)
       (name "PD_FLASH_WP")
       (class "Default")
       (node
@@ -10856,7 +10472,7 @@
         (pin "3")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 149)
+      (code 141)
       (name "PD_GPIO1")
       (class "Default")
       (node
@@ -10868,7 +10484,7 @@
         (pin "17")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 150)
+      (code 142)
       (name "PD_GPIO12")
       (class "Default")
       (node
@@ -10880,7 +10496,7 @@
         (pin "40")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 151)
+      (code 143)
       (name "PD_GPIO13")
       (class "Default")
       (node
@@ -10892,7 +10508,7 @@
         (pin "41")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 152)
+      (code 144)
       (name "PD_GPIO14")
       (class "Default")
       (node
@@ -10904,7 +10520,7 @@
         (pin "42")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 153)
+      (code 145)
       (name "PD_GPIO15")
       (class "Default")
       (node
@@ -10916,7 +10532,7 @@
         (pin "43")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 154)
+      (code 146)
       (name "PD_HRESET")
       (class "Default")
       (node
@@ -10932,7 +10548,7 @@
         (pin "12")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 155)
+      (code 147)
       (name "PD_I2C1_SCL")
       (class "Default")
       (node
@@ -10944,7 +10560,7 @@
         (pin "27")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 156)
+      (code 148)
       (name "PD_I2C1_SDA")
       (class "Default")
       (node
@@ -10956,7 +10572,7 @@
         (pin "28")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 157)
+      (code 149)
       (name "PD_IRQ_N")
       (class "Default")
       (node
@@ -10976,7 +10592,7 @@
         (pin "11")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 158)
+      (code 150)
       (name "PD_LDO_1V8")
       (class "Default")
       (node
@@ -10992,7 +10608,7 @@
         (pin "35")
         (pintype "POWER-OUT")))
     (net
-      (code 159)
+      (code 151)
       (name "PD_LDO_3V3")
       (class "Default")
       (node
@@ -11048,7 +10664,7 @@
         (pin "8")
         (pintype "POWER-IN")))
     (net
-      (code 160)
+      (code 152)
       (name "PD_SCL")
       (class "Default")
       (node
@@ -11072,7 +10688,7 @@
         (pin "9")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 161)
+      (code 153)
       (name "PD_SDA")
       (class "Default")
       (node
@@ -11096,7 +10712,7 @@
         (pin "8")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 162)
+      (code 154)
       (name "PD_SPI_CLK")
       (class "Default")
       (node
@@ -11108,7 +10724,7 @@
         (pin "6")
         (pintype "INPUT")))
     (net
-      (code 163)
+      (code 155)
       (name "PD_SPI_CS")
       (class "Default")
       (node
@@ -11124,7 +10740,7 @@
         (pin "1")
         (pintype "INPUT")))
     (net
-      (code 164)
+      (code 156)
       (name "PD_SPI_PICO")
       (class "Default")
       (node
@@ -11136,7 +10752,7 @@
         (pin "5")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 165)
+      (code 157)
       (name "PD_SPI_POCI")
       (class "Default")
       (node
@@ -11152,7 +10768,7 @@
         (pin "2")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 166)
+      (code 158)
       (name "RP_1V1")
       (class "Default")
       (node
@@ -11184,7 +10800,7 @@
         (pin "50")
         (pintype "POWER-IN")))
     (net
-      (code 167)
+      (code 159)
       (name "RP_5V_SENSE")
       (class "Default")
       (node
@@ -11200,11 +10816,11 @@
         (pin "40")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 168)
+      (code 160)
       (name "RP_BOOTSEL")
       (class "Default")
       (node
-        (ref "R175")
+        (ref "R167")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -11212,7 +10828,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 169)
+      (code 161)
       (name "RP_QSPI_SCLK")
       (class "Default")
       (node
@@ -11224,7 +10840,7 @@
         (pin "6")
         (pintype "INPUT")))
     (net
-      (code 170)
+      (code 162)
       (name "RP_QSPI_SD0")
       (class "Default")
       (node
@@ -11236,7 +10852,7 @@
         (pin "5")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 171)
+      (code 163)
       (name "RP_QSPI_SD1")
       (class "Default")
       (node
@@ -11248,7 +10864,7 @@
         (pin "2")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 172)
+      (code 164)
       (name "RP_QSPI_SD2")
       (class "Default")
       (node
@@ -11260,7 +10876,7 @@
         (pin "3")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 173)
+      (code 165)
       (name "RP_QSPI_SD3")
       (class "Default")
       (node
@@ -11272,11 +10888,11 @@
         (pin "7")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 174)
+      (code 166)
       (name "RP_QSPI_SS")
       (class "Default")
       (node
-        (ref "R175")
+        (ref "R167")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -11288,7 +10904,7 @@
         (pin "1")
         (pintype "INPUT")))
     (net
-      (code 175)
+      (code 167)
       (name "RP_RUN")
       (class "Default")
       (node
@@ -11296,7 +10912,7 @@
         (pin "8")
         (pintype "PASSIVE"))
       (node
-        (ref "R176")
+        (ref "R168")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -11308,7 +10924,7 @@
         (pin "26")
         (pintype "INPUT")))
     (net
-      (code 176)
+      (code 168)
       (name "RP_SWCLK")
       (class "Default")
       (node
@@ -11324,7 +10940,7 @@
         (pin "24")
         (pintype "INPUT")))
     (net
-      (code 177)
+      (code 169)
       (name "RP_SWDIO")
       (class "Default")
       (node
@@ -11340,7 +10956,7 @@
         (pin "25")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 178)
+      (code 170)
       (name "RP_USB_DM")
       (class "Default")
       (node
@@ -11352,7 +10968,7 @@
         (pin "46")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 179)
+      (code 171)
       (name "RP_USB_DP")
       (class "Default")
       (node
@@ -11364,7 +10980,7 @@
         (pin "47")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 180)
+      (code 172)
       (name "RP_XIN")
       (class "Default")
       (node
@@ -11380,11 +10996,11 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 181)
+      (code 173)
       (name "RP_XOUT")
       (class "Default")
       (node
-        (ref "R174")
+        (ref "R166")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -11392,7 +11008,7 @@
         (pin "21")
         (pintype "OUTPUT")))
     (net
-      (code 182)
+      (code 174)
       (name "RP_XOUT_R")
       (class "Default")
       (node
@@ -11400,7 +11016,7 @@
         (pin "1")
         (pintype "PASSIVE"))
       (node
-        (ref "R174")
+        (ref "R166")
         (pin "2")
         (pintype "PASSIVE"))
       (node
@@ -11408,11 +11024,11 @@
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 183)
+      (code 175)
       (name "USB_OE_N")
       (class "Default")
       (node
-        (ref "R160")
+        (ref "R152")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -11424,11 +11040,11 @@
         (pin "17")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 184)
+      (code 176)
       (name "USB_SEL")
       (class "Default")
       (node
-        (ref "R159")
+        (ref "R151")
         (pin "1")
         (pintype "PASSIVE"))
       (node
@@ -11440,7 +11056,7 @@
         (pin "16")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 185)
+      (code 177)
       (name "VBUS_5V")
       (class "Default")
       (node
@@ -11500,7 +11116,7 @@
         (pin "4")
         (pintype "POWER-IN")))
     (net
-      (code 186)
+      (code 178)
       (name "VBUS_IN")
       (class "Default")
       (node
@@ -11524,7 +11140,7 @@
         (pin "B9")
         (pintype "PASSIVE")))
     (net
-      (code 187)
+      (code 179)
       (name "VBUS_KBD")
       (class "Default")
       (node
@@ -11548,7 +11164,7 @@
         (pin "5")
         (pintype "PASSIVE")))
     (net
-      (code 188)
+      (code 180)
       (name "VBUS_MACA")
       (class "Default")
       (node
@@ -11584,7 +11200,7 @@
         (pin "14")
         (pintype "POWER-IN")))
     (net
-      (code 189)
+      (code 181)
       (name "VBUS_MACB")
       (class "Default")
       (node
@@ -11620,7 +11236,7 @@
         (pin "4")
         (pintype "POWER-IN")))
     (net
-      (code 190)
+      (code 182)
       (name "VBUS_MOUSE")
       (class "Default")
       (node
@@ -11644,7 +11260,7 @@
         (pin "5")
         (pintype "PASSIVE")))
     (net
-      (code 191)
+      (code 183)
       (name "VCC_3V3")
       (class "Default")
       (node
@@ -11868,27 +11484,27 @@
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R160")
+        (ref "R152")
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R166")
+        (ref "R158")
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R167")
+        (ref "R159")
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R176")
+        (ref "R168")
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R183")
+        (ref "R175")
         (pin "2")
         (pintype "PASSIVE"))
       (node
-        (ref "R185")
+        (ref "R177")
         (pin "2")
         (pintype "PASSIVE"))
       (node

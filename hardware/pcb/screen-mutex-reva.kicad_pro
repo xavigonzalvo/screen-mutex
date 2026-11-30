@@ -468,10 +468,6 @@
         "pattern": "DP_ML*"
       },
       {
-        "netclass": "DP_100",
-        "pattern": "DPJ_ML*"
-      },
-      {
         "netclass": "AUX_100",
         "pattern": "MAC?_AUX_*"
       },

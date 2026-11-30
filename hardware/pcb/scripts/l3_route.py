@@ -172,7 +172,13 @@ def ports_of(pn, nn, g, byref, pairset, bynet):
         used.add(id(q))
         mx, my = (p["x"] + q["x"]) / 2, (p["y"] + q["y"]) / 2
         ax = pad_axis(p)
-        if p["ref"] == q["ref"] and p["ref"][0] != "R" and p["ref"][0] != "C":
+        if p["ref"] == "J4":           # DP out: enter the tails from the north (owner L3: mirrored bundle otherwise)
+            d = (0.0, 1.0)
+        elif p["ref"] in ("J2", "J3") and p["num"].startswith("B"):
+            # USB-C rear row: cannot pass between the front-row pads (0.2 gaps); leave toward the connector face and
+            # drop to L3 right behind the pads
+            d = (0.0, 1.0)
+        elif p["ref"] == q["ref"] and p["ref"][0] != "R" and p["ref"][0] != "C":
             cx, cy = p["fp_x"], p["fp_y"]
             s = 1.0 if (mx - cx) * ax[0] + (my - cy) * ax[1] >= 0 else -1.0
             d = (ax[0] * s, ax[1] * s)
@@ -364,6 +370,68 @@ def offset_poly(pts, o):
     return res
 
 
+SWAP_S = 0.45        # half spacing of the lines inside the crossover
+SWAP_L = 1.2         # crossover length
+SWAP_T = 0.3         # taper in/out
+
+
+def find_macro_site(runs, dist, win, c):
+    """a straight segment of a run with room for the crossover on both layers: (run index, segment index, t0)"""
+    i0, i1, j0, j1 = win
+    need = SWAP_L + 2 * SWAP_T + 0.2
+    Rm = SWAP_S + max(c["w"].values()) / 2 + PAD_CLEAR + 0.05     # inside the crossover: pad-level clearance
+    Rv = SWAP_S + VIA[0] / 2 + PAD_CLEAR + 0.05
+    best = None
+    for ri, (L, pts) in enumerate(runs):
+        for k in range(len(pts) - 1):
+            (x0, y0), (x1, y1) = pts[k], pts[k + 1]
+            seg = math.hypot(x1 - x0, y1 - y0)
+            if seg < need:
+                continue
+            ux, uy = (x1 - x0) / seg, (y1 - y0) / seg
+            for t0 in np.arange(0.1, seg - need + 0.1, 0.25):
+                ok = True
+                for tt in np.arange(t0, t0 + need, H * 2):
+                    x, y = x0 + ux * tt, y0 + uy * tt
+                    j, i = int(round(y / H)) - j0, int(round(x / H)) - i0
+                    if not (0 <= j < dist[LAYERS[0]].shape[0] and 0 <= i < dist[LAYERS[0]].shape[1]):
+                        ok = False; break
+                    if any(dist[Lx][j, i] < max(Rm, Rv) for Lx in LAYERS):
+                        ok = False; break
+                if ok:
+                    score = -seg
+                    if best is None or score < best[0]:
+                        best = (score, ri, k, float(t0))
+                    break
+    return None if best is None else (best[1], best[2], best[3])
+
+
+def macro_lines(pts, k, t0, sp, off, c, L, pn, nn):
+    """lines of a run with a P/N crossover on segment k at t0: N stays on layer L, P dips to the other layer."""
+    other = LAYERS[1] if L == LAYERS[0] else LAYERS[0]
+    (x0, y0), (x1, y1) = pts[k], pts[k + 1]
+    seg = math.hypot(x1 - x0, y1 - y0)
+    u = np.array([(x1 - x0) / seg, (y1 - y0) / seg])
+    v = np.array([-u[1], u[0]])
+    A = np.array([x0, y0])
+    def at(t, o):
+        q = A + u * t + v * o
+        return (float(q[0]), float(q[1]))
+    t1, t2, t3 = t0 + SWAP_T, t0 + SWAP_T + SWAP_L, t0 + 2 * SWAP_T + SWAP_L
+    pre = pts[:k + 1] + [at(t0, 0)]
+    post = [at(t3, 0)] + pts[k + 1:]
+    Ppre, Npre = offset_poly(pre, off * sp), offset_poly(pre, -off * sp)
+    Ppost, Npost = offset_poly(post, -off * sp), offset_poly(post, off * sp)
+    V1, V2 = at(t1, sp * SWAP_S), at(t2, -sp * SWAP_S)
+    P1 = Ppre + [V1]
+    P2 = [V1, V2]
+    P3 = [V2] + Ppost
+    N1 = Npre + [at(t1, -sp * SWAP_S), at(t2, sp * SWAP_S)] + Npost
+    vias = [dict(net=pn, x=V1[0], y=V1[1]), dict(net=pn, x=V2[0], y=V2[1])]
+    pieces = [(pn, L, P1), (pn, other, P2), (pn, L, P3), (nn, L, N1)]
+    return pieces, vias, -sp
+
+
 def route_pair(G, pn, nn, cls, segs_fixed, results, poly_out):
     c = su.CLASSES[cls]
     segs, fixed = segs_fixed
@@ -375,7 +443,10 @@ def route_pair(G, pn, nn, cls, segs_fixed, results, poly_out):
         Rb = wmax + c["gap"] / 2 + PAD_CLEAR
         # start/goal: the port point pushed out along its direction
         def out_pt(pt):
-            k = 0.6 if pt["kind"] != "series" else 0.45
+            # start beyond the far end of the port's pads along its direction (J4 tails are 2.4 long)
+            ext = max(max((qx - pt["x"]) * pt["dir"][0] + (qy - pt["y"]) * pt["dir"][1] for qx, qy in pp["poly"][0])
+                      for pp in pt["pads"])
+            k = ext + PAD_CLEAR + max(c["w"].values()) + c["gap"] / 2 + 3 * H
             return (pt["x"] + pt["dir"][0] * k, pt["y"] + pt["dir"][1] * k)
         s, t = out_pt(a), out_pt(b)
         m = 4.0
@@ -394,33 +465,62 @@ def route_pair(G, pn, nn, cls, segs_fixed, results, poly_out):
         lp = ln = 0.0
         vias = []
         tracks = []
+        macro = None
+        if not rec["polarity_ok"]:
+            macro = find_macro_site(runs, dist, win, c)
+            rec["crossover"] = macro is not None
+        sp = side_a
         for idx, (L, pts) in enumerate(runs):
             w = c["w"][L]
             off = (w + c["gap"]) / 2
             if idx == 0:
-                pts = [(a["x"], a["y"])] + pts
+                pts = [(a["x"], a["y"]), s] + pts
             if idx == len(runs) - 1:
-                pts = pts + [(b["x"], b["y"])]
-            Pl = offset_poly(pts, off * side_a)
-            Nl = offset_poly(pts, -off * side_a)
-            if idx == 0:   # taper into the pads
-                Pl[0] = (a["pads"][0]["x"], a["pads"][0]["y"])
-                Nl[0] = (a["pads"][1]["x"], a["pads"][1]["y"])
-            if idx == len(runs) - 1:
-                Pl[-1] = (b["pads"][0]["x"], b["pads"][0]["y"])
-                Nl[-1] = (b["pads"][1]["x"], b["pads"][1]["y"])
-            for net, line in ((pn, Pl), (nn, Nl)):
+                pts = pts + [t, (b["x"], b["y"])]
+            pieces = []      # (net, layer, line)
+            if macro is not None and macro[0] == idx:
+                k, t0 = macro[1], macro[2]
+                pieces, extra_vias, sp_after = macro_lines(pts, k, t0, sp, off, c, L, pn, nn)
+                vias += extra_vias
+            else:
+                Pl = offset_poly(pts, off * sp)
+                Nl = offset_poly(pts, -off * sp)
+                pieces = [(pn, L, Pl), (nn, L, Nl)]
+                sp_after = sp
+            # tapers into the pads at the two ends
+            for i, (net, lay, line) in enumerate(pieces):
+                if idx == 0 and line is pieces[0][2] and net == pn:
+                    line[0] = (a["pads"][0]["x"], a["pads"][0]["y"])
+                if idx == 0 and net == nn and i == next(j for j, q in enumerate(pieces) if q[0] == nn):
+                    line[0] = (a["pads"][1]["x"], a["pads"][1]["y"])
+                lastP = max(j for j, q in enumerate(pieces) if q[0] == pn)
+                lastN = max(j for j, q in enumerate(pieces) if q[0] == nn)
+                if idx == len(runs) - 1 and i == lastP:
+                    line[-1] = (b["pads"][0]["x"], b["pads"][0]["y"])
+                if idx == len(runs) - 1 and i == lastN:
+                    line[-1] = (b["pads"][1]["x"], b["pads"][1]["y"])
+            for net, lay, line in pieces:
+                wl = c["w"][lay]
                 for (x0, y0), (x1, y1) in zip(line, line[1:]):
-                    tracks.append(dict(net=net, layer=L, x0=x0, y0=y0, x1=x1, y1=y1, w=w))
-                    G.fill_seg(x0, y0, x1, y1, w, L, G.nid(net))
-            lp += sum(math.hypot(x1 - x0, y1 - y0) for (x0, y0), (x1, y1) in zip(Pl, Pl[1:]))
-            ln += sum(math.hypot(x1 - x0, y1 - y0) for (x0, y0), (x1, y1) in zip(Nl, Nl[1:]))
+                    if math.hypot(x1 - x0, y1 - y0) < 1e-4:
+                        continue
+                    tracks.append(dict(net=net, layer=lay, x0=x0, y0=y0, x1=x1, y1=y1, w=wl))
+                    G.fill_seg(x0, y0, x1, y1, wl, lay, G.nid(net))
+                ll = sum(math.hypot(x1 - x0, y1 - y0) for (x0, y0), (x1, y1) in zip(line, line[1:]))
+                if net == pn:
+                    lp += ll
+                else:
+                    ln += ll
             if idx < len(runs) - 1:
-                for net, line in ((pn, Pl), (nn, Nl)):
+                for net, lay, line in (pieces[-2], pieces[-1]) if len(pieces) >= 2 else pieces:
                     vx, vy = line[-1]
                     vias.append(dict(net=net, x=vx, y=vy))
-                    for L2 in LAYERS:
-                        G.fill_disc(vx, vy, VIA[0] / 2, L2, G.nid(net))
+            sp = sp_after
+        for v in vias:
+            for L2 in LAYERS:
+                G.fill_disc(v["x"], v["y"], VIA[0] / 2, L2, G.nid(v["net"]))
+        if not rec["polarity_ok"] and macro is not None:
+            rec["polarity_ok"] = True
         rec.update(len_p=round(lp, 3), len_n=round(ln, 3), skew=round(abs(lp - ln), 3), vias=len(vias),
                    layers=[L for L, _ in runs])
         results.append(rec)
@@ -472,12 +572,32 @@ def main():
         span = sum(math.hypot(a["x"] - b["x"], a["y"] - b["y"]) for a, b in sf[0])
         jobs.append((span, pn, nn, cls, sf, len(ports)))
     jobs.sort(key=lambda j: -j[0])
-    results, poly = [], dict(tracks=[], vias=[])
-    for span, pn, nn, cls, sf, npt in jobs:
-        if not sf[0]:
-            results.append(dict(p=pn, n=nn, cls=cls, ok=False, note="no ports (%d)" % npt))
-            continue
-        route_pair(G, pn, nn, cls, sf, results, poly)
+    # rip-up and retry: each pass starts from the bare board and routes the pairs that failed in the previous pass
+    # first (kept in their relative order), then the rest; the pass with the most routed segments is kept
+    order = [j[1] for j in jobs]
+    byname = {j[1]: j for j in jobs}
+    best = None
+    for it in range(6):
+        G = build_grid(g)
+        results, poly = [], dict(tracks=[], vias=[])
+        for name in order:
+            span, pn, nn, cls, sf, npt = byname[name]
+            if not sf[0]:
+                results.append(dict(p=pn, n=nn, cls=cls, ok=False, note="no ports (%d)" % npt))
+                continue
+            route_pair(G, pn, nn, cls, sf, results, poly)
+        nok = sum(r["ok"] for r in results)
+        failed = []
+        for r in results:
+            if not r["ok"] and r["p"] not in failed:
+                failed.append(r["p"])
+        print("pass %d: %d / %d segments routed" % (it + 1, nok, len(results)))
+        if best is None or nok > best[0]:
+            best = (nok, results, poly, G)
+        if not failed:
+            break
+        order = failed + [n for n in order if n not in failed]
+    nok, results, poly, G = best
     with open(os.path.join(OUT, "routes.json"), "w") as fh:
         json.dump(dict(results=results, **poly), fh, indent=0)
     render(g, G, poly, os.path.join(OUT, "l3_pairs.png"))

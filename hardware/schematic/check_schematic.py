@@ -74,7 +74,7 @@ BUS_NETS = {
     "DP lanes mux A -> HD3SS215 A": [(r"MACA_ML[0-3]_[PN]", {"U6", "U8"})],
     "DP lanes Mac B -> mux B": [(r"MACB_C[TR]X[12]_[PN]", {"J3", "U7"})],
     "DP lanes mux B -> HD3SS215 B": [(r"MACB_ML[0-3]_[PN]", {"U7", "U8"})],
-    "DP lanes HD3SS215 C -> DP out": [(r"DP_ML[0-3]_[PN]", {"U8"}), (r"DPJ_ML[0-3]_[PN]", {"J4"})],
+    "DP lanes HD3SS215 C -> DP out": [(r"DP_ML[0-3]_[PN]", {"U8", "J4"})],
     "SBU/AUX Mac A": [(r"MACA_C_SBU[12]", {"J2", "U4"}), (r"MACA_SBU[12]", {"U4", "U6"}), (r"MACA_AUX_[PN]", {"U6", "U8"})],
     "SBU/AUX Mac B": [(r"MACB_C_SBU[12]", {"J3", "U5"}), (r"MACB_SBU[12]", {"U5", "U7"}), (r"MACB_AUX_[PN]", {"U7", "U8"})],
     "AUX/HPD to DP out": [(r"DP_AUX_[PN]", {"J4"}), (r"DP_HPD", {"U8", "J4"})],

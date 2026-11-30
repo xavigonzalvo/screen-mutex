@@ -1079,7 +1079,7 @@
      54.0
     ]
    ],
-   "desc": "TPS65988 GPIO12-15 drive CONF0/CONF1 (orientation, DP mode) on both TMUXHS4446; MCU fallback via DNP 0R; 0R lane links DP_ML->DPJ_ML at J4",
+   "desc": "TPS65988 GPIO12-15 drive CONF0/CONF1 (orientation, DP mode) on both TMUXHS4446; MCU fallback via DNP 0R; DP lanes direct U8 -> J4 (0R links removed in L3)",
    "lines": 2,
    "hint": ""
   },

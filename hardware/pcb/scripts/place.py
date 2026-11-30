@@ -40,12 +40,32 @@ ROT = {
     "U5": (270, "as U4"),
     "U11": (90, "USB2512B rot 0 has upstream (30/31) and XTAL (32/33) north and downstream (1-4) west: +90 turns upstream "
                 "west toward U10 and downstream south toward J5/J6, as the floorplan sides (L2 verifier)"),
-    "D3": (90, "flow-through USON-10: pin pairs 1/10, 2/9, 4/7, 5/6 face each other, so the lanes run straight "
+    "D3": (270, "lane-1 ESD turned 270: its P/N order then matches J2's TX1/RX1 pins (P east); the unavoidable lane-1 "
+                "P/N swap is made between the ESD and the TMUX (L3)"),
+    "D5": (270, "as D3, Mac B"),
+    "D4": (90, "flow-through USON-10: pin pairs 1/10, 2/9, 4/7, 5/6 face each other, so the lanes run straight "
                "through north-south with the long side east-west"),
-    "D4": (90, "as D3"), "D5": (90, "as D3"), "D6": (90, "as D3"),
+    "D6": (90, "as D4"),
     "J7": (90, "1x8 header: pins run east from pin 1 (floorplan draws the header 20.3 x 2.5 east-west)"),
 }
 # KEY-part positions that differ from the floorplan (board mm), with the reason (found when placing real footprints)
+# L3: high-speed lane corridors (board mm x0, y0, x1, y1) where the legalizer may not put free parts (decoupling caps
+# go to the package corners/ends instead; the L2/L4 GND and L5 power planes feed them)
+CORRIDORS = {
+    "Mac A front end (TMUX north side to J2)": (32.5, 54.7, 43.5, 62.6),
+    "Mac B front end (TMUX north side to J3)": (52.5, 54.7, 63.5, 62.6),
+    "U6 DP side": (34.5, 49.3, 41.5, 51.3), "U7 DP side": (54.5, 49.3, 61.5, 51.3),
+    "U6 west end (ML0)": (33.0, 51.3, 34.8, 54.7), "U6 east end (AUX)": (41.2, 51.3, 43.0, 54.7),
+    "U7 west end (ML0)": (53.0, 51.3, 54.8, 54.7), "U7 east end (AUX)": (61.2, 51.3, 63.0, 54.7),
+    "U8 port C (east)": (72.7, 39.0, 75.5, 48.0), "U8 port A (south)": (64.3, 36.8, 72.7, 39.3),
+    "U8 port B (west)": (61.8, 39.3, 64.3, 47.7), "U8 AUX/HPD (north)": (64.3, 47.7, 72.7, 49.5),
+    "DP out channel west of J4": (68.0, 48.0, 74.2, 56.0),
+}
+# L3: parts fixed in a lane (board x, y, rot, reason)
+FIXED = {
+    "C142": (70.0, 50.5, 90, "AUX+ AC cap in the AUX lane (AUX runs north on the west side of the DP channel, P east)"),
+    "C143": (69.0, 50.5, 90, "AUX- AC cap, next to C142"),
+}
 POS = {
     "U16": (14.0, 60.0, "real J1 (HRO) courtyard reaches y 62.1; USBLC6 moved 1.0 mm toward the board centre"),
     "U15": (21.0, 40.0, "RP2040 QSPI pins 51-56 are on the rear side (y 37.4): flash moved behind U14, west of the IOVDD/USB_VDD caps "
@@ -123,6 +143,13 @@ def overlaps(bb, skip=None):
     return None
 
 
+def in_corridor(bb):
+    for x0, y0, x1, y1 in CORRIDORS.values():
+        if bb[0] < x1 and bb[2] > x0 and bb[1] < y1 and bb[3] > y0:
+            return True
+    return False
+
+
 def in_board(bb):
     return bb[0] >= EDGE_CLEAR and bb[1] >= EDGE_CLEAR and bb[2] <= bl.BOARD_W - EDGE_CLEAR and bb[3] <= bl.BOARD_D - EDGE_CLEAR
 
@@ -161,7 +188,7 @@ def legalize(ref, x, y, rots=(0, 90, 180, 270), radius=20.0, step=0.1):
             for rot in rots:
                 o = offs[rot]
                 bb = (o[0] + cx, o[1] + cy, o[2] + cx, o[3] + cy)
-                if in_board(bb) and clear_of_holes(bb) and not overlaps(bb, ref):
+                if in_board(bb) and clear_of_holes(bb) and not overlaps(bb, ref) and not in_corridor(bb):
                     place(ref, cx, cy, rot)
                     return cx, cy, rot, r
         r += step
@@ -225,6 +252,12 @@ for fref, row in FLOOR.items():
 dev_rows += [["TP1", "", "", "", "", "", "", "floorplan group marker (SWD pads): the schematic has separate test pads (SWCLK/SWDIO/RUN etc.), placed next to their nets"],
              ["TP2", "", "", "", "", "", "", "floorplan name of the Pico debug header = J7 in the schematic (row above)"],
              ["R1", "", "", "", "", "", "", "floorplan group marker (AUX caps, bias, HPD parts): the individual parts are placed next to J4/U8 by the legalizer"]]
+
+for ref, (x, y, rot, why) in FIXED.items():
+    if ref in FP:
+        place(ref, x, y, rot)
+        FP[ref].SetLocked(True)
+        INFO[ref] = dict(kind="fixed", target=(x, y), note="fixed (L3 lane): " + why, how="fixed")
 
 # ------------------------------------------------------------------------------------------------ the rest
 BLOCK_KEYS = {}
