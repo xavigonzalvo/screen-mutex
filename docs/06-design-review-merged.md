@@ -86,3 +86,15 @@ At no time do both Macs drive a shared high-speed or sideband line.
 - UFP_D AUX bias: AUX_P 1M pull-up, AUX_N 1M pull-down. HD3SS215 Dx_SEL/AUX_SEL 10k pull-downs.
 - PP1/PP2_CABLE left floating (no VCONN as UFP). 0R links between HD3SS215 C side and J4 for optional AC caps.
 - Hub straps 100k, CRFILT/PLLFILT 100 nF, VIN_3V3/LDO_3V3 22 µF 0805, USB-A EN pull-downs.
+
+## L1 footprints / L2 placement decisions (2026-11-28/29)
+- Footprints generated from the datasheet drawings (TI land patterns measured from the PDF vector data); L1 gate 381/381
+  plus two independent verifier rounds. HD3SS215 exposed pad is 4.5 × 5.2 (stock footprint replaced); TPS65988 pin
+  pairs 1+2, 3+4, 11+12, 13+14 share one land.
+- DisplayPort: Molex 47272-0001 (C587824) is 6.65 mm tall -> case tallest-part height 6.65, outer 105.5 × 75.0 × 16.75.
+- Buttons: ALPS SKRTLAE010 side-push (C110293), actuator axis 1.7 mm (replaces the 6.3 mm XKB TS-1109TP-B, 2 in stock).
+- LEDs: ROHM SML-A12WTT86 yellow 590 nm (C47126704), 220 Ω from the RP2040 GPIO (~6 mA); emitting face 0.2 mm inside the
+  edge (replaces the white Everlight 99-218, 0 in stock, which had too little headroom on 3.3 V).
+- Placement: RP2040 flash behind the MCU (QSPI pins face the rear), crystals ≤ 3.6 mm from their pins, hub U11 +90,
+  TMUXHS4446 +90, TPD8S300 −90, lane-1 ESD east / lane-2 west (no lane crossing). USB-C 24P datasheet land pattern
+  needs one local DRC rule (0.15 hole clearance) — confirm in JLC DFM at L6.

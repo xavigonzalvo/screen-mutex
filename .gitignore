@@ -8,3 +8,7 @@ mechanical/case/out/kvm_pcb_dummy.stl
 *.kicad_prl
 fp-info-cache
 build/
+.venv/
+hardware/pcb/*-backups/
+hardware/footprints/*.erc
+skidl_REPL.*

@@ -46,7 +46,8 @@
     "N": "plug"
    },
    "edge": "rear",
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "J2",
@@ -65,7 +66,8 @@
     "N": "plug"
    },
    "edge": "rear",
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "J3",
@@ -84,27 +86,29 @@
     "N": "plug"
    },
    "edge": "rear",
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "J4",
    "name": "DisplayPort out",
    "role": "to monitor via active DP->HDMI cable",
-   "pkg": "DP receptacle right-angle (part TBD)",
-   "lcsc": "TBD",
-   "w": 19.0,
-   "d": 13.0,
+   "pkg": "DP receptacle Molex 47272-0001 R/A SMT",
+   "lcsc": "C587824",
+   "w": 16.9,
+   "d": 14.88,
    "x": 80,
-   "y": 64.5,
+   "y": 63.58,
    "rot": 0,
-   "h": 5.6,
+   "h": 6.65,
    "group": "video",
    "sides": {
     "N": "plug",
     "S": "pins"
    },
    "edge": "rear",
-   "note": ""
+   "note": "",
+   "ov": 1.02
   },
   {
    "ref": "J5",
@@ -112,10 +116,10 @@
    "role": "hub downstream 1",
    "pkg": "USB-A AF 90 WJDG right-angle THT",
    "lcsc": "C456018",
-   "w": 13.1,
-   "d": 14.0,
+   "w": 14.3,
+   "d": 14.2,
    "x": 64,
-   "y": 6.0,
+   "y": 6.1,
    "rot": 0,
    "h": 5.7,
    "group": "usb",
@@ -123,7 +127,8 @@
     "S": "plug"
    },
    "edge": "front",
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "J6",
@@ -131,10 +136,10 @@
    "role": "hub downstream 2",
    "pkg": "USB-A AF 90 WJDG right-angle THT",
    "lcsc": "C456018",
-   "w": 13.1,
-   "d": 14.0,
+   "w": 14.3,
+   "d": 14.2,
    "x": 84,
-   "y": 6.0,
+   "y": 6.1,
    "rot": 0,
    "h": 5.7,
    "group": "usb",
@@ -142,75 +147,80 @@
     "S": "plug"
    },
    "edge": "front",
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "SW1",
    "name": "Button A",
    "role": "select Mac A",
-   "pkg": "right-angle tactile 6x3.5 (part TBD)",
-   "lcsc": "TBD",
-   "w": 6.0,
-   "d": 3.5,
+   "pkg": "side-push tact ALPS SKRTLAE010",
+   "lcsc": "C110293",
+   "w": 4.5,
+   "d": 3.4,
    "x": 22,
-   "y": 1.75,
+   "y": 1.46,
    "rot": 0,
-   "h": 3.5,
+   "h": 3.35,
    "group": "ui",
    "sides": {},
    "edge": "front",
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "SW2",
    "name": "Button B",
    "role": "select Mac B",
-   "pkg": "right-angle tactile 6x3.5 (part TBD)",
-   "lcsc": "TBD",
-   "w": 6.0,
-   "d": 3.5,
+   "pkg": "side-push tact ALPS SKRTLAE010",
+   "lcsc": "C110293",
+   "w": 4.5,
+   "d": 3.4,
    "x": 44,
-   "y": 1.75,
+   "y": 1.46,
    "rot": 0,
-   "h": 3.5,
+   "h": 3.35,
    "group": "ui",
    "sides": {},
    "edge": "front",
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "D1",
    "name": "LED A",
    "role": "lit = Mac A active",
-   "pkg": "side-view LED (part TBD)",
-   "lcsc": "TBD",
-   "w": 2.0,
-   "d": 1.0,
+   "pkg": "side-view LED ROHM SML-A12WTT86",
+   "lcsc": "C47126704",
+   "w": 1.6,
+   "d": 1.15,
    "x": 14,
-   "y": 0.5,
+   "y": 0.7749999999999999,
    "rot": 0,
-   "h": 0.8,
+   "h": 0.55,
    "group": "ui",
    "sides": {},
    "edge": "front",
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "D2",
    "name": "LED B",
    "role": "lit = Mac B active",
-   "pkg": "side-view LED (part TBD)",
-   "lcsc": "TBD",
-   "w": 2.0,
-   "d": 1.0,
+   "pkg": "side-view LED ROHM SML-A12WTT86",
+   "lcsc": "C47126704",
+   "w": 1.6,
+   "d": 1.15,
    "x": 36,
-   "y": 0.5,
+   "y": 0.7749999999999999,
    "rot": 0,
-   "h": 0.8,
+   "h": 0.55,
    "group": "ui",
    "sides": {},
    "edge": "front",
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U4",
@@ -230,7 +240,8 @@
     "S": "system"
    },
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U6",
@@ -251,7 +262,8 @@
     "E": "AUX, ctrl"
    },
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "D3",
@@ -268,7 +280,8 @@
    "group": "portA",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "D4",
@@ -285,7 +298,8 @@
    "group": "portA",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U5",
@@ -305,7 +319,8 @@
     "S": "system"
    },
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U7",
@@ -326,7 +341,8 @@
     "E": "AUX, ctrl"
    },
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "D5",
@@ -343,7 +359,8 @@
    "group": "portB",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "D6",
@@ -360,7 +377,8 @@
    "group": "portB",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U1",
@@ -382,7 +400,8 @@
     "N": "port 2 CC1/CC2, HRESET"
    },
    "edge": null,
-   "note": "rot -90: port 1 CC faces Mac A (west), port 2 CC faces Mac B (east), VBUS sense faces the connectors (north), I2C/SPI/HPD face the MCU (south)"
+   "note": "rot -90: port 1 CC faces Mac A (west), port 2 CC faces Mac B (east), VBUS sense faces the connectors (north), I2C/SPI/HPD face the MCU (south)",
+   "ov": 1.0
   },
   {
    "ref": "U2",
@@ -399,7 +418,8 @@
    "group": "pd",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U8",
@@ -421,7 +441,8 @@
     "N": "port A"
    },
    "edge": null,
-   "note": "rot 180: port B faces Mac B mux (west), port A faces south (Mac A lanes arrive from below), port C faces east toward the DP connector, AUX/HPD faces north"
+   "note": "rot 180: port B faces Mac B mux (west), port A faces south (Mac A lanes arrive from below), port C faces east toward the DP connector, AUX/HPD faces north",
+   "ov": 1.0
   },
   {
    "ref": "R1",
@@ -432,13 +453,14 @@
    "w": 5.0,
    "d": 3.0,
    "x": 78,
-   "y": 54.5,
+   "y": 52.0,
    "rot": 0,
    "h": 0.6,
    "group": "video",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U9",
@@ -449,13 +471,14 @@
    "w": 4.0,
    "d": 3.0,
    "x": 89.5,
-   "y": 54.5,
+   "y": 52.0,
    "rot": 0,
    "h": 1.2,
    "group": "video",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U10",
@@ -475,7 +498,8 @@
     "S": "to hub"
    },
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U11",
@@ -495,7 +519,8 @@
     "S": "downstream"
    },
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "Y2",
@@ -512,7 +537,8 @@
    "group": "usb",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U12",
@@ -529,7 +555,8 @@
    "group": "usb",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U13",
@@ -546,7 +573,8 @@
    "group": "usb",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U14",
@@ -563,7 +591,8 @@
    "group": "mcu",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U15",
@@ -580,7 +609,8 @@
    "group": "mcu",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "Y1",
@@ -597,7 +627,8 @@
    "group": "mcu",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "TP1",
@@ -614,7 +645,8 @@
    "group": "mcu",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "TP2",
@@ -631,7 +663,8 @@
    "group": "mcu",
    "sides": {},
    "edge": null,
-   "note": "not populated on boards that go into the case"
+   "note": "not populated on boards that go into the case",
+   "ov": 1.0
   },
   {
    "ref": "F1",
@@ -648,7 +681,8 @@
    "group": "power",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "D9",
@@ -665,7 +699,8 @@
    "group": "power",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U16",
@@ -682,7 +717,8 @@
    "group": "power",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "U17",
@@ -699,7 +735,8 @@
    "group": "power",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   },
   {
    "ref": "L1",
@@ -716,7 +753,8 @@
    "group": "power",
    "sides": {},
    "edge": null,
-   "note": ""
+   "note": "",
+   "ov": 1.0
   }
  ],
  "buses": [
@@ -901,7 +939,7 @@
     ],
     [
      76.0,
-     54.5
+     52.0
     ],
     [
      76.0,
@@ -1068,7 +1106,7 @@
    "pts": [
     [
      78.0,
-     54.5
+     52.0
     ],
     [
      60.0,
@@ -1363,7 +1401,7 @@
     ],
     [
      89.5,
-     54.5
+     52.0
     ]
    ],
    "desc": "buck -> TPS65988 VIN_3V3, TMUX x2, HD3SS215, hub, RP2040, DP_PWR switch (inner plane)",
@@ -1409,37 +1447,37 @@
    [
     "PASS",
     "J4 on board / at its edge",
-    "bbox x 70.50..89.50, y 58.00..71.00"
+    "bbox x 71.55..88.45, y 56.14..71.02"
    ],
    [
     "PASS",
     "J5 on board / at its edge",
-    "bbox x 57.45..70.55, y -1.00..13.00"
+    "bbox x 56.85..71.15, y -1.00..13.20"
    ],
    [
     "PASS",
     "J6 on board / at its edge",
-    "bbox x 77.45..90.55, y -1.00..13.00"
+    "bbox x 76.85..91.15, y -1.00..13.20"
    ],
    [
     "PASS",
     "SW1 on board / at its edge",
-    "bbox x 19.00..25.00, y 0.00..3.50"
+    "bbox x 19.75..24.25, y -0.24..3.16"
    ],
    [
     "PASS",
     "SW2 on board / at its edge",
-    "bbox x 41.00..47.00, y 0.00..3.50"
+    "bbox x 41.75..46.25, y -0.24..3.16"
    ],
    [
     "PASS",
     "D1 on board / at its edge",
-    "bbox x 13.00..15.00, y 0.00..1.00"
+    "bbox x 13.20..14.80, y 0.20..1.35"
    ],
    [
     "PASS",
     "D2 on board / at its edge",
-    "bbox x 35.00..37.00, y 0.00..1.00"
+    "bbox x 35.20..36.80, y 0.20..1.35"
    ],
    [
     "PASS",
@@ -1499,12 +1537,12 @@
    [
     "PASS",
     "R1 on board / at its edge",
-    "bbox x 75.50..80.50, y 53.00..56.00"
+    "bbox x 75.50..80.50, y 50.50..53.50"
    ],
    [
     "PASS",
     "U9 on board / at its edge",
-    "bbox x 87.50..91.50, y 53.00..56.00"
+    "bbox x 87.50..91.50, y 50.50..53.50"
    ],
    [
     "PASS",
@@ -1594,57 +1632,57 @@
    [
     "PASS",
     "J6 clear of hole keep-out (96,4)",
-    "+1.95 mm"
+    "+1.35 mm"
    ],
    [
     "PASS",
-    "J1 height <= 5.7 mm",
+    "J1 height <= 6.65 mm",
     "3.26 mm"
    ],
    [
     "PASS",
-    "J2 height <= 5.7 mm",
+    "J2 height <= 6.65 mm",
     "3.16 mm"
    ],
    [
     "PASS",
-    "J3 height <= 5.7 mm",
+    "J3 height <= 6.65 mm",
     "3.16 mm"
    ],
    [
     "PASS",
-    "J4 height <= 5.7 mm",
-    "5.6 mm"
+    "J4 height <= 6.65 mm",
+    "6.65 mm"
    ],
    [
     "PASS",
-    "J5 height <= 5.7 mm",
+    "J5 height <= 6.65 mm",
     "5.7 mm"
    ],
    [
     "PASS",
-    "J6 height <= 5.7 mm",
+    "J6 height <= 6.65 mm",
     "5.7 mm"
    ],
    [
     "PASS",
-    "SW1 height <= 5.7 mm",
-    "3.5 mm"
+    "SW1 height <= 6.65 mm",
+    "3.35 mm"
    ],
    [
     "PASS",
-    "SW2 height <= 5.7 mm",
-    "3.5 mm"
+    "SW2 height <= 6.65 mm",
+    "3.35 mm"
    ],
    [
     "PASS",
-    "D1 height <= 5.7 mm",
-    "0.8 mm"
+    "D1 height <= 6.65 mm",
+    "0.55 mm"
    ],
    [
     "PASS",
-    "D2 height <= 5.7 mm",
-    "0.8 mm"
+    "D2 height <= 6.65 mm",
+    "0.55 mm"
    ],
    [
     "PASS",
@@ -1809,12 +1847,12 @@
    [
     "PASS",
     "J5 matches case model (USB-A kbd)",
-    "floorplan x=64 case x=64, body w 13.1/13.1, h 5.7/5.7, overhang 1.0/1.0"
+    "floorplan x=64 case x=64, body w 14.3/14.3, h 5.7/5.7, overhang 1.0/1.0"
    ],
    [
     "PASS",
     "J6 matches case model (USB-A mouse)",
-    "floorplan x=84 case x=84, body w 13.1/13.1, h 5.7/5.7, overhang 1.0/1.0"
+    "floorplan x=84 case x=84, body w 14.3/14.3, h 5.7/5.7, overhang 1.0/1.0"
    ],
    [
     "PASS",
@@ -1834,7 +1872,7 @@
    [
     "PASS",
     "J4 matches case model (DisplayPort)",
-    "floorplan x=80 case x=80, body w 19.0/19.0, h 5.6/5.6, overhang 1.0/1.0"
+    "floorplan x=80 case x=80, body w 16.9/16.9, h 6.65/6.65, overhang 1.02/1.02"
    ],
    [
     "PASS",

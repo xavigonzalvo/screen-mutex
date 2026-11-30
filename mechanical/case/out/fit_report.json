@@ -2,7 +2,7 @@
  "outer_mm": [
   105.5,
   75.0,
-  15.8
+  16.75
  ],
  "z_levels": {
   "bottom": -7.1,
@@ -10,8 +10,8 @@
   "pcb_bottom": -1.6,
   "pcb_top": 0.0,
   "split": 1.2,
-  "ceiling": 6.7,
-  "top": 8.7
+  "ceiling": 7.65,
+  "top": 9.65
  },
  "screw": "4x M3x8 DIN912 socket head + 4x M3 brass insert (JLC3DP service)",
  "feet": "4x 10 mm self-adhesive rubber feet (cover the screws)",
@@ -81,7 +81,7 @@
   {
    "check": "Button A: retained by flange (cannot fall out)",
    "ok": true,
-   "detail": "forward-shift overlap 4.808 mm3"
+   "detail": "forward-shift overlap 4.772 mm3"
   },
   {
    "check": "Button B: cap/pipe clear of case (free fit)",
@@ -91,7 +91,7 @@
   {
    "check": "Button B: retained by flange (cannot fall out)",
    "ok": true,
-   "detail": "forward-shift overlap 4.808 mm3"
+   "detail": "forward-shift overlap 4.772 mm3"
   },
   {
    "check": "LED A: cap/pipe clear of case (free fit)",
@@ -101,7 +101,7 @@
   {
    "check": "LED A: retained by flange (cannot fall out)",
    "ok": true,
-   "detail": "forward-shift overlap 1.270 mm3"
+   "detail": "forward-shift overlap 1.317 mm3"
   },
   {
    "check": "LED B: cap/pipe clear of case (free fit)",
@@ -111,37 +111,37 @@
   {
    "check": "LED B: retained by flange (cannot fall out)",
    "ok": true,
-   "detail": "forward-shift overlap 1.270 mm3"
+   "detail": "forward-shift overlap 1.317 mm3"
   },
   {
    "check": "LED A: split line z=1.2 runs through its opening",
    "ok": true,
-   "detail": "opening z -2.00..2.80"
+   "detail": "opening z -2.12..2.67"
   },
   {
    "check": "Button A: split line z=1.2 runs through its opening",
    "ok": true,
-   "detail": "opening z -3.05..6.55"
+   "detail": "opening z -3.10..6.50"
   },
   {
    "check": "LED B: split line z=1.2 runs through its opening",
    "ok": true,
-   "detail": "opening z -2.00..2.80"
+   "detail": "opening z -2.12..2.67"
   },
   {
    "check": "Button B: split line z=1.2 runs through its opening",
    "ok": true,
-   "detail": "opening z -3.05..6.55"
+   "detail": "opening z -3.10..6.50"
   },
   {
    "check": "USB-A kbd: cutout clears body by >= 0.5 mm",
    "ok": true,
-   "detail": "side 1.45, below 1.40, above 1.40 mm"
+   "detail": "side 0.85, below 1.40, above 1.40 mm"
   },
   {
    "check": "USB-A kbd: top web above cutout >= 1.0 mm",
    "ok": true,
-   "detail": "1.60 mm"
+   "detail": "2.55 mm"
   },
   {
    "check": "USB-A kbd: connector face recess from outer surface <= 2.0 mm",
@@ -156,12 +156,12 @@
   {
    "check": "USB-A mouse: cutout clears body by >= 0.5 mm",
    "ok": true,
-   "detail": "side 1.45, below 1.40, above 1.40 mm"
+   "detail": "side 0.85, below 1.40, above 1.40 mm"
   },
   {
    "check": "USB-A mouse: top web above cutout >= 1.0 mm",
    "ok": true,
-   "detail": "1.60 mm"
+   "detail": "2.55 mm"
   },
   {
    "check": "USB-A mouse: connector face recess from outer surface <= 2.0 mm",
@@ -181,7 +181,7 @@
   {
    "check": "USB-C power/service: top web above cutout >= 1.0 mm",
    "ok": true,
-   "detail": "3.57 mm"
+   "detail": "4.52 mm"
   },
   {
    "check": "USB-C power/service: connector face recess from outer surface <= 2.0 mm",
@@ -201,7 +201,7 @@
   {
    "check": "USB-C Mac A: top web above cutout >= 1.0 mm",
    "ok": true,
-   "detail": "3.62 mm"
+   "detail": "4.57 mm"
   },
   {
    "check": "USB-C Mac A: connector face recess from outer surface <= 2.0 mm",
@@ -221,7 +221,7 @@
   {
    "check": "USB-C Mac B: top web above cutout >= 1.0 mm",
    "ok": true,
-   "detail": "3.62 mm"
+   "detail": "4.57 mm"
   },
   {
    "check": "USB-C Mac B: connector face recess from outer surface <= 2.0 mm",
@@ -236,22 +236,22 @@
   {
    "check": "DisplayPort: cutout clears body by >= 0.5 mm",
    "ok": true,
-   "detail": "side 1.25, below 1.95, above 1.95 mm"
+   "detail": "side 2.30, below 1.42, above 1.42 mm"
   },
   {
    "check": "DisplayPort: top web above cutout >= 1.0 mm",
    "ok": true,
-   "detail": "1.15 mm"
+   "detail": "1.58 mm"
   },
   {
    "check": "DisplayPort: connector face recess from outer surface <= 2.0 mm",
    "ok": true,
-   "detail": "1.50 mm"
+   "detail": "1.48 mm"
   },
   {
    "check": "DisplayPort: split line z=1.2 runs through its opening",
    "ok": true,
-   "detail": "opening z -1.95..7.55"
+   "detail": "opening z -1.42..8.07"
   },
   {
    "check": "front: web LED A | Button A >= 2.0 mm",
@@ -306,7 +306,7 @@
   {
    "check": "USB-A mouse: clear of hole keep-out at (96.0,4.0)",
    "ok": true,
-   "detail": "1.95 mm margin"
+   "detail": "1.35 mm margin"
   },
   {
    "check": "tallest part below roof",
@@ -316,12 +316,12 @@
   {
    "check": "button: cap-to-actuator gap 0.15-0.35 mm",
    "ok": true,
-   "detail": "0.25 mm"
+   "detail": "0.26 mm"
   },
   {
    "check": "button: cap still proud when fully pressed",
    "ok": true,
-   "detail": "0.70 mm proud at bottom of travel"
+   "detail": "0.74 mm proud at bottom of travel"
   },
   {
    "check": "button: radial clearance shank/hole 0.25-0.4 mm (SLA cap in MJF wall)",
@@ -331,7 +331,7 @@
   {
    "check": "LED: pipe back face 0.05-1.0 mm in front of LED",
    "ok": true,
-   "detail": "0.60 mm"
+   "detail": "0.80 mm"
   },
   {
    "check": "screw: full insert engagement",
@@ -374,7 +374,7 @@
   "gap_side": 0.75,
   "gap_fr": 0.5,
   "standoff": 3.5,
-  "max_part_h": 5.7,
+  "max_part_h": 6.65,
   "top_clear": 1.0,
   "split_z": 1.2,
   "cut_clear": 0.5,
@@ -395,23 +395,25 @@
   "cap_shank_d": 6.0,
   "cap_proud": 1.2,
   "cap_flange_d": 9.0,
-  "cap_flange_t": 0.75,
+  "cap_flange_t": 1.0,
   "btn_pocket_d": 9.6,
   "btn_pocket_h": 1.0,
-  "act_axis_z": 1.75,
-  "act_tip_overhang": 0.5,
-  "sw_travel": 0.25,
+  "act_axis_z": 1.7,
+  "act_tip_overhang": 0.24,
+  "sw_travel": 0.2,
+  "act_len": 0.84,
   "sw_body": [
-   6.0,
-   3.5,
-   3.5
+   4.5,
+   2.56,
+   3.35
   ],
-  "led_axis_z": 0.4,
+  "led_axis_z": 0.275,
   "led_body": [
-   2.0,
-   1.0,
-   0.8
+   1.6,
+   1.15,
+   0.55
   ],
+  "led_face_y": 0.2,
   "pipe_d": 3.0,
   "pipe_hole_d": 3.3,
   "pipe_flange_d": 4.4,
@@ -450,8 +452,8 @@
    "x": 64,
    "kind": "conn",
    "body": [
-    13.1,
-    14.0,
+    14.3,
+    14.2,
     5.7
    ],
    "zc": 2.85,
@@ -468,8 +470,8 @@
    "x": 84,
    "kind": "conn",
    "body": [
-    13.1,
-    14.0,
+    14.3,
+    14.2,
     5.7
    ],
    "zc": 2.85,
@@ -540,12 +542,12 @@
    "x": 80,
    "kind": "conn",
    "body": [
-    19.0,
-    13.0,
-    5.6
+    16.9,
+    14.88,
+    6.65
    ],
-   "zc": 2.8,
-   "overhang": 1.0,
+   "zc": 3.325,
+   "overhang": 1.02,
    "cut": [
     21.5,
     9.5,

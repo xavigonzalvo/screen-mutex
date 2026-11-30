@@ -308,11 +308,11 @@ def mcu():
     for a, b in (("MCU_MUXA_FLIP", "MACA_MUX_FLIP"), ("MCU_MUXA_DP", "MACA_MUX_DP"),
                  ("MCU_MUXB_FLIP", "MACB_MUX_FLIP"), ("MCU_MUXB_DP", "MACB_MUX_DP")):
         res("0R", a, b, blk, f"{a} -> {b} (bring-up alternative, DNP)", dnp=True)
-    # UI: buttons to GND with pull-ups, LEDs driven high through 1k
+    # UI: buttons to GND with pull-ups, LEDs driven high through 220R (yellow LED Vf ~1.9 V at 5 mA from a 3.3 V GPIO, L2 round 1)
     for sw, led, x in (("SW1", "D1", "A"), ("SW2", "D2", "B")):
         two("SW2", "Tact RA", f"BTN_{x}_N", G, blk, f"button {x}", ref=sw)
         res("10k", f"BTN_{x}_N", V3, blk, f"button {x} pull-up")
-        res("1k", f"LED_{x}_DRV", f"LED_{x}_A", blk, f"LED {x} series")
+        res("220R", f"LED_{x}_DRV", f"LED_{x}_A", blk, f"LED {x} series (220R: ~6 mA at Vf 1.9 V)")
         part(led, "LED", "LED", {"A": f"LED_{x}_A", "K": G}, blk, f"LED {x} (lit = Mac {x} active)")
     # debug header, footprint only (not populated on boards that go into the case)
     part("J7", "HDR8", "HDR8 DNP", {"1": G, "2": V3, "3": "PD_SDA", "4": "PD_SCL", "5": "PD_IRQ_N",

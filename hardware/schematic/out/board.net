@@ -2,7 +2,7 @@
   (version "D")
   (design
     (source "board.py")
-    (date "11/28/2026 06:54 AM")
+    (date "11/29/2026 07:26 PM")
     (tool "SKiDL (3.0.0)")
     (sheet
       (number 1)
@@ -67,7 +67,7 @@
         (field
           (name "SKiDL Tag") "C101")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -103,7 +103,7 @@
         (field
           (name "SKiDL Tag") "C102")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -139,7 +139,7 @@
         (field
           (name "SKiDL Tag") "C103")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -175,7 +175,7 @@
         (field
           (name "SKiDL Tag") "C104")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -211,7 +211,7 @@
         (field
           (name "SKiDL Tag") "C105")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -247,7 +247,7 @@
         (field
           (name "SKiDL Tag") "C106")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -283,7 +283,7 @@
         (field
           (name "SKiDL Tag") "C107")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -319,7 +319,7 @@
         (field
           (name "SKiDL Tag") "C108")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -355,7 +355,7 @@
         (field
           (name "SKiDL Tag") "C109")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -391,7 +391,7 @@
         (field
           (name "SKiDL Tag") "C110")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -427,7 +427,7 @@
         (field
           (name "SKiDL Tag") "C111")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -463,7 +463,7 @@
         (field
           (name "SKiDL Tag") "C112")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -499,7 +499,7 @@
         (field
           (name "SKiDL Tag") "C113")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -535,7 +535,7 @@
         (field
           (name "SKiDL Tag") "C114")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -571,7 +571,7 @@
         (field
           (name "SKiDL Tag") "C115")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -607,7 +607,7 @@
         (field
           (name "SKiDL Tag") "C116")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -643,7 +643,7 @@
         (field
           (name "SKiDL Tag") "C117")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -679,7 +679,7 @@
         (field
           (name "SKiDL Tag") "C118")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -715,7 +715,7 @@
         (field
           (name "SKiDL Tag") "C119")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -751,7 +751,7 @@
         (field
           (name "SKiDL Tag") "C120")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -787,7 +787,7 @@
         (field
           (name "SKiDL Tag") "C121")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -823,7 +823,7 @@
         (field
           (name "SKiDL Tag") "C122")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -859,7 +859,7 @@
         (field
           (name "SKiDL Tag") "C123")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -895,7 +895,7 @@
         (field
           (name "SKiDL Tag") "C124")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -931,7 +931,7 @@
         (field
           (name "SKiDL Tag") "C125")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -967,7 +967,7 @@
         (field
           (name "SKiDL Tag") "C126")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1003,7 +1003,7 @@
         (field
           (name "SKiDL Tag") "C127")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1039,7 +1039,7 @@
         (field
           (name "SKiDL Tag") "C128")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1075,7 +1075,7 @@
         (field
           (name "SKiDL Tag") "C129")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1111,7 +1111,7 @@
         (field
           (name "SKiDL Tag") "C130")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1147,7 +1147,7 @@
         (field
           (name "SKiDL Tag") "C131")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1183,7 +1183,7 @@
         (field
           (name "SKiDL Tag") "C132")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1219,7 +1219,7 @@
         (field
           (name "SKiDL Tag") "C133")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1255,7 +1255,7 @@
         (field
           (name "SKiDL Tag") "C134")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1291,7 +1291,7 @@
         (field
           (name "SKiDL Tag") "C135")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1327,7 +1327,7 @@
         (field
           (name "SKiDL Tag") "C136")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1363,7 +1363,7 @@
         (field
           (name "SKiDL Tag") "C137")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1399,7 +1399,7 @@
         (field
           (name "SKiDL Tag") "C138")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1435,7 +1435,7 @@
         (field
           (name "SKiDL Tag") "C139")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1471,7 +1471,7 @@
         (field
           (name "SKiDL Tag") "C140")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1507,7 +1507,7 @@
         (field
           (name "SKiDL Tag") "C141")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1543,7 +1543,7 @@
         (field
           (name "SKiDL Tag") "C142")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1579,7 +1579,7 @@
         (field
           (name "SKiDL Tag") "C143")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1615,7 +1615,7 @@
         (field
           (name "SKiDL Tag") "C144")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1651,7 +1651,7 @@
         (field
           (name "SKiDL Tag") "C145")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1687,7 +1687,7 @@
         (field
           (name "SKiDL Tag") "C146")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1723,7 +1723,7 @@
         (field
           (name "SKiDL Tag") "C147")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1759,7 +1759,7 @@
         (field
           (name "SKiDL Tag") "C148")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1795,7 +1795,7 @@
         (field
           (name "SKiDL Tag") "C149")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1831,7 +1831,7 @@
         (field
           (name "SKiDL Tag") "C150")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1867,7 +1867,7 @@
         (field
           (name "SKiDL Tag") "C151")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1903,7 +1903,7 @@
         (field
           (name "SKiDL Tag") "C152")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1939,7 +1939,7 @@
         (field
           (name "SKiDL Tag") "C153")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -1975,7 +1975,7 @@
         (field
           (name "SKiDL Tag") "C154")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2011,7 +2011,7 @@
         (field
           (name "SKiDL Tag") "C155")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2047,7 +2047,7 @@
         (field
           (name "SKiDL Tag") "C156")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2083,7 +2083,7 @@
         (field
           (name "SKiDL Tag") "C157")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2119,7 +2119,7 @@
         (field
           (name "SKiDL Tag") "C158")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2155,7 +2155,7 @@
         (field
           (name "SKiDL Tag") "C159")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2191,7 +2191,7 @@
         (field
           (name "SKiDL Tag") "C160")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2227,7 +2227,7 @@
         (field
           (name "SKiDL Tag") "C161")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2263,7 +2263,7 @@
         (field
           (name "SKiDL Tag") "C162")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2299,7 +2299,7 @@
         (field
           (name "SKiDL Tag") "C163")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2335,7 +2335,7 @@
         (field
           (name "SKiDL Tag") "C164")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2371,7 +2371,7 @@
         (field
           (name "SKiDL Tag") "C165")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2407,7 +2407,7 @@
         (field
           (name "SKiDL Tag") "C166")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2443,7 +2443,7 @@
         (field
           (name "SKiDL Tag") "C167")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2479,7 +2479,7 @@
         (field
           (name "SKiDL Tag") "C168")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2515,7 +2515,7 @@
         (field
           (name "SKiDL Tag") "C169")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2551,7 +2551,7 @@
         (field
           (name "SKiDL Tag") "C170")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2587,7 +2587,7 @@
         (field
           (name "SKiDL Tag") "C171")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2623,7 +2623,7 @@
         (field
           (name "SKiDL Tag") "C172")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2659,7 +2659,7 @@
         (field
           (name "SKiDL Tag") "C173")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2695,7 +2695,7 @@
         (field
           (name "SKiDL Tag") "C174")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2731,7 +2731,7 @@
         (field
           (name "SKiDL Tag") "C175")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2767,7 +2767,7 @@
         (field
           (name "SKiDL Tag") "C176")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2803,7 +2803,7 @@
         (field
           (name "SKiDL Tag") "C177")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2839,7 +2839,7 @@
         (field
           (name "SKiDL Tag") "C178")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "C"))
@@ -2852,28 +2852,28 @@
       (ref "D1")
       (value "LED")
       (description "")
-      (footprint "LED_SMD:LED_0603_1608Metric_TBD_sideview")
+      (footprint "board:LED_ROHM_SML-A12_SideView_1.6x1.15mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C47126704")
         (field
-          (name "MPN") "side-view LED, white")
+          (name "MPN") "ROHM SML-A12WTT86 side-view yellow 590 nm, Vf 2.0 V")
         (field
           (name "Block") "mcu")
         (field
           (name "Role") "LED A (lit = Mac A active)")
         (field
-          (name "pinout_source") "pad 1 = cathode, pad 2 = anode; side-view LED part TBD (VERIFY when chosen)")
+          (name "pinout_source") "ROHM SML-A1x data sheet Rev.013 p.1 cathode index / JLC EasyEDA pin 1: pad 1 = cathode, pad 2 = anode")
         (field
           (name "Description"))
         (field
-          (name "Footprint") "LED_SMD:LED_0603_1608Metric_TBD_sideview")
+          (name "Footprint") "board:LED_ROHM_SML-A12_SideView_1.6x1.15mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "D1")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "LED"))
@@ -2886,28 +2886,28 @@
       (ref "D2")
       (value "LED")
       (description "")
-      (footprint "LED_SMD:LED_0603_1608Metric_TBD_sideview")
+      (footprint "board:LED_ROHM_SML-A12_SideView_1.6x1.15mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C47126704")
         (field
-          (name "MPN") "side-view LED, white")
+          (name "MPN") "ROHM SML-A12WTT86 side-view yellow 590 nm, Vf 2.0 V")
         (field
           (name "Block") "mcu")
         (field
           (name "Role") "LED B (lit = Mac B active)")
         (field
-          (name "pinout_source") "pad 1 = cathode, pad 2 = anode; side-view LED part TBD (VERIFY when chosen)")
+          (name "pinout_source") "ROHM SML-A1x data sheet Rev.013 p.1 cathode index / JLC EasyEDA pin 1: pad 1 = cathode, pad 2 = anode")
         (field
           (name "Description"))
         (field
-          (name "Footprint") "LED_SMD:LED_0603_1608Metric_TBD_sideview")
+          (name "Footprint") "board:LED_ROHM_SML-A12_SideView_1.6x1.15mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "D2")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "LED"))
@@ -2920,10 +2920,10 @@
       (ref "D3")
       (value "TPD4E05U06")
       (description "")
-      (footprint "Package_SON:USON-10_2.5x1.0mm_P0.5mm")
+      (footprint "board:TI_DQA0010A_USON-10_1x2.5mm_P0.5mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C138714")
         (field
           (name "MPN") "TPD4E05U06DQAR")
         (field
@@ -2933,17 +2933,17 @@
         (field
           (name "place_near") "J2")
         (field
-          (name "pinout_source") "TI TPD4E05U06 DQA (USON-10) flow-through pin-out: 1/2/4/5 IO, 3/8 GND, 6/7/9/10 NC (VERIFY)")
+          (name "pinout_source") "TI SLVSBO7O Table 4-2 TPD4E05U06 DQA: 1/2/4/5 IO, 3/8 GND, 6/7/9/10 NC (L1 verifier: confirmed)")
         (field
           (name "Description"))
         (field
-          (name "Footprint") "Package_SON:USON-10_2.5x1.0mm_P0.5mm")
+          (name "Footprint") "board:TI_DQA0010A_USON-10_1x2.5mm_P0.5mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "D3")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TPD4E05U06"))
@@ -2956,10 +2956,10 @@
       (ref "D4")
       (value "TPD4E05U06")
       (description "")
-      (footprint "Package_SON:USON-10_2.5x1.0mm_P0.5mm")
+      (footprint "board:TI_DQA0010A_USON-10_1x2.5mm_P0.5mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C138714")
         (field
           (name "MPN") "TPD4E05U06DQAR")
         (field
@@ -2969,17 +2969,17 @@
         (field
           (name "place_near") "J2")
         (field
-          (name "pinout_source") "TI TPD4E05U06 DQA (USON-10) flow-through pin-out: 1/2/4/5 IO, 3/8 GND, 6/7/9/10 NC (VERIFY)")
+          (name "pinout_source") "TI SLVSBO7O Table 4-2 TPD4E05U06 DQA: 1/2/4/5 IO, 3/8 GND, 6/7/9/10 NC (L1 verifier: confirmed)")
         (field
           (name "Description"))
         (field
-          (name "Footprint") "Package_SON:USON-10_2.5x1.0mm_P0.5mm")
+          (name "Footprint") "board:TI_DQA0010A_USON-10_1x2.5mm_P0.5mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "D4")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TPD4E05U06"))
@@ -2992,10 +2992,10 @@
       (ref "D5")
       (value "TPD4E05U06")
       (description "")
-      (footprint "Package_SON:USON-10_2.5x1.0mm_P0.5mm")
+      (footprint "board:TI_DQA0010A_USON-10_1x2.5mm_P0.5mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C138714")
         (field
           (name "MPN") "TPD4E05U06DQAR")
         (field
@@ -3005,17 +3005,17 @@
         (field
           (name "place_near") "J3")
         (field
-          (name "pinout_source") "TI TPD4E05U06 DQA (USON-10) flow-through pin-out: 1/2/4/5 IO, 3/8 GND, 6/7/9/10 NC (VERIFY)")
+          (name "pinout_source") "TI SLVSBO7O Table 4-2 TPD4E05U06 DQA: 1/2/4/5 IO, 3/8 GND, 6/7/9/10 NC (L1 verifier: confirmed)")
         (field
           (name "Description"))
         (field
-          (name "Footprint") "Package_SON:USON-10_2.5x1.0mm_P0.5mm")
+          (name "Footprint") "board:TI_DQA0010A_USON-10_1x2.5mm_P0.5mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "D5")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TPD4E05U06"))
@@ -3028,10 +3028,10 @@
       (ref "D6")
       (value "TPD4E05U06")
       (description "")
-      (footprint "Package_SON:USON-10_2.5x1.0mm_P0.5mm")
+      (footprint "board:TI_DQA0010A_USON-10_1x2.5mm_P0.5mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C138714")
         (field
           (name "MPN") "TPD4E05U06DQAR")
         (field
@@ -3041,17 +3041,17 @@
         (field
           (name "place_near") "J3")
         (field
-          (name "pinout_source") "TI TPD4E05U06 DQA (USON-10) flow-through pin-out: 1/2/4/5 IO, 3/8 GND, 6/7/9/10 NC (VERIFY)")
+          (name "pinout_source") "TI SLVSBO7O Table 4-2 TPD4E05U06 DQA: 1/2/4/5 IO, 3/8 GND, 6/7/9/10 NC (L1 verifier: confirmed)")
         (field
           (name "Description"))
         (field
-          (name "Footprint") "Package_SON:USON-10_2.5x1.0mm_P0.5mm")
+          (name "Footprint") "board:TI_DQA0010A_USON-10_1x2.5mm_P0.5mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "D6")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TPD4E05U06"))
@@ -3085,7 +3085,7 @@
         (field
           (name "SKiDL Tag") "D9")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "D"))
@@ -3119,7 +3119,7 @@
         (field
           (name "SKiDL Tag") "F1")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "F"))
@@ -3153,7 +3153,7 @@
         (field
           (name "SKiDL Tag") "J1")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "USBC16"))
@@ -3177,7 +3177,7 @@
         (field
           (name "Role") "USB-C from Mac A: DP Alt Mode pin C + USB 2.0")
         (field
-          (name "pinout_source") "USB Type-C receptacle 24-pin, USB-IF Type-C spec Table 3-4 receptacle pin-out (A2/A3 TX1, B11/B10 RX1, B2/B3 TX2, A11/A10 RX2, A5/B5 CC, A6/B6 D+, A7/B7 D-, A8/B8 SBU, A4/A9/B4/B9 VBUS, A1/A12/B1/B12 GND); shell pads named SH. Part TBD (Q4: top-mount SMT + THT shell legs)")
+          (name "pinout_source") "USB Type-C receptacle 24-pin, USB-IF Type-C spec Table 3-4 receptacle pin-out (A2/A3 TX1, B11/B10 RX1, B2/B3 TX2, A11/A10 RX2, A5/B5 CC, A6/B6 D+, A7/B7 D-, A8/B8 SBU, A4/A9/B4/B9 VBUS, A1/A12/B1/B12 GND); shell pads named SH. Part: SHOU HAN TYPE-C 24P QT (C2681555), footprint from its datasheet p6")
         (field
           (name "Description"))
         (field
@@ -3187,7 +3187,7 @@
         (field
           (name "SKiDL Tag") "J2")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "USBC24"))
@@ -3211,7 +3211,7 @@
         (field
           (name "Role") "USB-C from Mac B: DP Alt Mode pin C + USB 2.0")
         (field
-          (name "pinout_source") "USB Type-C receptacle 24-pin, USB-IF Type-C spec Table 3-4 receptacle pin-out (A2/A3 TX1, B11/B10 RX1, B2/B3 TX2, A11/A10 RX2, A5/B5 CC, A6/B6 D+, A7/B7 D-, A8/B8 SBU, A4/A9/B4/B9 VBUS, A1/A12/B1/B12 GND); shell pads named SH. Part TBD (Q4: top-mount SMT + THT shell legs)")
+          (name "pinout_source") "USB Type-C receptacle 24-pin, USB-IF Type-C spec Table 3-4 receptacle pin-out (A2/A3 TX1, B11/B10 RX1, B2/B3 TX2, A11/A10 RX2, A5/B5 CC, A6/B6 D+, A7/B7 D-, A8/B8 SBU, A4/A9/B4/B9 VBUS, A1/A12/B1/B12 GND); shell pads named SH. Part: SHOU HAN TYPE-C 24P QT (C2681555), footprint from its datasheet p6")
         (field
           (name "Description"))
         (field
@@ -3221,7 +3221,7 @@
         (field
           (name "SKiDL Tag") "J3")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "USBC24"))
@@ -3255,7 +3255,7 @@
         (field
           (name "SKiDL Tag") "J4")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "DP20"))
@@ -3289,7 +3289,7 @@
         (field
           (name "SKiDL Tag") "J5")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "USBA"))
@@ -3323,7 +3323,7 @@
         (field
           (name "SKiDL Tag") "J6")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "USBA"))
@@ -3357,7 +3357,7 @@
         (field
           (name "SKiDL Tag") "J7")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "HDR8"))
@@ -3391,7 +3391,7 @@
         (field
           (name "SKiDL Tag") "L1")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "L"))
@@ -3427,7 +3427,7 @@
         (field
           (name "SKiDL Tag") "R101")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3463,7 +3463,7 @@
         (field
           (name "SKiDL Tag") "R102")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3499,7 +3499,7 @@
         (field
           (name "SKiDL Tag") "R103")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3535,7 +3535,7 @@
         (field
           (name "SKiDL Tag") "R104")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3571,7 +3571,7 @@
         (field
           (name "SKiDL Tag") "R105")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3607,7 +3607,7 @@
         (field
           (name "SKiDL Tag") "R106")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3643,7 +3643,7 @@
         (field
           (name "SKiDL Tag") "R107")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3677,7 +3677,7 @@
         (field
           (name "SKiDL Tag") "R108")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3711,7 +3711,7 @@
         (field
           (name "SKiDL Tag") "R109")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3747,7 +3747,7 @@
         (field
           (name "SKiDL Tag") "R110")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3783,7 +3783,7 @@
         (field
           (name "SKiDL Tag") "R111")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3819,7 +3819,7 @@
         (field
           (name "SKiDL Tag") "R112")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3855,7 +3855,7 @@
         (field
           (name "SKiDL Tag") "R113")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3891,7 +3891,7 @@
         (field
           (name "SKiDL Tag") "R114")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3927,7 +3927,7 @@
         (field
           (name "SKiDL Tag") "R115")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3963,7 +3963,7 @@
         (field
           (name "SKiDL Tag") "R116")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -3999,7 +3999,7 @@
         (field
           (name "SKiDL Tag") "R117")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4035,7 +4035,7 @@
         (field
           (name "SKiDL Tag") "R118")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4071,7 +4071,7 @@
         (field
           (name "SKiDL Tag") "R119")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4107,7 +4107,7 @@
         (field
           (name "SKiDL Tag") "R120")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4123,9 +4123,9 @@
       (footprint "Resistor_SMD:R_0402_1005Metric")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C25895")
         (field
-          (name "MPN") "44.2k 1% 0402")
+          (name "MPN") "0402WGF4422TCE")
         (field
           (name "Block") "pd")
         (field
@@ -4143,7 +4143,7 @@
         (field
           (name "SKiDL Tag") "R121")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4179,7 +4179,7 @@
         (field
           (name "SKiDL Tag") "R122")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4215,7 +4215,7 @@
         (field
           (name "SKiDL Tag") "R123")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4251,7 +4251,7 @@
         (field
           (name "SKiDL Tag") "R124")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4285,7 +4285,7 @@
         (field
           (name "SKiDL Tag") "R125")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4319,7 +4319,7 @@
         (field
           (name "SKiDL Tag") "R126")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4353,7 +4353,7 @@
         (field
           (name "SKiDL Tag") "R127")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4387,7 +4387,7 @@
         (field
           (name "SKiDL Tag") "R128")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4421,7 +4421,7 @@
         (field
           (name "SKiDL Tag") "R129")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4457,7 +4457,7 @@
         (field
           (name "SKiDL Tag") "R130")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4491,7 +4491,7 @@
         (field
           (name "SKiDL Tag") "R131")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4525,7 +4525,7 @@
         (field
           (name "SKiDL Tag") "R132")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4559,7 +4559,7 @@
         (field
           (name "SKiDL Tag") "R133")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4593,7 +4593,7 @@
         (field
           (name "SKiDL Tag") "R134")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4627,7 +4627,7 @@
         (field
           (name "SKiDL Tag") "R135")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4661,7 +4661,7 @@
         (field
           (name "SKiDL Tag") "R136")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4695,7 +4695,7 @@
         (field
           (name "SKiDL Tag") "R137")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4729,7 +4729,7 @@
         (field
           (name "SKiDL Tag") "R138")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4765,7 +4765,7 @@
         (field
           (name "SKiDL Tag") "R139")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4801,7 +4801,7 @@
         (field
           (name "SKiDL Tag") "R140")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4837,7 +4837,7 @@
         (field
           (name "SKiDL Tag") "R141")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4871,7 +4871,7 @@
         (field
           (name "SKiDL Tag") "R142")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4905,7 +4905,7 @@
         (field
           (name "SKiDL Tag") "R143")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4939,7 +4939,7 @@
         (field
           (name "SKiDL Tag") "R144")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -4973,7 +4973,7 @@
         (field
           (name "SKiDL Tag") "R145")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5009,7 +5009,7 @@
         (field
           (name "SKiDL Tag") "R146")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5045,7 +5045,7 @@
         (field
           (name "SKiDL Tag") "R147")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5081,7 +5081,7 @@
         (field
           (name "SKiDL Tag") "R148")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5117,7 +5117,7 @@
         (field
           (name "SKiDL Tag") "R149")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5153,7 +5153,7 @@
         (field
           (name "SKiDL Tag") "R150")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5189,7 +5189,7 @@
         (field
           (name "SKiDL Tag") "R151")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5225,7 +5225,7 @@
         (field
           (name "SKiDL Tag") "R152")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5261,7 +5261,7 @@
         (field
           (name "SKiDL Tag") "R153")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5297,7 +5297,7 @@
         (field
           (name "SKiDL Tag") "R154")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5333,7 +5333,7 @@
         (field
           (name "SKiDL Tag") "R155")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5369,7 +5369,7 @@
         (field
           (name "SKiDL Tag") "R156")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5405,7 +5405,7 @@
         (field
           (name "SKiDL Tag") "R157")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5441,7 +5441,7 @@
         (field
           (name "SKiDL Tag") "R158")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5475,7 +5475,7 @@
         (field
           (name "SKiDL Tag") "R159")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5509,7 +5509,7 @@
         (field
           (name "SKiDL Tag") "R160")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5545,7 +5545,7 @@
         (field
           (name "SKiDL Tag") "R161")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5579,7 +5579,7 @@
         (field
           (name "SKiDL Tag") "R162")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5613,7 +5613,7 @@
         (field
           (name "SKiDL Tag") "R163")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5647,7 +5647,7 @@
         (field
           (name "SKiDL Tag") "R164")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5681,7 +5681,7 @@
         (field
           (name "SKiDL Tag") "R165")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5715,7 +5715,7 @@
         (field
           (name "SKiDL Tag") "R166")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5749,7 +5749,7 @@
         (field
           (name "SKiDL Tag") "R167")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5783,7 +5783,7 @@
         (field
           (name "SKiDL Tag") "R168")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5817,7 +5817,7 @@
         (field
           (name "SKiDL Tag") "R169")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5853,7 +5853,7 @@
         (field
           (name "SKiDL Tag") "R170")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5889,7 +5889,7 @@
         (field
           (name "SKiDL Tag") "R171")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5925,7 +5925,7 @@
         (field
           (name "SKiDL Tag") "R172")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5961,7 +5961,7 @@
         (field
           (name "SKiDL Tag") "R173")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -5997,7 +5997,7 @@
         (field
           (name "SKiDL Tag") "R174")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6031,7 +6031,7 @@
         (field
           (name "SKiDL Tag") "R175")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6065,7 +6065,7 @@
         (field
           (name "SKiDL Tag") "R176")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6099,7 +6099,7 @@
         (field
           (name "SKiDL Tag") "R177")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6133,7 +6133,7 @@
         (field
           (name "SKiDL Tag") "R178")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6169,7 +6169,7 @@
         (field
           (name "SKiDL Tag") "R179")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6205,7 +6205,7 @@
         (field
           (name "SKiDL Tag") "R180")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6241,7 +6241,7 @@
         (field
           (name "SKiDL Tag") "R181")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6277,7 +6277,7 @@
         (field
           (name "SKiDL Tag") "R182")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6311,7 +6311,7 @@
         (field
           (name "SKiDL Tag") "R183")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6322,18 +6322,18 @@
       (tstamps "6b9dea9c-2a6c-5794-9aef-2ea2392e830a"))
     (comp
       (ref "R184")
-      (value "1k")
+      (value "220R")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
       (fields
         (field
-          (name "LCSC") "C11702")
+          (name "LCSC") "C25091")
         (field
-          (name "MPN") "0402WGF1001TCE")
+          (name "MPN") "0402WGF2200TCE")
         (field
           (name "Block") "mcu")
         (field
-          (name "Role") "LED A series")
+          (name "Role") "LED A series (220R: ~6 mA at Vf 1.9 V)")
         (field
           (name "pinout_source") "2-terminal")
         (field
@@ -6345,7 +6345,7 @@
         (field
           (name "SKiDL Tag") "R184")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6379,7 +6379,7 @@
         (field
           (name "SKiDL Tag") "R185")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6390,18 +6390,18 @@
       (tstamps "d790a0fa-dadc-5e79-b515-8c822bb43408"))
     (comp
       (ref "R186")
-      (value "1k")
+      (value "220R")
       (description "")
       (footprint "Resistor_SMD:R_0402_1005Metric")
       (fields
         (field
-          (name "LCSC") "C11702")
+          (name "LCSC") "C25091")
         (field
-          (name "MPN") "0402WGF1001TCE")
+          (name "MPN") "0402WGF2200TCE")
         (field
           (name "Block") "mcu")
         (field
-          (name "Role") "LED B series")
+          (name "Role") "LED B series (220R: ~6 mA at Vf 1.9 V)")
         (field
           (name "pinout_source") "2-terminal")
         (field
@@ -6413,7 +6413,7 @@
         (field
           (name "SKiDL Tag") "R186")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "R"))
@@ -6426,28 +6426,28 @@
       (ref "SW1")
       (value "Tact RA")
       (description "")
-      (footprint "board:SW_RightAngle_TBD")
+      (footprint "board:SW_ALPS_SKRTLAE010_SidePush")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C110293")
         (field
-          (name "MPN") "right-angle side-actuated tactile switch")
+          (name "MPN") "ALPS SKRTLAE010 side-push tact switch 4.5x3.4x3.3, actuator axis 1.7")
         (field
           (name "Block") "mcu")
         (field
           (name "Role") "button A")
         (field
-          (name "pinout_source") "2-terminal right-angle tactile switch, part TBD (VERIFY pad names when chosen)")
+          (name "pinout_source") "ALPS SKRT circuit diagram: switch between terminal 2 and the common terminals 1+3 (both pads numbered 1); bracket pads MP mechanical")
         (field
           (name "Description"))
         (field
-          (name "Footprint") "board:SW_RightAngle_TBD")
+          (name "Footprint") "board:SW_ALPS_SKRTLAE010_SidePush")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "SW1")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "SW2"))
@@ -6460,28 +6460,28 @@
       (ref "SW2")
       (value "Tact RA")
       (description "")
-      (footprint "board:SW_RightAngle_TBD")
+      (footprint "board:SW_ALPS_SKRTLAE010_SidePush")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C110293")
         (field
-          (name "MPN") "right-angle side-actuated tactile switch")
+          (name "MPN") "ALPS SKRTLAE010 side-push tact switch 4.5x3.4x3.3, actuator axis 1.7")
         (field
           (name "Block") "mcu")
         (field
           (name "Role") "button B")
         (field
-          (name "pinout_source") "2-terminal right-angle tactile switch, part TBD (VERIFY pad names when chosen)")
+          (name "pinout_source") "ALPS SKRT circuit diagram: switch between terminal 2 and the common terminals 1+3 (both pads numbered 1); bracket pads MP mechanical")
         (field
           (name "Description"))
         (field
-          (name "Footprint") "board:SW_RightAngle_TBD")
+          (name "Footprint") "board:SW_ALPS_SKRTLAE010_SidePush")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "SW2")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "SW2"))
@@ -6513,7 +6513,7 @@
         (field
           (name "SKiDL Tag") "TP101")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6545,7 +6545,7 @@
         (field
           (name "SKiDL Tag") "TP102")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6577,7 +6577,7 @@
         (field
           (name "SKiDL Tag") "TP103")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6609,7 +6609,7 @@
         (field
           (name "SKiDL Tag") "TP104")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6641,7 +6641,7 @@
         (field
           (name "SKiDL Tag") "TP105")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6673,7 +6673,7 @@
         (field
           (name "SKiDL Tag") "TP106")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6705,7 +6705,7 @@
         (field
           (name "SKiDL Tag") "TP107")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6737,7 +6737,7 @@
         (field
           (name "SKiDL Tag") "TP108")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6769,7 +6769,7 @@
         (field
           (name "SKiDL Tag") "TP109")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6801,7 +6801,7 @@
         (field
           (name "SKiDL Tag") "TP110")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6833,7 +6833,7 @@
         (field
           (name "SKiDL Tag") "TP111")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6865,7 +6865,7 @@
         (field
           (name "SKiDL Tag") "TP112")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6897,7 +6897,7 @@
         (field
           (name "SKiDL Tag") "TP113")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6929,7 +6929,7 @@
         (field
           (name "SKiDL Tag") "TP114")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6961,7 +6961,7 @@
         (field
           (name "SKiDL Tag") "TP115")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -6993,7 +6993,7 @@
         (field
           (name "SKiDL Tag") "TP116")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -7025,7 +7025,7 @@
         (field
           (name "SKiDL Tag") "TP117")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -7057,7 +7057,7 @@
         (field
           (name "SKiDL Tag") "TP118")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -7089,7 +7089,7 @@
         (field
           (name "SKiDL Tag") "TP119")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TP"))
@@ -7102,7 +7102,7 @@
       (ref "U1")
       (value "TPS65988DH")
       (description "")
-      (footprint "board:TI_RSH0056_VQFN-56_7x7mm_P0.4mm")
+      (footprint "board:TI_RSH0056E_VQFN-56_7x7mm_P0.4mm_3EP")
       (fields
         (field
           (name "LCSC") "C2156209")
@@ -7117,13 +7117,13 @@
         (field
           (name "Description"))
         (field
-          (name "Footprint") "board:TI_RSH0056_VQFN-56_7x7mm_P0.4mm")
+          (name "Footprint") "board:TI_RSH0056E_VQFN-56_7x7mm_P0.4mm_3EP")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "U1")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TPS65988"))
@@ -7157,7 +7157,7 @@
         (field
           (name "SKiDL Tag") "U10")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TS3USB221A"))
@@ -7191,7 +7191,7 @@
         (field
           (name "SKiDL Tag") "U11")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "USB2512B"))
@@ -7225,7 +7225,7 @@
         (field
           (name "SKiDL Tag") "U12")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "SY6280"))
@@ -7259,7 +7259,7 @@
         (field
           (name "SKiDL Tag") "U13")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "SY6280"))
@@ -7293,7 +7293,7 @@
         (field
           (name "SKiDL Tag") "U14")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "RP2040"))
@@ -7309,7 +7309,7 @@
       (footprint "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C2843335")
         (field
           (name "MPN") "W25Q16JVUXIQ")
         (field
@@ -7327,7 +7327,7 @@
         (field
           (name "SKiDL Tag") "U15")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "SPIFLASH8"))
@@ -7363,7 +7363,7 @@
         (field
           (name "SKiDL Tag") "U16")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "USBLC6"))
@@ -7397,7 +7397,7 @@
         (field
           (name "SKiDL Tag") "U17")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TLV62569"))
@@ -7433,7 +7433,7 @@
         (field
           (name "SKiDL Tag") "U18")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "USBLC6"))
@@ -7469,7 +7469,7 @@
         (field
           (name "SKiDL Tag") "U19")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "USBLC6"))
@@ -7485,7 +7485,7 @@
       (footprint "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C164121")
         (field
           (name "MPN") "W25X20CLUXIG (2 Mbit, 4 KB sectors)")
         (field
@@ -7505,7 +7505,7 @@
         (field
           (name "SKiDL Tag") "U2")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "SPIFLASH8"))
@@ -7518,10 +7518,10 @@
       (ref "U4")
       (value "TPD8S300")
       (description "")
-      (footprint "board:TI_RUK0020A_WQFN-20_3x3mm_P0.4mm")
+      (footprint "board:TI_RUK0020B_WQFN-20_3x3mm_P0.4mm_EP1.7x1.7mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C571205")
         (field
           (name "MPN") "TPD8S300RUKR")
         (field
@@ -7533,13 +7533,13 @@
         (field
           (name "Description"))
         (field
-          (name "Footprint") "board:TI_RUK0020A_WQFN-20_3x3mm_P0.4mm")
+          (name "Footprint") "board:TI_RUK0020B_WQFN-20_3x3mm_P0.4mm_EP1.7x1.7mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "U4")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TPD8S300"))
@@ -7552,10 +7552,10 @@
       (ref "U5")
       (value "TPD8S300")
       (description "")
-      (footprint "board:TI_RUK0020A_WQFN-20_3x3mm_P0.4mm")
+      (footprint "board:TI_RUK0020B_WQFN-20_3x3mm_P0.4mm_EP1.7x1.7mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C571205")
         (field
           (name "MPN") "TPD8S300RUKR")
         (field
@@ -7567,13 +7567,13 @@
         (field
           (name "Description"))
         (field
-          (name "Footprint") "board:TI_RUK0020A_WQFN-20_3x3mm_P0.4mm")
+          (name "Footprint") "board:TI_RUK0020B_WQFN-20_3x3mm_P0.4mm_EP1.7x1.7mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "U5")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TPD8S300"))
@@ -7586,7 +7586,7 @@
       (ref "U6")
       (value "TMUXHS4446")
       (description "")
-      (footprint "board:TI_RET0040A_WQFN-40_6x3mm")
+      (footprint "board:TI_RET0040A_WQFN-40_3x6mm_P0.4mm_EP1.7x4.5mm")
       (fields
         (field
           (name "LCSC") "C35471229")
@@ -7601,13 +7601,13 @@
         (field
           (name "Description"))
         (field
-          (name "Footprint") "board:TI_RET0040A_WQFN-40_6x3mm")
+          (name "Footprint") "board:TI_RET0040A_WQFN-40_3x6mm_P0.4mm_EP1.7x4.5mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "U6")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TMUXHS4446"))
@@ -7620,7 +7620,7 @@
       (ref "U7")
       (value "TMUXHS4446")
       (description "")
-      (footprint "board:TI_RET0040A_WQFN-40_6x3mm")
+      (footprint "board:TI_RET0040A_WQFN-40_3x6mm_P0.4mm_EP1.7x4.5mm")
       (fields
         (field
           (name "LCSC") "C35471229")
@@ -7635,13 +7635,13 @@
         (field
           (name "Description"))
         (field
-          (name "Footprint") "board:TI_RET0040A_WQFN-40_6x3mm")
+          (name "Footprint") "board:TI_RET0040A_WQFN-40_3x6mm_P0.4mm_EP1.7x4.5mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "U7")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "TMUXHS4446"))
@@ -7654,7 +7654,7 @@
       (ref "U8")
       (value "HD3SS215I")
       (description "")
-      (footprint "Package_DFN_QFN:QFN-56-1EP_8x8mm_P0.5mm_EP5.6x5.6mm")
+      (footprint "board:TI_RTQ0056B_VQFN-56_8x8mm_P0.5mm_EP4.5x5.2mm")
       (fields
         (field
           (name "LCSC") "C2674393")
@@ -7669,13 +7669,13 @@
         (field
           (name "Description"))
         (field
-          (name "Footprint") "Package_DFN_QFN:QFN-56-1EP_8x8mm_P0.5mm_EP5.6x5.6mm")
+          (name "Footprint") "board:TI_RTQ0056B_VQFN-56_8x8mm_P0.5mm_EP4.5x5.2mm")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "U8")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "HD3SS215"))
@@ -7709,7 +7709,7 @@
         (field
           (name "SKiDL Tag") "U9")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "SY6280"))
@@ -7725,9 +7725,9 @@
       (footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
       (fields
         (field
-          (name "LCSC") "TBD")
+          (name "LCSC") "C20625731")
         (field
-          (name "MPN") "12 MHz 3225 crystal, CL 10 pF (as RP2040 hardware design guide ABM8-272-T3)")
+          (name "MPN") "ABRACON ABM8-272-T3 12 MHz 3225, CL 10 pF (RP2040 hardware design guide)")
         (field
           (name "Block") "mcu")
         (field
@@ -7745,7 +7745,7 @@
         (field
           (name "SKiDL Tag") "Y1")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "XTAL4"))
@@ -7781,7 +7781,7 @@
         (field
           (name "SKiDL Tag") "Y2")
         (field
-          (name "SKiDL Line") "lib.py:240"))
+          (name "SKiDL Line") "lib.py:242"))
       (libsource
         (lib "NO_LIB")
         (part "XTAL4"))

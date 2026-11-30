@@ -1,0 +1,136 @@
+PASS P1  all 221 netlist parts on the board (missing -)
+PASS P1  all parts on the top side (bottom: -)
+PASS P1  courtyards inside the board outline (edge parts: except their own edge): all
+PASS P2  DRC courtyards_overlap: 0 
+PASS P2  DRC missing_courtyard: 0 
+PASS P2  DRC malformed_courtyard: 0 
+PASS P2  DRC items_not_allowed: 0 
+PASS P2  DRC copper_edge_clearance: 0 
+PASS P2  DRC hole_clearance (footprint land patterns): 0
+PASS P2  DRC annular_width (footprint land patterns): 0
+PASS P2  DRC silk-to-edge only at the edge connectors' faces (0 other)
+PASS P2  DRC summary (info): lib_footprint_issues 199, silk_edge_clearance 6, silk_over_copper 199, silk_overlap 199
+PASS P3  J1: at (14.00, 67.35) rot 180; floorplan (14.0, 67.325) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
+PASS P3  J2: at (38.00, 71.00) rot 180; floorplan (38.0, 67.05) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
+PASS P3  J3: at (58.00, 71.00) rot 180; floorplan (58.0, 67.05) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
+PASS P3  J4: at (80.00, 71.02) rot 180; floorplan (80.0, 63.58) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
+PASS P3  J5: at (64.00, 6.10) rot 0; floorplan (64.0, 6.1) rot 0
+PASS P3  J6: at (84.00, 6.10) rot 0; floorplan (84.0, 6.1) rot 0
+PASS P3  SW1: at (22.00, 0.60) rot 0; floorplan (22.0, 1.46) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
+PASS P3  SW2: at (44.00, 0.60) rot 0; floorplan (44.0, 1.46) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
+PASS P3  D1: at (14.00, 0.20) rot 0; floorplan (14.0, 0.7749999999999999) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
+PASS P3  D2: at (36.00, 0.20) rot 0; floorplan (36.0, 0.7749999999999999) rot 0; recorded deviation: edge part: front face at the case-model position (footprint origin = f
+PASS P3  U4: at (38.00, 59.50) rot 270; floorplan (38.0, 59.5) rot 0; recorded deviation: TPD8S300 rot 0 has the connector side (C_CC/C_SBU, pins 1-5) west: -90
+PASS P3  U6: at (38.00, 53.00) rot 90; floorplan (38.0, 53.0) rot 0; recorded deviation: RET0040A is 3 x 6 with the long sides = pins 1-14 / 21-34: +90 turns t
+PASS P3  D3: at (42.10, 60.80) rot 90; floorplan (34.4, 60.8) rot 90; recorded deviation: lane-1 ESD (CTX1/CRX1) on the east side, where J2's TX1/RX1 pins and U
+PASS P3  D4: at (33.90, 60.80) rot 90; floorplan (41.6, 60.8) rot 90; recorded deviation: lane-2 ESD (CTX2/CRX2) on the west side, same reason as D3
+PASS P3  U5: at (58.00, 59.50) rot 270; floorplan (58.0, 59.5) rot 0; recorded deviation: as U4
+PASS P3  U7: at (58.00, 53.00) rot 90; floorplan (58.0, 53.0) rot 0; recorded deviation: as U6
+PASS P3  D5: at (62.10, 60.80) rot 90; floorplan (54.4, 60.8) rot 90; recorded deviation: as D3, Mac B
+PASS P3  D6: at (53.90, 60.80) rot 90; floorplan (61.6, 60.8) rot 90; recorded deviation: as D4, Mac B
+PASS P3  U1: at (48.00, 52.00) rot 270; floorplan (48.0, 52.0) rot 270
+PASS P3  U2: at (48.00, 45.60) rot 0; floorplan (48.0, 45.6) rot 0
+PASS P3  U8: at (68.50, 43.50) rot 180; floorplan (68.5, 43.5) rot 180
+PASS P3  U9: at (89.50, 52.00) rot 0; floorplan (89.5, 52.0) rot 0
+PASS P3  U10: at (50.00, 30.00) rot 0; floorplan (50.0, 30.0) rot 0
+PASS P3  U11: at (64.00, 26.00) rot 90; floorplan (64.0, 26.0) rot 0; recorded deviation: USB2512B rot 0 has upstream (30/31) and XTAL (32/33) north and downstr
+PASS P3  Y2: at (57.46, 25.50) rot 0; floorplan (71.0, 27.0) rot 0; recorded deviation: 24 MHz crystal 3.6 mm west of USB2512B XTALIN/XTALOUT (pins 33/32) aft
+PASS P3  U12: at (55.00, 17.00) rot 0; floorplan (55.0, 17.0) rot 0
+PASS P3  U13: at (93.00, 17.00) rot 0; floorplan (93.0, 17.0) rot 0
+PASS P3  U14: at (24.00, 34.00) rot 0; floorplan (24.0, 34.0) rot 0
+PASS P3  U15: at (21.00, 40.00) rot 0; floorplan (24.0, 26.5) rot 0; recorded deviation: RP2040 QSPI pins 51-56 are on the rear side (y 37.4): flash moved behi
+PASS P3  Y1: at (23.60, 28.00) rot 0; floorplan (31.0, 29.5) rot 0; recorded deviation: 12 MHz crystal next to XIN/XOUT (pins 20/21 at y 30.6): 2.6 mm instead
+PASS P3  J7: at (5.11, 46.50) rot 90; floorplan (14.0, 46.5) rot 0; recorded deviation: 1x8 header: pins run east from pin 1 (floorplan draws the header 20.3 
+PASS P3  F1: at (8.00, 58.00) rot 0; floorplan (8.0, 58.0) rot 0
+PASS P3  D9: at (21.00, 58.00) rot 0; floorplan (21.0, 58.0) rot 0
+PASS P3  U16: at (14.00, 60.00) rot 0; floorplan (14.0, 61.0) rot 0; recorded deviation: real J1 (HRO) courtyard reaches y 62.1; USBLC6 moved 1.0 mm toward the
+PASS P3  U17: at (25.00, 51.50) rot 0; floorplan (25.0, 51.5) rot 0
+PASS P3  L1: at (19.50, 51.50) rot 0; floorplan (19.5, 51.5) rot 0
+PASS P4  D1 (LED A): face y 0.200 (case 0.200), x 14.00 (case 14), rot 0 (want 0)
+PASS P4  SW1 (Button A): face y 0.600 (case 0.600), x 22.00 (case 22), rot 0 (want 0)
+PASS P4  D2 (LED B): face y 0.200 (case 0.200), x 36.00 (case 36), rot 0 (want 0)
+PASS P4  SW2 (Button B): face y 0.600 (case 0.600), x 44.00 (case 44), rot 0 (want 0)
+PASS P4  J5 (USB-A kbd): face y -1.000 (case -1.000), x 64.00 (case 64), rot 0 (want 0)
+PASS P4  J6 (USB-A mouse): face y -1.000 (case -1.000), x 84.00 (case 84), rot 0 (want 0)
+PASS P4  J1 (USB-C power/service): face y 71.000 (case 71.000), x 14.00 (case 14), rot 180 (want 180)
+PASS P4  J2 (USB-C Mac A): face y 71.000 (case 71.000), x 38.00 (case 38), rot 180 (want 180)
+PASS P4  J3 (USB-C Mac B): face y 71.000 (case 71.000), x 58.00 (case 58), rot 180 (want 180)
+PASS P4  J4 (DisplayPort): face y 71.020 (case 71.020), x 80.00 (case 80), rot 180 (want 180)
+PASS P6  courtyards clear of the Ø7.0 hole keep-outs: all
+PASS P7  C102 (buck input): 1.60 mm from U17 pin 4
+PASS P7  C103 (buck input HF): 1.90 mm from U17 pin 4
+PASS P7  C104 (FB feed-forward): 1.30 mm from U17 pin 5
+PASS P7  C109 (TPD8S300 VBIAS 0.1 uF >= 35 V (SLVSDD6B)): 3.40 mm from U4 pin 3
+PASS P7  C110 (TPD8S300 VPWR 1 uF): 2.10 mm from U4 pin 10
+PASS P7  C121 (TPD8S300 VBIAS 0.1 uF >= 35 V (SLVSDD6B)): 3.40 mm from U5 pin 3
+PASS P7  C122 (TPD8S300 VPWR 1 uF): 2.10 mm from U5 pin 10
+PASS P7  C131 (VIN_3V3 >= 5 uF effective (0805 22 uF fo): 4.00 mm from U1 pin 5
+PASS P7  C132 (LDO_3V3 5-25 uF (0805 22 uF for DC-bias ): 3.70 mm from U1 pin 9
+PASS P7  C133 (LDO_1V8 4.7 uF typ (2.2-12 uF)): 1.20 mm from U1 pin 35
+PASS P7  C134 (flash VCC): 1.10 mm from U2 pin 8
+PASS P7  C139 (HD3SS215 VDD): 1.10 mm from U8 pin 19
+PASS P7  C140 (HD3SS215 VDD): 2.20 mm from U8 pin 55
+PASS P7  C142 (AUX+ AC coupling): 2.40 mm from J4 pin 15
+PASS P7  C143 (AUX- AC coupling): 2.40 mm from J4 pin 17
+PASS P7  C144 (SY6280 IN): 1.30 mm from U9 pin 5
+PASS P7  C145 (DP_PWR decoupling): 2.60 mm from J4 pin 20
+PASS P7  C146 (TS3USB221A VCC): 1.20 mm from U10 pin 10
+PASS P7  C147 (VDDA33): 1.20 mm from U11 pin 5
+PASS P7  C148 (VDDA33): 1.20 mm from U11 pin 10
+PASS P7  C149 (VDDA33): 2.10 mm from U11 pin 29
+PASS P7  C150 (VDDA33): 2.70 mm from U11 pin 36
+PASS P7  C151 (VDD33): 1.90 mm from U11 pin 15
+PASS P7  C152 (VDD33): 1.20 mm from U11 pin 23
+PASS P7  C154 (CRFILT <= 0.1 uF low ESR (USB251xB datas): 1.20 mm from U11 pin 14
+PASS P7  C155 (PLLFILT <= 0.1 uF low ESR): 2.50 mm from U11 pin 34
+PASS P7  C156 (crystal load): 1.50 mm from Y2 pin 1
+PASS P7  C157 (crystal load): 1.50 mm from Y2 pin 3
+PASS P7  C158 (SY6280 IN): 1.70 mm from U12 pin 5
+PASS P7  C159 (SY6280 OUT): 1.80 mm from U12 pin 1
+PASS P7  C161 (SY6280 IN): 1.70 mm from U13 pin 5
+PASS P7  C162 (SY6280 OUT): 1.80 mm from U13 pin 1
+PASS P7  C164 (IOVDD): 1.20 mm from U14 pin 1
+PASS P7  C165 (IOVDD): 1.20 mm from U14 pin 10
+PASS P7  C166 (IOVDD): 3.70 mm from U14 pin 22
+PASS P7  C167 (IOVDD): 1.20 mm from U14 pin 33
+PASS P7  C168 (IOVDD): 1.20 mm from U14 pin 42
+PASS P7  C169 (IOVDD): 3.30 mm from U14 pin 49
+PASS P7  C170 (DVDD): 3.90 mm from U14 pin 23
+PASS P7  C171 (DVDD): 2.80 mm from U14 pin 50
+PASS P7  C172 (VREG_VIN 1 uF (RP2040 HW design guide)): 2.50 mm from U14 pin 44
+PASS P7  C173 (VREG_VOUT 1 uF): 2.00 mm from U14 pin 45
+PASS P7  C174 (USB_VDD): 4.00 mm from U14 pin 48
+PASS P7  C175 (ADC_AVDD): 2.50 mm from U14 pin 43
+PASS P7  C176 (crystal load (VERIFY for chosen crystal ): 1.50 mm from Y1 pin 1
+PASS P7  C177 (crystal load (VERIFY)): 2.50 mm from Y1 pin 3
+PASS P7  C178 (flash VCC): 1.10 mm from U15 pin 8
+PASS P7  R103 (RP2040 USB D+ series 27R (RP2040 HW desi): 1.30 mm from U14 pin 47
+PASS P7  R104 (RP2040 USB D- series 27R): 2.20 mm from U14 pin 46
+PASS P7  R105 (buck EN pull-up to VIN): 1.30 mm from U17 pin 1
+PASS P7  R106 (FB top (Vout = 0.6 x (1 + 442/100) = 3.2): 1.50 mm from U17 pin 5
+PASS P7  R107 (FB bottom): 2.30 mm from U17 pin 5
+PASS P7  R110 (TPD8S300 FLT open-drain pull-up): 2.10 mm from U4 pin 9
+PASS P7  R115 (TPD8S300 FLT open-drain pull-up): 2.10 mm from U5 pin 9
+PASS P7  R120 (ADCIN1 divider top): 1.40 mm from U1 pin 6
+PASS P7  R121 (ADCIN1 divider bottom (DIV 0.441)): 2.20 mm from U1 pin 6
+PASS P7  R122 (ADCIN2 divider top): 1.80 mm from U1 pin 10
+PASS P7  R123 (ADCIN2 divider bottom (DIV 0.091)): 2.70 mm from U1 pin 10
+PASS P7  R124 (GPIO1 unused: 1M to GND (Table 5-1)): 1.20 mm from U1 pin 17
+PASS P7  R130 (HRESET pull-down (run); MCU may pulse hi): 1.40 mm from U1 pin 44
+PASS P7  R139 (Dx_SEL default A (3-level input: 10k, SL): 1.40 mm from U8 pin 56
+PASS P7  R140 (AUX_SEL = L: AUX only (3-level input: 10): 1.40 mm from U8 pin 1
+PASS P7  R141 (OE default low: switch off until the MCU): 1.40 mm from U8 pin 43
+PASS P7  R146 (source AUX+ 100k pull-down (VERIFY)): 3.40 mm from J4 pin 15
+PASS P7  R147 (source AUX- 100k pull-up (VERIFY)): 3.50 mm from J4 pin 17
+PASS P7  R156 (CONFIG1 1M to GND (VERIFY)): 2.80 mm from J4 pin 13
+PASS P7  R157 (ISET: ILIM = 6800/11k = 0.62 A): 1.30 mm from U9 pin 3
+PASS P7  R158 (DP_PWR off until the MCU enables it): 1.30 mm from U9 pin 4
+PASS P7  R161 (RBIAS 12.0k 1%): 2.70 mm from U11 pin 35
+PASS P7  R170 (ISET: ILIM 0.75-1.25 A [rv1106 RSET]): 1.30 mm from U12 pin 3
+PASS P7  R171 (EN must not float; keeps hub BC_EN strap): 1.30 mm from U12 pin 4
+PASS P7  R172 (ISET: ILIM 0.75-1.25 A [rv1106 RSET]): 1.30 mm from U13 pin 3
+PASS P7  R173 (EN must not float; keeps hub BC_EN strap): 1.30 mm from U13 pin 4
+PASS P7  R174 (XOUT series 1k (RP2040 HW design guide)): 3.00 mm from U14 pin 21
+PASS P7  Y1 (RP2040 12 MHz crystal): 2.57 mm from U14 pin 20/21
+PASS P7  Y2 (hub 24 MHz crystal): 3.60 mm from U11 pin 32/33
+check_placement: 135 pass, 0 fail

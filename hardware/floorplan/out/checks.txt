@@ -2,13 +2,13 @@ floorplan checks: 95 PASS, 0 FAIL
 PASS  J1 on board / at its edge  bbox x 9.53..18.47, y 63.65..71.00
 PASS  J2 on board / at its edge  bbox x 33.53..42.47, y 63.10..71.00
 PASS  J3 on board / at its edge  bbox x 53.53..62.47, y 63.10..71.00
-PASS  J4 on board / at its edge  bbox x 70.50..89.50, y 58.00..71.00
-PASS  J5 on board / at its edge  bbox x 57.45..70.55, y -1.00..13.00
-PASS  J6 on board / at its edge  bbox x 77.45..90.55, y -1.00..13.00
-PASS  SW1 on board / at its edge  bbox x 19.00..25.00, y 0.00..3.50
-PASS  SW2 on board / at its edge  bbox x 41.00..47.00, y 0.00..3.50
-PASS  D1 on board / at its edge  bbox x 13.00..15.00, y 0.00..1.00
-PASS  D2 on board / at its edge  bbox x 35.00..37.00, y 0.00..1.00
+PASS  J4 on board / at its edge  bbox x 71.55..88.45, y 56.14..71.02
+PASS  J5 on board / at its edge  bbox x 56.85..71.15, y -1.00..13.20
+PASS  J6 on board / at its edge  bbox x 76.85..91.15, y -1.00..13.20
+PASS  SW1 on board / at its edge  bbox x 19.75..24.25, y -0.24..3.16
+PASS  SW2 on board / at its edge  bbox x 41.75..46.25, y -0.24..3.16
+PASS  D1 on board / at its edge  bbox x 13.20..14.80, y 0.20..1.35
+PASS  D2 on board / at its edge  bbox x 35.20..36.80, y 0.20..1.35
 PASS  U4 on board / at its edge  bbox x 36.50..39.50, y 58.00..61.00
 PASS  U6 on board / at its edge  bbox x 35.00..41.00, y 51.50..54.50
 PASS  D3 on board / at its edge  bbox x 33.90..34.90, y 59.55..62.05
@@ -20,8 +20,8 @@ PASS  D6 on board / at its edge  bbox x 61.10..62.10, y 59.55..62.05
 PASS  U1 on board / at its edge  bbox x 44.50..51.50, y 48.50..55.50
 PASS  U2 on board / at its edge  bbox x 46.50..49.50, y 44.60..46.60
 PASS  U8 on board / at its edge  bbox x 64.50..72.50, y 39.50..47.50
-PASS  R1 on board / at its edge  bbox x 75.50..80.50, y 53.00..56.00
-PASS  U9 on board / at its edge  bbox x 87.50..91.50, y 53.00..56.00
+PASS  R1 on board / at its edge  bbox x 75.50..80.50, y 50.50..53.50
+PASS  U9 on board / at its edge  bbox x 87.50..91.50, y 50.50..53.50
 PASS  U10 on board / at its edge  bbox x 49.25..50.75, y 29.00..31.00
 PASS  U11 on board / at its edge  bbox x 61.00..67.00, y 23.00..29.00
 PASS  Y2 on board / at its edge  bbox x 69.40..72.60, y 25.75..28.25
@@ -39,17 +39,17 @@ PASS  U17 on board / at its edge  bbox x 23.50..26.50, y 50.00..53.00
 PASS  L1 on board / at its edge  bbox x 17.50..21.50, y 49.50..53.50
 PASS  courtyard overlaps (all pairs)  see FAIL lines if any
 PASS  J1 clear of hole keep-out (4,66)  +2.03 mm
-PASS  J6 clear of hole keep-out (96,4)  +1.95 mm
-PASS  J1 height <= 5.7 mm  3.26 mm
-PASS  J2 height <= 5.7 mm  3.16 mm
-PASS  J3 height <= 5.7 mm  3.16 mm
-PASS  J4 height <= 5.7 mm  5.6 mm
-PASS  J5 height <= 5.7 mm  5.7 mm
-PASS  J6 height <= 5.7 mm  5.7 mm
-PASS  SW1 height <= 5.7 mm  3.5 mm
-PASS  SW2 height <= 5.7 mm  3.5 mm
-PASS  D1 height <= 5.7 mm  0.8 mm
-PASS  D2 height <= 5.7 mm  0.8 mm
+PASS  J6 clear of hole keep-out (96,4)  +1.35 mm
+PASS  J1 height <= 6.65 mm  3.26 mm
+PASS  J2 height <= 6.65 mm  3.16 mm
+PASS  J3 height <= 6.65 mm  3.16 mm
+PASS  J4 height <= 6.65 mm  6.65 mm
+PASS  J5 height <= 6.65 mm  5.7 mm
+PASS  J6 height <= 6.65 mm  5.7 mm
+PASS  SW1 height <= 6.65 mm  3.35 mm
+PASS  SW2 height <= 6.65 mm  3.35 mm
+PASS  D1 height <= 6.65 mm  0.55 mm
+PASS  D2 height <= 6.65 mm  0.55 mm
 PASS  U4 height <= 5.0 mm  0.8 mm
 PASS  U6 height <= 5.0 mm  0.8 mm
 PASS  D3 height <= 5.0 mm  0.6 mm
@@ -82,12 +82,12 @@ PASS  D1 matches case model (LED A)  floorplan x=14 case x=14
 PASS  SW1 matches case model (Button A)  floorplan x=22 case x=22
 PASS  D2 matches case model (LED B)  floorplan x=36 case x=36
 PASS  SW2 matches case model (Button B)  floorplan x=44 case x=44
-PASS  J5 matches case model (USB-A kbd)  floorplan x=64 case x=64, body w 13.1/13.1, h 5.7/5.7, overhang 1.0/1.0
-PASS  J6 matches case model (USB-A mouse)  floorplan x=84 case x=84, body w 13.1/13.1, h 5.7/5.7, overhang 1.0/1.0
+PASS  J5 matches case model (USB-A kbd)  floorplan x=64 case x=64, body w 14.3/14.3, h 5.7/5.7, overhang 1.0/1.0
+PASS  J6 matches case model (USB-A mouse)  floorplan x=84 case x=84, body w 14.3/14.3, h 5.7/5.7, overhang 1.0/1.0
 PASS  J1 matches case model (USB-C power/service)  floorplan x=14 case x=14, body w 8.94/8.94, h 3.26/3.26, overhang 1.0/1.0
 PASS  J2 matches case model (USB-C Mac A)  floorplan x=38 case x=38, body w 8.94/8.94, h 3.16/3.16, overhang 1.0/1.0
 PASS  J3 matches case model (USB-C Mac B)  floorplan x=58 case x=58, body w 8.94/8.94, h 3.16/3.16, overhang 1.0/1.0
-PASS  J4 matches case model (DisplayPort)  floorplan x=80 case x=80, body w 19.0/19.0, h 5.6/5.6, overhang 1.0/1.0
+PASS  J4 matches case model (DisplayPort)  floorplan x=80 case x=80, body w 16.9/16.9, h 6.65/6.65, overhang 1.02/1.02
 PASS  U1 under the lid vents (30, 30, 74, 56)  bbox x 44.5..51.5, y 48.5..55.5
 PASS  U8 under the lid vents (30, 30, 74, 56)  bbox x 64.5..72.5, y 39.5..47.5
 PASS  hole (4,4) matches case (inset 4.0)  

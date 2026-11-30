@@ -1,1 +1,8 @@
 check_schematic: 221 parts, 191 nets; 318 pass, 0 fail
+mutation 'C1 swap DP lane pins': detected (FAIL as expected)
+mutation 'C2 single-node net': detected (FAIL as expected)
+mutation 'C3 remove HD3SS215 caps': detected (FAIL as expected)
+mutation 'C4 wrong part at U8': detected (FAIL as expected)
+mutation 'C5 cut HPD B': detected (FAIL as expected)
+mutation 'C6 port B differs': detected (FAIL as expected)
+mutation 'C7 3V3 without source': detected (FAIL as expected)

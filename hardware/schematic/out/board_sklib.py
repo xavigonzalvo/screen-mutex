@@ -80,7 +80,7 @@ board = SchLib(tool=SKIDL).add_parts(*[
             Pin(num='B11',name='B11',func=pin_types.PASSIVE),
             Pin(num='B12',name='B12',func=pin_types.PASSIVE),
             Pin(num='SH',name='SH',func=pin_types.PASSIVE)] }),
-        Part(**{ 'name':'TPD4E05U06', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TPD4E05U06'}), 'ref_prefix':'D', 'fplist':None, 'footprint':'Package_SON:USON-10_2.5x1.0mm_P0.5mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
+        Part(**{ 'name':'TPD4E05U06', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TPD4E05U06'}), 'ref_prefix':'D', 'fplist':None, 'footprint':'board:TI_DQA0010A_USON-10_1x2.5mm_P0.5mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
             Pin(num='1',name='D1+',func=pin_types.PASSIVE),
             Pin(num='2',name='D1-',func=pin_types.PASSIVE),
             Pin(num='3',name='GND',func=pin_types.PWRIN),
@@ -91,7 +91,7 @@ board = SchLib(tool=SKIDL).add_parts(*[
             Pin(num='8',name='GND',func=pin_types.PWRIN),
             Pin(num='9',name='NC9',func=pin_types.PASSIVE),
             Pin(num='10',name='NC10',func=pin_types.PASSIVE)] }),
-        Part(**{ 'name':'TPD8S300', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TPD8S300'}), 'ref_prefix':'U', 'fplist':None, 'footprint':'board:TI_RUK0020A_WQFN-20_3x3mm_P0.4mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
+        Part(**{ 'name':'TPD8S300', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TPD8S300'}), 'ref_prefix':'U', 'fplist':None, 'footprint':'board:TI_RUK0020B_WQFN-20_3x3mm_P0.4mm_EP1.7x1.7mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
             Pin(num='1',name='C_SBU1',func=pin_types.PASSIVE),
             Pin(num='2',name='C_SBU2',func=pin_types.PASSIVE),
             Pin(num='3',name='VBIAS',func=pin_types.PASSIVE),
@@ -113,7 +113,7 @@ board = SchLib(tool=SKIDL).add_parts(*[
             Pin(num='19',name='D2',func=pin_types.PASSIVE),
             Pin(num='20',name='D1',func=pin_types.PASSIVE),
             Pin(num='21',name='EP',func=pin_types.PWRIN)] }),
-        Part(**{ 'name':'TMUXHS4446', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TMUXHS4446'}), 'ref_prefix':'U', 'fplist':None, 'footprint':'board:TI_RET0040A_WQFN-40_6x3mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
+        Part(**{ 'name':'TMUXHS4446', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TMUXHS4446'}), 'ref_prefix':'U', 'fplist':None, 'footprint':'board:TI_RET0040A_WQFN-40_3x6mm_P0.4mm_EP1.7x4.5mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
             Pin(num='1',name='MODE0',func=pin_types.INPUT),
             Pin(num='2',name='DP1+',func=pin_types.PASSIVE),
             Pin(num='3',name='DP1-',func=pin_types.PASSIVE),
@@ -155,7 +155,7 @@ board = SchLib(tool=SKIDL).add_parts(*[
             Pin(num='39',name='DP0+',func=pin_types.PASSIVE),
             Pin(num='40',name='DP0-',func=pin_types.PASSIVE),
             Pin(num='41',name='EP',func=pin_types.PWRIN)] }),
-        Part(**{ 'name':'TPS65988', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TPS65988'}), 'ref_prefix':'U', 'fplist':None, 'footprint':'board:TI_RSH0056_VQFN-56_7x7mm_P0.4mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
+        Part(**{ 'name':'TPS65988', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'TPS65988'}), 'ref_prefix':'U', 'fplist':None, 'footprint':'board:TI_RSH0056E_VQFN-56_7x7mm_P0.4mm_3EP', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
             Pin(num='1',name='PP_HV2',func=pin_types.PASSIVE),
             Pin(num='2',name='PP_HV2',func=pin_types.PASSIVE),
             Pin(num='3',name='VBUS2',func=pin_types.PWRIN),
@@ -225,7 +225,7 @@ board = SchLib(tool=SKIDL).add_parts(*[
             Pin(num='7',name='HOLD#',func=pin_types.BIDIR),
             Pin(num='8',name='VCC',func=pin_types.PWRIN),
             Pin(num='9',name='EP',func=pin_types.PASSIVE)] }),
-        Part(**{ 'name':'HD3SS215', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'HD3SS215'}), 'ref_prefix':'U', 'fplist':None, 'footprint':'Package_DFN_QFN:QFN-56-1EP_8x8mm_P0.5mm_EP5.6x5.6mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
+        Part(**{ 'name':'HD3SS215', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'HD3SS215'}), 'ref_prefix':'U', 'fplist':None, 'footprint':'board:TI_RTQ0056B_VQFN-56_8x8mm_P0.5mm_EP4.5x5.2mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
             Pin(num='1',name='AUX_SEL',func=pin_types.INPUT),
             Pin(num='2',name='DC0p',func=pin_types.PASSIVE),
             Pin(num='3',name='DC0n',func=pin_types.PASSIVE),
@@ -429,10 +429,10 @@ board = SchLib(tool=SKIDL).add_parts(*[
             Pin(num='55',name='QSPI_SD1',func=pin_types.BIDIR),
             Pin(num='56',name='QSPI_SS',func=pin_types.BIDIR),
             Pin(num='57',name='GND',func=pin_types.PWRIN)] }),
-        Part(**{ 'name':'SW2', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'SW2'}), 'ref_prefix':'SW', 'fplist':None, 'footprint':'board:SW_RightAngle_TBD', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
+        Part(**{ 'name':'SW2', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'SW2'}), 'ref_prefix':'SW', 'fplist':None, 'footprint':'board:SW_ALPS_SKRTLAE010_SidePush', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
             Pin(num='1',name='1',func=pin_types.PASSIVE),
             Pin(num='2',name='2',func=pin_types.PASSIVE)] }),
-        Part(**{ 'name':'LED', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'LED'}), 'ref_prefix':'D', 'fplist':None, 'footprint':'LED_SMD:LED_0603_1608Metric_TBD_sideview', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
+        Part(**{ 'name':'LED', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'LED'}), 'ref_prefix':'D', 'fplist':None, 'footprint':'board:LED_ROHM_SML-A12_SideView_1.6x1.15mm', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[
             Pin(num='1',name='K',func=pin_types.PASSIVE),
             Pin(num='2',name='A',func=pin_types.PASSIVE)] }),
         Part(**{ 'name':'HDR8', 'dest':TEMPLATE, 'tool':SKIDL, 'aliases':Alias({'HDR8'}), 'ref_prefix':'J', 'fplist':None, 'footprint':'Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical', 'keywords':None, 'description':'', 'datasheet':None, 'pins':[

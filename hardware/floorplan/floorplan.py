@@ -12,7 +12,7 @@ Outputs (out/): placement.csv, buses.csv, checks.txt, floorplan.html, data.json
 Checks: inside board, no courtyard overlap, hole keep-outs, edge parts identical
 to the case model (mechanical/case/kvm_case.py), height classes.
 """
-import ast, csv, json, math, os, sys
+import ast, csv, json, math, os, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -32,9 +32,9 @@ VENTS = None  # lid vent area x0, y0, x1, y1: read from the case model (VENT) be
 P = []
 
 
-def part(ref, name, role, pkg, lcsc, w, d, x, y, rot=0, h=1.0, group="misc", sides=None, edge=None, note=""):
+def part(ref, name, role, pkg, lcsc, w, d, x, y, rot=0, h=1.0, group="misc", sides=None, edge=None, note="", ov=None):
     P.append(dict(ref=ref, name=name, role=role, pkg=pkg, lcsc=lcsc, w=w, d=d, x=x, y=y, rot=rot, h=h,
-                  group=group, sides=sides or {}, edge=edge, note=note))
+                  group=group, sides=sides or {}, edge=edge, note=note, ov=OV if ov is None else ov))
 
 
 # --- rear edge connectors (face overhangs PCB edge by 1.0 mm, case model)
@@ -45,20 +45,23 @@ part("J2", "USB-C Mac A", "DP Alt Mode pin C + USB 2.0 from Mac A", "USB-C 24P t
      8.94, 7.90, 38, 70 + OV - 7.90 / 2, h=3.16, group="portA", edge="rear", sides={"N": "plug"})
 part("J3", "USB-C Mac B", "DP Alt Mode pin C + USB 2.0 from Mac B", "USB-C 24P top-mount SHOU HAN TYPE-C 24P QT", "C2681555",
      8.94, 7.90, 58, 70 + OV - 7.90 / 2, h=3.16, group="portB", edge="rear", sides={"N": "plug"})
-part("J4", "DisplayPort out", "to monitor via active DP->HDMI cable", "DP receptacle right-angle (part TBD)", "TBD",
-     19.0, 13.0, 80, 70 + OV - 13.0 / 2, h=5.6, group="video", edge="rear", sides={"N": "plug", "S": "pins"})
+OV_DP = 1.02   # Molex SD-47272-001: front face 1.02 past the PCB edge (L1)
+part("J4", "DisplayPort out", "to monitor via active DP->HDMI cable", "DP receptacle Molex 47272-0001 R/A SMT", "C587824",
+     16.9, 14.88, 80, 70 + OV_DP - 14.88 / 2, h=6.65, group="video", edge="rear", sides={"N": "plug", "S": "pins"}, ov=OV_DP)
 
 # --- front edge (case model positions)
 part("J5", "USB-A keyboard", "hub downstream 1", "USB-A AF 90 WJDG right-angle THT", "C456018",
-     13.1, 14.0, 64, -OV + 14.0 / 2, h=5.7, group="usb", edge="front", sides={"S": "plug"})
+     14.3, 14.2, 64, -OV + 14.2 / 2, h=5.7, group="usb", edge="front", sides={"S": "plug"})
 part("J6", "USB-A mouse", "hub downstream 2", "USB-A AF 90 WJDG right-angle THT", "C456018",
-     13.1, 14.0, 84, -OV + 14.0 / 2, h=5.7, group="usb", edge="front", sides={"S": "plug"})
-part("SW1", "Button A", "select Mac A", "right-angle tactile 6x3.5 (part TBD)", "TBD",
-     6.0, 3.5, 22, 3.5 / 2, h=3.5, group="ui", edge="front")
-part("SW2", "Button B", "select Mac B", "right-angle tactile 6x3.5 (part TBD)", "TBD",
-     6.0, 3.5, 44, 3.5 / 2, h=3.5, group="ui", edge="front")
-part("D1", "LED A", "lit = Mac A active", "side-view LED (part TBD)", "TBD", 2.0, 1.0, 14, 0.5, h=0.8, group="ui", edge="front")
-part("D2", "LED B", "lit = Mac B active", "side-view LED (part TBD)", "TBD", 2.0, 1.0, 36, 0.5, h=0.8, group="ui", edge="front")
+     14.3, 14.2, 84, -OV + 14.2 / 2, h=5.7, group="usb", edge="front", sides={"S": "plug"})
+# ALPS SKRTLAE010: body 4.5 x 2.56 x 3.35, front 0.60 inside the edge, actuator 0.84 -> tip 0.24 past the edge (bbox = body + actuator)
+SW_Y0 = 0.60 - 0.84
+part("SW1", "Button A", "select Mac A", "side-push tact ALPS SKRTLAE010", "C110293",
+     4.5, 3.40, 22, SW_Y0 + 3.40 / 2, h=3.35, group="ui", edge="front")
+part("SW2", "Button B", "select Mac B", "side-push tact ALPS SKRTLAE010", "C110293",
+     4.5, 3.40, 44, SW_Y0 + 3.40 / 2, h=3.35, group="ui", edge="front")
+part("D1", "LED A", "lit = Mac A active", "side-view LED ROHM SML-A12WTT86", "C47126704", 1.6, 1.15, 14, 0.2 + 1.15 / 2, h=0.55, group="ui", edge="front")
+part("D2", "LED B", "lit = Mac B active", "side-view LED ROHM SML-A12WTT86", "C47126704", 1.6, 1.15, 36, 0.2 + 1.15 / 2, h=0.55, group="ui", edge="front")
 
 # --- Mac A front end (identical block for Mac B, mirrored only by x offset)
 for port, x0, grp in (("A", 38, "portA"), ("B", 58, "portB")):
@@ -84,9 +87,9 @@ part("U8", "HD3SS215I", "DP 2:1 mux: lanes + AUX + HPD (A = Mac A, B = Mac B, C 
      "C2674393 (HD3SS215IRTQR, F1 Q1)", 8.0, 8.0, 68.5, 43.5, rot=180, h=1.0, group="video",
      sides={"W": "port C (common) -> DP out", "S": "AUX/DDC/HPD", "E": "port B", "N": "port A"},
      note="rot 180: port B faces Mac B mux (west), port A faces south (Mac A lanes arrive from below), port C faces east toward the DP connector, AUX/HPD faces north")
-part("R1", "AUX caps + bias", "DP AUX AC caps, 100k bias, HPD divider/clamp", "0402 group", "Basic", 5.0, 3.0, 78, 54.5,
+part("R1", "AUX caps + bias", "DP AUX AC caps, 100k bias, HPD divider/clamp", "0402 group", "Basic", 5.0, 3.0, 78, 52.0,
      h=0.6, group="video")
-part("U9", "DP_PWR switch", "SY6280 3.3 V to DP_PWR (pin 20), ILIM 0.62 A, EN = GPIO24", "SOT-23-5", "check", 4.0, 3.0, 89.5, 54.5,
+part("U9", "DP_PWR switch", "SY6280 3.3 V to DP_PWR (pin 20), ILIM 0.62 A, EN = GPIO24", "SOT-23-5", "check", 4.0, 3.0, 89.5, 52.0,
      h=1.2, group="video")
 
 part("U10", "TS3USB221A", "USB 2.0 2:1 switch (Mac A / Mac B to hub)", "UQFN-10 1.5x2 (RSE)", "C128396",
@@ -135,7 +138,7 @@ bus("SBU/AUX Mac A", "aux", [(38, 63.6), (37, 59.5), (41.0, 53.0), (42.5, 49.0),
     "SBU1/2 -> TPD8S300 OVP -> TMUX_A (orientation) -> AUX_A on HD3SS215 (north edge)", 2)
 bus("SBU/AUX Mac B", "aux", [(58, 63.6), (57, 59.5), (61.0, 53.0), (62.5, 49.5), (70.0, 49.5), (70.0, 47.5)],
     "SBU1/2 -> TPD8S300 OVP -> TMUX_B -> AUX_B on HD3SS215", 2)
-bus("AUX/HPD to DP out", "aux", [(68.5, 47.5), (68.5, 50.5), (76.0, 54.5), (76.0, 58.0)],
+bus("AUX/HPD to DP out", "aux", [(68.5, 47.5), (68.5, 50.5), (76.0, 52.0), (76.0, 58.0)],
     "AUX_C (with AC caps + bias) and HPD_C to J4", 3)
 # CC / VBUS
 bus("CC port A", "cc", [(38, 63.6), (38, 59.5), (43.0, 57.0), (44.5, 53.5)], "CC1/CC2 Mac A -> TPD8S300 -> TPS65988 port 1", 2)
@@ -147,7 +150,7 @@ bus("I2C1 MCU <-> TPS65988", "ctrl", [(27.5, 35.5), (40.0, 41.0), (46.0, 48.5)],
 bus("GPIO TPS65988 -> TMUX A/B CONF", "ctrl", [(45.5, 48.5), (41.5, 50.5), (41.0, 52.0), (44.0, 56.5), (55.0, 56.5), (55.0, 54.0)],
     "TPS65988 GPIO12-15 drive CONF0/CONF1 (orientation, DP mode) on both TMUXHS4446; MCU fallback via DNP 0R; 0R lane links DP_ML->DPJ_ML at J4", 2)
 bus("SPI flash", "ctrl", [(48.0, 48.5), (48.0, 46.6)], "TPS65988 SPI -> W25X05CL", 4)
-bus("HPD", "ctrl", [(78.0, 54.5), (60.0, 41.0), (50.5, 48.5)], "monitor HPD -> conditioning -> MCU and TPS65988 HPD1/HPD2", 1)
+bus("HPD", "ctrl", [(78.0, 52.0), (60.0, 41.0), (50.5, 48.5)], "monitor HPD -> conditioning -> MCU and TPS65988 HPD1/HPD2", 1)
 bus("HPD to MCU", "ctrl", [(60.0, 41.0), (27.5, 33.0)], "HPD sense into RP2040", 1)
 bus("Mux selects", "ctrl", [(27.5, 32.0), (60.0, 33.0), (68.5, 39.5)], "RP2040 -> HD3SS215 Dx_SEL/AUX_SEL/OE, TS3USB221A S/OE, hub RESET", 4)
 bus("Buttons + LEDs", "ctrl", [(14, 1.0), (14, 8), (22, 3.5), (22, 30.5), (36, 1.0), (36, 8), (44, 3.5), (27.5, 30.5)],
@@ -165,7 +168,7 @@ bus("RP2040 USB -> J1", "usb", [(20.5, 35.0), (11.0, 38.0), (11.0, 55.0), (14.0,
 bus("5 V input", "pwr", [(14.0, 63.6), (8.0, 58.0), (21.0, 58.0), (19.5, 51.5)], "J1 VBUS -> PPTC -> TVS -> buck input", 3)
 bus("5 V to USB-A switches", "pwr", [(21.0, 58.0), (30.0, 20.0), (55.0, 17.0), (93.0, 17.0)],
     "5 V rail to SY6280 x2 (inner-layer pour; ~1 A)", 3)
-bus("3.3 V rail", "pwr", [(25.0, 51.5), (24.0, 37.5), (48.0, 48.5), (68.5, 47.5), (64.0, 29.0), (89.5, 54.5)],
+bus("3.3 V rail", "pwr", [(25.0, 51.5), (24.0, 37.5), (48.0, 48.5), (68.5, 47.5), (64.0, 29.0), (89.5, 52.0)],
     "buck -> TPS65988 VIN_3V3, TMUX x2, HD3SS215, hub, RP2040, DP_PWR switch (inner plane)", 3)
 
 COLORS = {"dp": "#d85a30", "aux": "#7f77dd", "cc": "#1d9e75", "ctrl": "#888780", "usb": "#378add", "pwr": "#ba7517"}
@@ -188,9 +191,9 @@ def check(name, ok, detail):
 for p in P:
     x0, y0, x1, y1 = bbox(p)
     if p["edge"] == "rear":
-        ok = x0 >= 0 and x1 <= BOARD_W and y0 >= 0 and abs(y1 - (BOARD_D + OV)) < 1e-6
+        ok = x0 >= 0 and x1 <= BOARD_W and y0 >= 0 and abs(y1 - (BOARD_D + p["ov"])) < 1e-6
     elif p["edge"] == "front":
-        ok = x0 >= 0 and x1 <= BOARD_W and y1 <= BOARD_D and (abs(y0 + OV) < 1e-6 or abs(y0) < 1e-6)
+        ok = x0 >= 0 and x1 <= BOARD_W and y1 <= BOARD_D and -OV - 1e-6 <= y0 <= 0.2 + 1e-6   # LED face 0.2 in (Q8)
     else:
         ok = x0 >= 0.5 and y0 >= 0.5 and x1 <= BOARD_W - 0.5 and y1 <= BOARD_D - 0.5
     check(f"{p['ref']} on board / at its edge", ok, f"bbox x {x0:.2f}..{x1:.2f}, y {y0:.2f}..{y1:.2f}")
@@ -215,8 +218,9 @@ for p in P:
         if d < KEEPOUT_D / 2 + 3:
             check(f"{p['ref']} clear of hole keep-out ({hx},{hy})", d >= KEEPOUT_D / 2, f"{d - KEEPOUT_D / 2:+.2f} mm")
 
+CASE_MAX_H = float(re.search(r"max_part_h=([0-9.]+)", (ROOT / "mechanical/case/kvm_case.py").read_text()).group(1))
 for p in P:
-    lim = 5.7 if p["edge"] else 5.0
+    lim = CASE_MAX_H if p["edge"] else 5.0
     check(f"{p['ref']} height <= {lim} mm", p["h"] <= lim, f"{p['h']} mm")
 
 # edge parts must match the case model exactly
@@ -238,8 +242,8 @@ for cp in case_parts:
     ok = abs(fp["x"] - cp["x"]) < 1e-6 and fp["edge"] == cp["edge"]
     det = f"floorplan x={fp['x']} case x={cp['x']}"
     if cp["kind"] == "conn":
-        ok = ok and abs(fp["w"] - cp["body"][0]) < 1e-6 and abs(fp["h"] - cp["body"][2]) < 1e-6 and abs(cp["overhang"] - OV) < 1e-6
-        det += f", body w {fp['w']}/{cp['body'][0]}, h {fp['h']}/{cp['body'][2]}, overhang {OV}/{cp['overhang']}"
+        ok = ok and abs(fp["w"] - cp["body"][0]) < 1e-6 and abs(fp["h"] - cp["body"][2]) < 1e-6 and abs(cp["overhang"] - fp["ov"]) < 1e-6
+        det += f", body w {fp['w']}/{cp['body'][0]}, h {fp['h']}/{cp['body'][2]}, overhang {fp['ov']}/{cp['overhang']}"
     check(f"{ref} matches case model ({cp['name']})", ok, det)
 # warm parts must sit under the lid vents (F1 Q8)
 for ref in ("U1", "U8"):

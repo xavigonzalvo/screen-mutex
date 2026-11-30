@@ -1,0 +1,10 @@
+(version 1)
+
+# SHOU HAN TYPE-C 24P QT datasheet p6 layout (J2, J3): plastic posts 0.17 mm from the shell slots and B12, and the
+# L-shaped rear shell slot drawn as two overlapping slots (KiCad reports annular 0 where the drills overlap).
+(rule "USB-C 24P datasheet land pattern: hole clearance"
+  (condition "(A.memberOfFootprint('J2') && B.memberOfFootprint('J2')) || (A.memberOfFootprint('J3') && B.memberOfFootprint('J3'))")
+  (constraint hole_clearance (min 0.15mm)))
+(rule "USB-C 24P L-shaped shell slots"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && (A.memberOfFootprint('J2') || A.memberOfFootprint('J3'))")
+  (constraint annular_width (min 0mm)))

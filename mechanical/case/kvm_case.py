@@ -24,7 +24,7 @@ P = dict(
     gap_side=0.75,          # PCB edge to inner wall, left/right
     gap_fr=0.5,             # PCB edge to inner wall, front/rear
     standoff=3.5,           # PCB bottom to floor top (THT legs <= 2.0)
-    max_part_h=5.7,         # tallest part above PCB top (USB-A shell)
+    max_part_h=6.65,        # tallest part above PCB top: DP Molex 47272-0001 front flange (SD-47272-001), L1
     top_clear=1.0,          # tallest part to roof
     split_z=1.2,            # lid/base split height above PCB top
     cut_clear=0.5,          # min clearance part body -> cutout (MJF +/-0.3)
@@ -36,14 +36,16 @@ P = dict(
     foot_d=10.0, foot_pocket_d=10.5, foot_pocket_h=0.6,
     # button cap (SLA) / switch
     btn_hole_d=6.6, cap_shank_d=6.0, cap_proud=1.2,
-    cap_flange_d=9.0, cap_flange_t=0.75, btn_pocket_d=9.6, btn_pocket_h=1.0,
-    act_axis_z=1.75,        # CONFIRM: switch actuator axis above PCB top
-    act_tip_overhang=0.5,   # CONFIRM: actuator tip beyond PCB front edge (unpressed)
-    sw_travel=0.25,         # CONFIRM
-    sw_body=(6.0, 3.5, 3.5),  # w, d, h  CONFIRM
+    cap_flange_d=9.0, cap_flange_t=1.0, btn_pocket_d=9.6, btn_pocket_h=1.0,
+    act_axis_z=1.7,         # ALPS SKRTLAE010 (SKRT 'Dimensions'): actuator Ø2 axis 1.7 above PCB top (L2 r1)
+    act_tip_overhang=0.24,  # actuator 0.84 proud, body front 0.60 inside the edge (bracket pads reach 0.30 in front of it -> 0.3 to the edge)
+    sw_travel=0.2,          # ALPS SKRTLAE010 travel 0.2
+    act_len=0.84,           # ALPS SKRTLAE010: actuator proud of the body front (unpressed)
+    sw_body=(4.5, 2.56, 3.35),  # w, d, h  ALPS SKRTLAE010 (3.3 drawing, 3.35 3D model)
     # LED + light pipe
-    led_axis_z=0.4,         # CONFIRM: side-view LED emission centre above PCB top
-    led_body=(2.0, 1.0, 0.8),
+    led_axis_z=0.275,       # ROHM SML-A12WTT86: t = 0.55, lens centred (L2 r1)
+    led_body=(1.6, 1.15, 0.55),  # ROHM SML-A12 (C47126704) data sheet Rev.013
+    led_face_y=0.2,         # LED emitting face 0.2 inside the PCB edge (owner Q8, L2 r1)
     pipe_d=3.0, pipe_hole_d=3.3, pipe_flange_d=4.4, pipe_flange_t=0.5,
     pipe_pocket_d=4.8, pipe_pocket_h=0.6,
 )
@@ -56,13 +58,13 @@ PARTS = [
     dict(name="Button A", edge="front", x=22, kind="button"),
     dict(name="LED B", edge="front", x=36, kind="led"),
     dict(name="Button B", edge="front", x=44, kind="button"),
-    dict(name="USB-A kbd", edge="front", x=64, kind="conn", body=(13.1, 14.0, 5.7), zc=2.85, overhang=1.0, cut=(16.0, 8.5, 1.5)),
-    dict(name="USB-A mouse", edge="front", x=84, kind="conn", body=(13.1, 14.0, 5.7), zc=2.85, overhang=1.0, cut=(16.0, 8.5, 1.5)),
+    dict(name="USB-A kbd", edge="front", x=64, kind="conn", body=(14.3, 14.2, 5.7), zc=2.85, overhang=1.0, cut=(16.0, 8.5, 1.5)),
+    dict(name="USB-A mouse", edge="front", x=84, kind="conn", body=(14.3, 14.2, 5.7), zc=2.85, overhang=1.0, cut=(16.0, 8.5, 1.5)),
     # rear edge (y = board_d)
     dict(name="USB-C power/service", edge="rear", x=14, kind="conn", body=(8.94, 7.35, 3.26), zc=1.63, overhang=1.0, cut=(13.0, 7.0, 3.5)),
     dict(name="USB-C Mac A", edge="rear", x=38, kind="conn", body=(8.94, 7.90, 3.16), zc=1.58, overhang=1.0, cut=(13.0, 7.0, 3.5)),
     dict(name="USB-C Mac B", edge="rear", x=58, kind="conn", body=(8.94, 7.90, 3.16), zc=1.58, overhang=1.0, cut=(13.0, 7.0, 3.5)),
-    dict(name="DisplayPort", edge="rear", x=80, kind="conn", body=(19.0, 13.0, 5.6), zc=2.8, overhang=1.0, cut=(21.5, 9.5, 1.5)),
+    dict(name="DisplayPort", edge="rear", x=80, kind="conn", body=(16.9, 14.88, 6.65), zc=3.325, overhang=1.02, cut=(21.5, 9.5, 1.5)),  # Molex SD-47272-001 rev D (L1)
 ]
 
 p = type("P", (), P)
@@ -187,11 +189,12 @@ for part in PARTS:
             b = rbox(x - w / 2, x + w / 2, p.board_d + ov - d, p.board_d + ov, z0, z0 + h)
     elif part["kind"] == "button":
         w, d, h = p.sw_body
-        b = rbox(x - w / 2, x + w / 2, 0, d, 0, h)
-        b = b.union(cyl_y(2.5, -p.act_tip_overhang, 0.01, x, p.act_axis_z))  # actuator
+        y_sw = p.act_len - p.act_tip_overhang          # body front face (inside the PCB edge)
+        b = rbox(x - w / 2, x + w / 2, y_sw, y_sw + d, 0, h)
+        b = b.union(cyl_y(1.9, -p.act_tip_overhang, y_sw + 0.01, x, p.act_axis_z))  # actuator Ø1.9
     else:
         w, d, h = p.led_body
-        b = rbox(x - w / 2, x + w / 2, 0, d, 0, h)
+        b = rbox(x - w / 2, x + w / 2, p.led_face_y, p.led_face_y + d, 0, h)
     bodies.append((part, b))
 caps = [(pt, cap.translate((pt["x"], 0, p.act_axis_z))) for pt in PARTS if pt["kind"] == "button"]
 pipes = [(pt, pipe.translate((pt["x"], 0, p.led_axis_z))) for pt in PARTS if pt["kind"] == "led"]
@@ -280,7 +283,7 @@ check("button: cap still proud when fully pressed", p.cap_proud - gap_cap_act - 
 check("button: radial clearance shank/hole 0.25-0.4 mm (SLA cap in MJF wall)",
       0.25 <= (p.btn_hole_d - p.cap_shank_d) / 2 <= 0.4, f"{(p.btn_hole_d - p.cap_shank_d)/2:.2f} mm")
 # LED
-led_gap = 0 - (y_pskin_in + p.pipe_flange_t)
+led_gap = p.led_face_y - (y_pskin_in + p.pipe_flange_t)
 check("LED: pipe back face 0.05-1.0 mm in front of LED", 0.05 <= led_gap <= 1.0, f"{led_gap:.2f} mm")
 
 # screw stack

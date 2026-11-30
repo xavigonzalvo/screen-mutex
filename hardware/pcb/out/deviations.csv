@@ -1,0 +1,26 @@
+ref,floor_x,floor_y,floor_rot,x_mm,y_mm,rot,reason
+J1,14.0,67.325,0.0,14.0,67.35,180,"edge part: front face at the case-model position (footprint origin = face, face 3.65 from origin)"
+J2,38.0,67.05,0.0,38.0,71.0,180,edge part: front face at the case-model position (footprint origin = face)
+J3,58.0,67.05,0.0,58.0,71.0,180,edge part: front face at the case-model position (footprint origin = face)
+J4,80.0,63.58,0.0,80.0,71.02,180,edge part: front face at the case-model position (footprint origin = face)
+SW1,22.0,1.46,0.0,22.0,0.6,0,edge part: front face at the case-model position (footprint origin = face)
+SW2,44.0,1.46,0.0,44.0,0.6,0,edge part: front face at the case-model position (footprint origin = face)
+D1,14.0,0.7749999999999999,0.0,14.0,0.2,0,edge part: front face at the case-model position (footprint origin = face)
+D2,36.0,0.7749999999999999,0.0,36.0,0.2,0,edge part: front face at the case-model position (footprint origin = face)
+U4,38.0,59.5,0.0,38.0,59.5,270,"TPD8S300 rot 0 has the connector side (C_CC/C_SBU, pins 1-5) west: -90 puts it north toward J2 and the system side (CC/SBU 11-15) south, as the floorplan sides (L2 verifier)"
+U6,38.0,53.0,0.0,38.0,53.0,90,"RET0040A is 3 x 6 with the long sides = pins 1-14 / 21-34: +90 turns the connector side (21-34) to the rear and the DP side (1-14) to the front, CONF/DP0 west, AUX east = floorplan sides"
+D3,34.4,60.8,90.0,42.1,60.8,90,"lane-1 ESD (CTX1/CRX1) on the east side, where J2's TX1/RX1 pins and U6's lane-1 pins are; east-west so each lane runs straight through a pad pair (L2 verifier: lanes crossed with the floorplan sides); 0.5 mm further out to clear the TPD8S300"
+D4,41.6,60.8,90.0,33.9,60.8,90,"lane-2 ESD (CTX2/CRX2) on the west side, same reason as D3"
+U5,58.0,59.5,0.0,58.0,59.5,270,as U4
+U7,58.0,53.0,0.0,58.0,53.0,90,as U6
+D5,54.4,60.8,90.0,62.1,60.8,90,"as D3, Mac B"
+D6,61.6,60.8,90.0,53.9,60.8,90,"as D4, Mac B"
+U11,64.0,26.0,0.0,64.0,26.0,90,"USB2512B rot 0 has upstream (30/31) and XTAL (32/33) north and downstream (1-4) west: +90 turns upstream west toward U10 and downstream south toward J5/J6, as the floorplan sides (L2 verifier)"
+Y2,71.0,27.0,0.0,57.46,25.5,0.0,24 MHz crystal 3.6 mm west of USB2512B XTALIN/XTALOUT (pins 33/32) after U11's +90 turn (was 7.3 mm)
+U15,24.0,26.5,0.0,21.0,40.0,0.0,"RP2040 QSPI pins 51-56 are on the rear side (y 37.4): flash moved behind U14, west of the IOVDD/USB_VDD caps (the floorplan had it in front, a ~10 mm detour)"
+Y1,31.0,29.5,0.0,23.6,28.0,0.0,12 MHz crystal next to XIN/XOUT (pins 20/21 at y 30.6): 2.6 mm instead of 7.3 mm (RP2040 hardware design guide: crystal close to the pins)
+J7,14.0,46.5,0.0,5.11,46.5,90,1x8 header: pins run east from pin 1 (floorplan draws the header 20.3 x 2.5 east-west)
+U16,14.0,61.0,0.0,14.0,60.0,0.0,real J1 (HRO) courtyard reaches y 62.1; USBLC6 moved 1.0 mm toward the board centre
+TP1,,,,,,,"floorplan group marker (SWD pads): the schematic has separate test pads (SWCLK/SWDIO/RUN etc.), placed next to their nets"
+TP2,,,,,,,floorplan name of the Pico debug header = J7 in the schematic (row above)
+R1,,,,,,,"floorplan group marker (AUX caps, bias, HPD parts): the individual parts are placed next to J4/U8 by the legalizer"
